@@ -1,0 +1,12 @@
+{
+  "name": "claude-animated-shorts",
+  "displayName": "Claude Animated Shorts",
+  "version": "1.0.0",
+  "description": "Create 55-70s vertical cartoon 3D story shorts (2D bean-head characters in a painted 3D world with ink outlines, depth of field, gliding cameras, synthesized SFX, and march music) rendered with three.js inside Remotion.",
+  "repository": "https://github.com/mromidev/claude-animated-shorts",
+  "suggestedPrompts": [
+    "Use the cartoon short skill and make a short about a surprising true story",
+    "Set up a new cartoon-3d-short composition from templates/bridge",
+    "Summarize the visual look targets and pipeline in cartoon-3d-short"
+  ]
+}

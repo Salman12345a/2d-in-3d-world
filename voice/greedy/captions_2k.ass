@@ -1,0 +1,144 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial Black,128,&H00FFFFFF,&H00FFFFFF,&H00180F14,&H96000000,-1,0,0,0,100,100,1.33,0,1,9.33,5.33,2,80,80,573,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}ONE{\c&HFFFFFF&} MORNING
+Dialogue: 0,0:00:00.26,0:00:00.96,Cap,,0,0,0,,ONE {\c&H00F5FF&}MORNING{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.96,0:00:01.10,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}A{\c&HFFFFFF&} POOR FARMER
+Dialogue: 0,0:00:01.10,0:00:01.34,Cap,,0,0,0,,A {\c&H00F5FF&}POOR{\c&HFFFFFF&} FARMER
+Dialogue: 0,0:00:01.34,0:00:01.68,Cap,,0,0,0,,A POOR {\c&H00F5FF&}FARMER{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.68,0:00:02.20,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}DISCOVERS{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:02.20,0:00:02.56,Cap,,0,0,0,,{\fscx93\fscy93}DISCOVERS {\c&H00F5FF&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.56,0:00:02.70,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HIS{\c&HFFFFFF&} GOOSE HAS
+Dialogue: 0,0:00:02.70,0:00:03.00,Cap,,0,0,0,,HIS {\c&H00F5FF&}GOOSE{\c&HFFFFFF&} HAS
+Dialogue: 0,0:00:03.00,0:00:03.32,Cap,,0,0,0,,HIS GOOSE {\c&H00F5FF&}HAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.32,0:00:03.58,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}LAID{\c&HFFFFFF&} AN EGG
+Dialogue: 0,0:00:03.58,0:00:03.70,Cap,,0,0,0,,LAID {\c&H00F5FF&}AN{\c&HFFFFFF&} EGG
+Dialogue: 0,0:00:03.70,0:00:04.02,Cap,,0,0,0,,LAID AN {\c&H00F5FF&}EGG{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.02,0:00:04.30,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}MADE{\c&HFFFFFF&} OF SOLID
+Dialogue: 0,0:00:04.30,0:00:04.46,Cap,,0,0,0,,MADE {\c&H00F5FF&}OF{\c&HFFFFFF&} SOLID
+Dialogue: 0,0:00:04.46,0:00:04.88,Cap,,0,0,0,,MADE OF {\c&H00F5FF&}SOLID{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.88,0:00:05.69,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.10,0:00:06.22,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} SELLS IT
+Dialogue: 0,0:00:06.22,0:00:06.42,Cap,,0,0,0,,HE {\c&H00F5FF&}SELLS{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:06.42,0:00:06.90,Cap,,0,0,0,,HE SELLS {\c&H00F5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.90,0:00:07.12,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BUYS{\c&HFFFFFF&} FOOD
+Dialogue: 0,0:00:07.12,0:00:07.84,Cap,,0,0,0,,BUYS {\c&H00F5FF&}FOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.84,0:00:07.96,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}AND{\c&HFFFFFF&} FINALLY
+Dialogue: 0,0:00:07.96,0:00:08.46,Cap,,0,0,0,,AND {\c&H00F5FF&}FINALLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.46,0:00:08.78,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}SLEEPS{\c&HFFFFFF&} WITHOUT
+Dialogue: 0,0:00:08.78,0:00:09.08,Cap,,0,0,0,,{\fscx93\fscy93}SLEEPS {\c&H00F5FF&}WITHOUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.08,0:00:09.62,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}WORRYING{\c&HFFFFFF&} ABOUT
+Dialogue: 0,0:00:09.62,0:00:09.90,Cap,,0,0,0,,{\fscx93\fscy93}WORRYING {\c&H00F5FF&}ABOUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.90,0:00:10.71,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}MONEY{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.86,0:00:10.94,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&} NEXT
+Dialogue: 0,0:00:10.94,0:00:11.06,Cap,,0,0,0,,THE {\c&H00F5FF&}NEXT{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.06,0:00:11.74,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}MORNING{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.74,0:00:12.10,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}ANOTHER{\c&HFFFFFF&} GOLDEN
+Dialogue: 0,0:00:12.10,0:00:12.44,Cap,,0,0,0,,{\fscx93\fscy93}ANOTHER {\c&H00F5FF&}GOLDEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.44,0:00:12.70,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}EGG{\c&HFFFFFF&} APPEARS
+Dialogue: 0,0:00:12.70,0:00:13.41,Cap,,0,0,0,,EGG {\c&H00F5FF&}APPEARS{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.58,0:00:13.78,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}DAY{\c&HFFFFFF&} AFTER DAY
+Dialogue: 0,0:00:13.78,0:00:14.10,Cap,,0,0,0,,DAY {\c&H00F5FF&}AFTER{\c&HFFFFFF&} DAY
+Dialogue: 0,0:00:14.10,0:00:14.60,Cap,,0,0,0,,DAY AFTER {\c&H00F5FF&}DAY{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.60,0:00:14.72,Cap,,0,0,0,,{\fscx68\fscy68\t(0,90,\fscx84\fscy84)}{\c&H00F5FF&}THE{\c&HFFFFFF&} FARMER GROWS
+Dialogue: 0,0:00:14.72,0:00:15.00,Cap,,0,0,0,,{\fscx84\fscy84}THE {\c&H00F5FF&}FARMER{\c&HFFFFFF&} GROWS
+Dialogue: 0,0:00:15.00,0:00:15.38,Cap,,0,0,0,,{\fscx84\fscy84}THE FARMER {\c&H00F5FF&}GROWS{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.38,0:00:16.27,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}WEALTHIER{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.50,0:00:16.56,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} BUYS A
+Dialogue: 0,0:00:16.56,0:00:16.72,Cap,,0,0,0,,HE {\c&H00F5FF&}BUYS{\c&HFFFFFF&} A
+Dialogue: 0,0:00:16.72,0:00:16.88,Cap,,0,0,0,,HE BUYS {\c&H00F5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.88,0:00:17.06,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BIGGER{\c&HFFFFFF&} HOUSE
+Dialogue: 0,0:00:17.06,0:00:17.78,Cap,,0,0,0,,BIGGER {\c&H00F5FF&}HOUSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.78,0:00:17.86,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}BETTER{\c&HFFFFFF&} CLOTHES
+Dialogue: 0,0:00:17.86,0:00:18.56,Cap,,0,0,0,,{\fscx93\fscy93}BETTER {\c&H00F5FF&}CLOTHES{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.56,0:00:18.62,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}AND{\c&HFFFFFF&} MORE LAND
+Dialogue: 0,0:00:18.62,0:00:18.84,Cap,,0,0,0,,AND {\c&H00F5FF&}MORE{\c&HFFFFFF&} LAND
+Dialogue: 0,0:00:18.84,0:00:19.59,Cap,,0,0,0,,AND MORE {\c&H00F5FF&}LAND{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.72,0:00:19.76,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} EVENTUALLY
+Dialogue: 0,0:00:19.76,0:00:20.48,Cap,,0,0,0,,{\fscx93\fscy93}BUT {\c&H00F5FF&}EVENTUALLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.48,0:00:20.74,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}ONE{\c&HFFFFFF&} EGG A
+Dialogue: 0,0:00:20.74,0:00:20.96,Cap,,0,0,0,,ONE {\c&H00F5FF&}EGG{\c&HFFFFFF&} A
+Dialogue: 0,0:00:20.96,0:00:21.02,Cap,,0,0,0,,ONE EGG {\c&H00F5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.02,0:00:21.26,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}DAY{\c&HFFFFFF&} ISN'T
+Dialogue: 0,0:00:21.26,0:00:21.66,Cap,,0,0,0,,DAY {\c&H00F5FF&}ISN'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.66,0:00:22.45,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}ENOUGH{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.54,0:00:22.66,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} LOOKS AT
+Dialogue: 0,0:00:22.66,0:00:22.82,Cap,,0,0,0,,HE {\c&H00F5FF&}LOOKS{\c&HFFFFFF&} AT
+Dialogue: 0,0:00:22.82,0:00:22.98,Cap,,0,0,0,,HE LOOKS {\c&H00F5FF&}AT{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.98,0:00:23.08,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&} GOOSE AND
+Dialogue: 0,0:00:23.08,0:00:23.24,Cap,,0,0,0,,THE {\c&H00F5FF&}GOOSE{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:23.24,0:00:23.52,Cap,,0,0,0,,THE GOOSE {\c&H00F5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.52,0:00:24.22,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THINKS{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.22,0:00:24.48,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}WHAT{\c&HFFFFFF&} IF THERE'S
+Dialogue: 0,0:00:24.48,0:00:24.62,Cap,,0,0,0,,{\fscx90\fscy90}WHAT {\c&H00F5FF&}IF{\c&HFFFFFF&} THERE'S
+Dialogue: 0,0:00:24.62,0:00:24.86,Cap,,0,0,0,,{\fscx90\fscy90}WHAT IF {\c&H00F5FF&}THERE'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.86,0:00:24.94,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}AN{\c&HFFFFFF&} ENTIRE
+Dialogue: 0,0:00:24.94,0:00:25.24,Cap,,0,0,0,,AN {\c&H00F5FF&}ENTIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.24,0:00:25.66,Cap,,0,0,0,,{\fscx68\fscy68\t(0,90,\fscx84\fscy84)}{\c&H00F5FF&}MOUNTAIN{\c&HFFFFFF&} OF GOLD
+Dialogue: 0,0:00:25.66,0:00:26.10,Cap,,0,0,0,,{\fscx84\fscy84}MOUNTAIN {\c&H00F5FF&}OF{\c&HFFFFFF&} GOLD
+Dialogue: 0,0:00:26.10,0:00:26.26,Cap,,0,0,0,,{\fscx84\fscy84}MOUNTAIN OF {\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.26,0:00:26.97,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}INSIDE?{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.14,0:00:27.54,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}WHY{\c&HFFFFFF&} WAIT WHEN
+Dialogue: 0,0:00:27.54,0:00:27.80,Cap,,0,0,0,,WHY {\c&H00F5FF&}WAIT{\c&HFFFFFF&} WHEN
+Dialogue: 0,0:00:27.80,0:00:28.06,Cap,,0,0,0,,WHY WAIT {\c&H00F5FF&}WHEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.06,0:00:28.20,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} COULD HAVE
+Dialogue: 0,0:00:28.20,0:00:28.30,Cap,,0,0,0,,HE {\c&H00F5FF&}COULD{\c&HFFFFFF&} HAVE
+Dialogue: 0,0:00:28.30,0:00:28.44,Cap,,0,0,0,,HE COULD {\c&H00F5FF&}HAVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.44,0:00:28.82,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}EVERYTHING{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.82,0:00:29.26,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}TODAY?{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.26,0:00:30.00,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}SO{\c&HFFFFFF&} HE KILLS
+Dialogue: 0,0:00:30.00,0:00:30.30,Cap,,0,0,0,,SO {\c&H00F5FF&}HE{\c&HFFFFFF&} KILLS
+Dialogue: 0,0:00:30.30,0:00:30.64,Cap,,0,0,0,,SO HE {\c&H00F5FF&}KILLS{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.64,0:00:30.80,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&} GOOSE
+Dialogue: 0,0:00:30.80,0:00:30.98,Cap,,0,0,0,,THE {\c&H00F5FF&}GOOSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.98,0:00:31.60,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}EXPECTING{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:31.60,0:00:31.90,Cap,,0,0,0,,EXPECTING {\c&H00F5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.90,0:00:32.20,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}FIND{\c&HFFFFFF&} A FORTUNE
+Dialogue: 0,0:00:32.20,0:00:32.30,Cap,,0,0,0,,{\fscx97\fscy97}FIND {\c&H00F5FF&}A{\c&HFFFFFF&} FORTUNE
+Dialogue: 0,0:00:32.30,0:00:33.13,Cap,,0,0,0,,{\fscx97\fscy97}FIND A {\c&H00F5FF&}FORTUNE{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.34,0:00:33.40,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} THERE'S
+Dialogue: 0,0:00:33.40,0:00:33.90,Cap,,0,0,0,,BUT {\c&H00F5FF&}THERE'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.90,0:00:34.12,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}NOTHING{\c&HFFFFFF&} INSIDE
+Dialogue: 0,0:00:34.12,0:00:34.89,Cap,,0,0,0,,{\fscx93\fscy93}NOTHING {\c&H00F5FF&}INSIDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.24,0:00:35.36,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}NO{\c&HFFFFFF&} GOLD
+Dialogue: 0,0:00:35.36,0:00:36.01,Cap,,0,0,0,,NO {\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.32,0:00:36.36,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}NO{\c&HFFFFFF&} TREASURE
+Dialogue: 0,0:00:36.36,0:00:37.09,Cap,,0,0,0,,NO {\c&H00F5FF&}TREASURE{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.32,0:00:37.52,Cap,,0,0,0,,{\fscx68\fscy68\t(0,90,\fscx84\fscy84)}{\c&H00F5FF&}JUST{\c&HFFFFFF&} AN ORDINARY
+Dialogue: 0,0:00:37.52,0:00:37.62,Cap,,0,0,0,,{\fscx84\fscy84}JUST {\c&H00F5FF&}AN{\c&HFFFFFF&} ORDINARY
+Dialogue: 0,0:00:37.62,0:00:38.06,Cap,,0,0,0,,{\fscx84\fscy84}JUST AN {\c&H00F5FF&}ORDINARY{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.06,0:00:38.79,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}GOOSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.10,0:00:39.14,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HIS{\c&HFFFFFF&} ENDLESS
+Dialogue: 0,0:00:39.14,0:00:39.50,Cap,,0,0,0,,HIS {\c&H00F5FF&}ENDLESS{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.50,0:00:39.84,Cap,,0,0,0,,{\fscx68\fscy68\t(0,90,\fscx84\fscy84)}{\c&H00F5FF&}SOURCE{\c&HFFFFFF&} OF WEALTH
+Dialogue: 0,0:00:39.84,0:00:40.04,Cap,,0,0,0,,{\fscx84\fscy84}SOURCE {\c&H00F5FF&}OF{\c&HFFFFFF&} WEALTH
+Dialogue: 0,0:00:40.04,0:00:40.30,Cap,,0,0,0,,{\fscx84\fscy84}SOURCE OF {\c&H00F5FF&}WEALTH{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.30,0:00:40.58,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}IS{\c&HFFFFFF&} GONE FOREVER
+Dialogue: 0,0:00:40.58,0:00:40.82,Cap,,0,0,0,,{\fscx90\fscy90}IS {\c&H00F5FF&}GONE{\c&HFFFFFF&} FOREVER
+Dialogue: 0,0:00:40.82,0:00:41.65,Cap,,0,0,0,,{\fscx90\fscy90}IS GONE {\c&H00F5FF&}FOREVER{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.00,0:00:42.04,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}YOU{\c&HFFFFFF&} SEE
+Dialogue: 0,0:00:42.04,0:00:42.52,Cap,,0,0,0,,YOU {\c&H00F5FF&}SEE{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.52,0:00:42.66,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}HE{\c&HFFFFFF&} WASN'T POOR
+Dialogue: 0,0:00:42.66,0:00:42.96,Cap,,0,0,0,,{\fscx97\fscy97}HE {\c&H00F5FF&}WASN'T{\c&HFFFFFF&} POOR
+Dialogue: 0,0:00:42.96,0:00:43.22,Cap,,0,0,0,,{\fscx97\fscy97}HE WASN'T {\c&H00F5FF&}POOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.22,0:00:43.60,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BECAUSE{\c&HFFFFFF&} HE
+Dialogue: 0,0:00:43.60,0:00:43.76,Cap,,0,0,0,,BECAUSE {\c&H00F5FF&}HE{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.76,0:00:43.94,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}LACKED{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.94,0:00:44.93,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}OPPORTUNITY{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.24,0:00:45.30,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}HE{\c&HFFFFFF&} BECAME POOR
+Dialogue: 0,0:00:45.30,0:00:45.54,Cap,,0,0,0,,{\fscx97\fscy97}HE {\c&H00F5FF&}BECAME{\c&HFFFFFF&} POOR
+Dialogue: 0,0:00:45.54,0:00:46.06,Cap,,0,0,0,,{\fscx97\fscy97}HE BECAME {\c&H00F5FF&}POOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.06,0:00:46.52,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BECAUSE{\c&HFFFFFF&} HE
+Dialogue: 0,0:00:46.52,0:00:46.66,Cap,,0,0,0,,BECAUSE {\c&H00F5FF&}HE{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.66,0:00:46.98,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}COULDN'T{\c&HFFFFFF&} WAIT
+Dialogue: 0,0:00:46.98,0:00:47.67,Cap,,0,0,0,,COULDN'T {\c&H00F5FF&}WAIT{\c&HFFFFFF&}

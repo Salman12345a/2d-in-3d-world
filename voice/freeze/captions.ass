@@ -1,0 +1,139 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00180F14,&H96000000,-1,0,0,0,100,100,1,0,1,7,4,2,60,60,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.20,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}HE{\c&HFFFFFF&} WAS SUPPOSED
+Dialogue: 0,0:00:00.20,0:00:00.32,Cap,,0,0,0,,{\fscx90\fscy90}HE {\c&H00F5FF&}WAS{\c&HFFFFFF&} SUPPOSED
+Dialogue: 0,0:00:00.32,0:00:00.62,Cap,,0,0,0,,{\fscx90\fscy90}HE WAS {\c&H00F5FF&}SUPPOSED{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.62,0:00:00.92,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}TO{\c&HFFFFFF&} DIG A
+Dialogue: 0,0:00:00.92,0:00:01.10,Cap,,0,0,0,,TO {\c&H00F5FF&}DIG{\c&HFFFFFF&} A
+Dialogue: 0,0:00:01.10,0:00:01.20,Cap,,0,0,0,,TO DIG {\c&H00F5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.20,0:00:01.95,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}MINE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.98,0:00:02.16,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} INSTEAD
+Dialogue: 0,0:00:02.16,0:00:02.99,Cap,,0,0,0,,BUT {\c&H00F5FF&}INSTEAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.06,0:00:03.10,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} STARTED
+Dialogue: 0,0:00:03.10,0:00:03.38,Cap,,0,0,0,,HE {\c&H00F5FF&}STARTED{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.38,0:00:03.70,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}FREEZING{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:03.70,0:00:04.08,Cap,,0,0,0,,FREEZING {\c&H00F5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.08,0:00:04.83,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}GROUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.08,0:00:05.26,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}WHILE{\c&HFFFFFF&} THE OTHER
+Dialogue: 0,0:00:05.26,0:00:05.40,Cap,,0,0,0,,{\fscx90\fscy90}WHILE {\c&H00F5FF&}THE{\c&HFFFFFF&} OTHER
+Dialogue: 0,0:00:05.40,0:00:05.58,Cap,,0,0,0,,{\fscx90\fscy90}WHILE THE {\c&H00F5FF&}OTHER{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.58,0:00:05.84,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}MINERS{\c&HFFFFFF&} DUG
+Dialogue: 0,0:00:05.84,0:00:06.18,Cap,,0,0,0,,MINERS {\c&H00F5FF&}DUG{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.18,0:00:06.92,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}DEEPER{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.92,0:00:07.20,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}AFTER{\c&HFFFFFF&} SOME TIME
+Dialogue: 0,0:00:07.20,0:00:07.48,Cap,,0,0,0,,{\fscx90\fscy90}AFTER {\c&H00F5FF&}SOME{\c&HFFFFFF&} TIME
+Dialogue: 0,0:00:07.48,0:00:08.06,Cap,,0,0,0,,{\fscx90\fscy90}AFTER SOME {\c&H00F5FF&}TIME{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.06,0:00:08.08,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&} WATER AND
+Dialogue: 0,0:00:08.08,0:00:08.38,Cap,,0,0,0,,THE {\c&H00F5FF&}WATER{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:08.38,0:00:08.62,Cap,,0,0,0,,THE WATER {\c&H00F5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.62,0:00:08.82,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}WET{\c&HFFFFFF&} SAND
+Dialogue: 0,0:00:08.82,0:00:09.18,Cap,,0,0,0,,WET {\c&H00F5FF&}SAND{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.18,0:00:09.58,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THREATENED{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:09.58,0:00:09.82,Cap,,0,0,0,,THREATENED {\c&H00F5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.82,0:00:10.20,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}SWALLOW{\c&HFFFFFF&} THEIR
+Dialogue: 0,0:00:10.20,0:00:10.52,Cap,,0,0,0,,SWALLOW {\c&H00F5FF&}THEIR{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.52,0:00:11.16,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}TUNNEL{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.16,0:00:11.34,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:11.34,0:00:11.56,Cap,,0,0,0,,BUT {\c&H00F5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.56,0:00:11.98,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}ENGINEER{\c&HFFFFFF&} HAD A
+Dialogue: 0,0:00:11.98,0:00:12.36,Cap,,0,0,0,,{\fscx97\fscy97}ENGINEER {\c&H00F5FF&}HAD{\c&HFFFFFF&} A
+Dialogue: 0,0:00:12.36,0:00:12.44,Cap,,0,0,0,,{\fscx97\fscy97}ENGINEER HAD {\c&H00F5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.44,0:00:12.90,Cap,,0,0,0,,{\fscx71\fscy71\t(0,90,\fscx87\fscy87)}{\c&H00F5FF&}RIDICULOUS{\c&HFFFFFF&} IDEA
+Dialogue: 0,0:00:12.90,0:00:14.10,Cap,,0,0,0,,{\fscx87\fscy87}RIDICULOUS {\c&H00F5FF&}IDEA{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.10,0:00:14.22,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} SURROUNDED
+Dialogue: 0,0:00:14.22,0:00:14.56,Cap,,0,0,0,,HE {\c&H00F5FF&}SURROUNDED{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.56,0:00:14.86,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}THE{\c&HFFFFFF&} EXCAVATION
+Dialogue: 0,0:00:14.86,0:00:15.14,Cap,,0,0,0,,{\fscx93\fscy93}THE {\c&H00F5FF&}EXCAVATION{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.14,0:00:15.68,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}WITH{\c&HFFFFFF&} LONG METAL
+Dialogue: 0,0:00:15.68,0:00:15.90,Cap,,0,0,0,,{\fscx90\fscy90}WITH {\c&H00F5FF&}LONG{\c&HFFFFFF&} METAL
+Dialogue: 0,0:00:15.90,0:00:16.30,Cap,,0,0,0,,{\fscx90\fscy90}WITH LONG {\c&H00F5FF&}METAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.30,0:00:16.64,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}PIPES{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:16.64,0:00:17.02,Cap,,0,0,0,,PIPES {\c&H00F5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.02,0:00:17.26,Cap,,0,0,0,,{\fscx71\fscy71\t(0,90,\fscx87\fscy87)}{\c&H00F5FF&}STARTED{\c&HFFFFFF&} PUMPING
+Dialogue: 0,0:00:17.26,0:00:17.56,Cap,,0,0,0,,{\fscx87\fscy87}STARTED {\c&H00F5FF&}PUMPING{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.56,0:00:18.18,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}FREEZING{\c&HFFFFFF&} COLD
+Dialogue: 0,0:00:18.18,0:00:18.52,Cap,,0,0,0,,FREEZING {\c&H00F5FF&}COLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.52,0:00:18.82,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}LIQUID{\c&HFFFFFF&} THROUGH
+Dialogue: 0,0:00:18.82,0:00:19.20,Cap,,0,0,0,,{\fscx93\fscy93}LIQUID {\c&H00F5FF&}THROUGH{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.20,0:00:19.92,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THEM{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.92,0:00:20.06,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}ABOVE{\c&HFFFFFF&} GROUND
+Dialogue: 0,0:00:20.06,0:00:20.74,Cap,,0,0,0,,ABOVE {\c&H00F5FF&}GROUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.74,0:00:21.10,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}NOTHING{\c&HFFFFFF&} SEEMED
+Dialogue: 0,0:00:21.10,0:00:21.30,Cap,,0,0,0,,{\fscx93\fscy93}NOTHING {\c&H00F5FF&}SEEMED{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.30,0:00:21.44,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}TO{\c&HFFFFFF&} HAPPEN
+Dialogue: 0,0:00:21.44,0:00:22.10,Cap,,0,0,0,,TO {\c&H00F5FF&}HAPPEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.10,0:00:22.32,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} BENEATH
+Dialogue: 0,0:00:22.32,0:00:22.60,Cap,,0,0,0,,BUT {\c&H00F5FF&}BENEATH{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.60,0:00:22.88,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THEIR{\c&HFFFFFF&} FEET
+Dialogue: 0,0:00:22.88,0:00:23.48,Cap,,0,0,0,,THEIR {\c&H00F5FF&}FEET{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.48,0:00:23.74,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}WATER{\c&HFFFFFF&} TRAPPED
+Dialogue: 0,0:00:23.74,0:00:24.04,Cap,,0,0,0,,WATER {\c&H00F5FF&}TRAPPED{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.04,0:00:24.48,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}BETWEEN{\c&HFFFFFF&} GRAINS
+Dialogue: 0,0:00:24.48,0:00:24.72,Cap,,0,0,0,,{\fscx93\fscy93}BETWEEN {\c&H00F5FF&}GRAINS{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.72,0:00:24.98,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}OF{\c&HFFFFFF&} SAND WAS
+Dialogue: 0,0:00:24.98,0:00:25.32,Cap,,0,0,0,,OF {\c&H00F5FF&}SAND{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:25.32,0:00:25.56,Cap,,0,0,0,,OF SAND {\c&H00F5FF&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.56,0:00:26.00,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}SLOWLY{\c&HFFFFFF&} TURNING
+Dialogue: 0,0:00:26.00,0:00:26.44,Cap,,0,0,0,,{\fscx93\fscy93}SLOWLY {\c&H00F5FF&}TURNING{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.44,0:00:26.76,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}INTO{\c&HFFFFFF&} ICE
+Dialogue: 0,0:00:26.76,0:00:27.02,Cap,,0,0,0,,INTO {\c&H00F5FF&}ICE{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.02,0:00:27.70,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}THE{\c&HFFFFFF&} FROZEN SOIL
+Dialogue: 0,0:00:27.70,0:00:27.94,Cap,,0,0,0,,{\fscx90\fscy90}THE {\c&H00F5FF&}FROZEN{\c&HFFFFFF&} SOIL
+Dialogue: 0,0:00:27.94,0:00:28.44,Cap,,0,0,0,,{\fscx90\fscy90}THE FROZEN {\c&H00F5FF&}SOIL{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.44,0:00:28.86,Cap,,0,0,0,,{\fscx71\fscy71\t(0,90,\fscx87\fscy87)}{\c&H00F5FF&}EXPANDED{\c&HFFFFFF&} AROUND
+Dialogue: 0,0:00:28.86,0:00:29.38,Cap,,0,0,0,,{\fscx87\fscy87}EXPANDED {\c&H00F5FF&}AROUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.38,0:00:29.66,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}EACH{\c&HFFFFFF&} PIPE UNTIL
+Dialogue: 0,0:00:29.66,0:00:30.00,Cap,,0,0,0,,{\fscx90\fscy90}EACH {\c&H00F5FF&}PIPE{\c&HFFFFFF&} UNTIL
+Dialogue: 0,0:00:30.00,0:00:30.34,Cap,,0,0,0,,{\fscx90\fscy90}EACH PIPE {\c&H00F5FF&}UNTIL{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.34,0:00:30.50,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&} SECTIONS
+Dialogue: 0,0:00:30.50,0:00:30.80,Cap,,0,0,0,,THE {\c&H00F5FF&}SECTIONS{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.80,0:00:31.18,Cap,,0,0,0,,{\fscx71\fscy71\t(0,90,\fscx87\fscy87)}{\c&H00F5FF&}JOINED{\c&HFFFFFF&} TOGETHER
+Dialogue: 0,0:00:31.18,0:00:31.86,Cap,,0,0,0,,{\fscx87\fscy87}JOINED {\c&H00F5FF&}TOGETHER{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.86,0:00:32.20,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}CREATING{\c&HFFFFFF&} A
+Dialogue: 0,0:00:32.20,0:00:32.42,Cap,,0,0,0,,CREATING {\c&H00F5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.42,0:00:32.94,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}MASSIVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.94,0:00:33.32,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}UNDERGROUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.32,0:00:34.35,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}WALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.40,0:00:34.60,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}NOW{\c&HFFFFFF&} THE MINERS
+Dialogue: 0,0:00:34.60,0:00:34.80,Cap,,0,0,0,,{\fscx97\fscy97}NOW {\c&H00F5FF&}THE{\c&HFFFFFF&} MINERS
+Dialogue: 0,0:00:34.80,0:00:35.00,Cap,,0,0,0,,{\fscx97\fscy97}NOW THE {\c&H00F5FF&}MINERS{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.00,0:00:35.26,Cap,,0,0,0,,{\fscx68\fscy68\t(0,90,\fscx84\fscy84)}{\c&H00F5FF&}COULD{\c&HFFFFFF&} DIG SAFELY
+Dialogue: 0,0:00:35.26,0:00:35.44,Cap,,0,0,0,,{\fscx84\fscy84}COULD {\c&H00F5FF&}DIG{\c&HFFFFFF&} SAFELY
+Dialogue: 0,0:00:35.44,0:00:35.86,Cap,,0,0,0,,{\fscx84\fscy84}COULD DIG {\c&H00F5FF&}SAFELY{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.86,0:00:36.16,Cap,,0,0,0,,{\fscx73\fscy73\t(0,90,\fscx90\fscy90)}{\c&H00F5FF&}INSIDE{\c&HFFFFFF&} IT WHILE
+Dialogue: 0,0:00:36.16,0:00:36.52,Cap,,0,0,0,,{\fscx90\fscy90}INSIDE {\c&H00F5FF&}IT{\c&HFFFFFF&} WHILE
+Dialogue: 0,0:00:36.52,0:00:36.68,Cap,,0,0,0,,{\fscx90\fscy90}INSIDE IT {\c&H00F5FF&}WHILE{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.68,0:00:36.96,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}GROUNDWATER{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.96,0:00:37.52,Cap,,0,0,0,,{\fscx71\fscy71\t(0,90,\fscx87\fscy87)}{\c&H00F5FF&}STAYED{\c&HFFFFFF&} OUTSIDE!
+Dialogue: 0,0:00:37.52,0:00:38.33,Cap,,0,0,0,,{\fscx87\fscy87}STAYED {\c&H00F5FF&}OUTSIDE!{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.56,0:00:38.64,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} HAD TURNED
+Dialogue: 0,0:00:38.64,0:00:38.74,Cap,,0,0,0,,HE {\c&H00F5FF&}HAD{\c&HFFFFFF&} TURNED
+Dialogue: 0,0:00:38.74,0:00:38.96,Cap,,0,0,0,,HE HAD {\c&H00F5FF&}TURNED{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.96,0:00:39.14,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}THEIR{\c&HFFFFFF&} BIGGEST
+Dialogue: 0,0:00:39.14,0:00:39.44,Cap,,0,0,0,,THEIR {\c&H00F5FF&}BIGGEST{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.44,0:00:39.90,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}PROBLEM{\c&HFFFFFF&} INTO
+Dialogue: 0,0:00:39.90,0:00:40.20,Cap,,0,0,0,,PROBLEM {\c&H00F5FF&}INTO{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.20,0:00:40.44,Cap,,0,0,0,,{\fscx76\fscy76\t(0,90,\fscx93\fscy93)}{\c&H00F5FF&}THEIR{\c&HFFFFFF&} GREATEST
+Dialogue: 0,0:00:40.44,0:00:40.80,Cap,,0,0,0,,{\fscx93\fscy93}THEIR {\c&H00F5FF&}GREATEST{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.80,0:00:41.91,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}PROTECTION{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.92,0:00:42.00,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}AND{\c&HFFFFFF&} ENGINEERS
+Dialogue: 0,0:00:42.00,0:00:42.38,Cap,,0,0,0,,AND {\c&H00F5FF&}ENGINEERS{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.38,0:00:42.78,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}STILL{\c&HFFFFFF&} USE THIS
+Dialogue: 0,0:00:42.78,0:00:43.10,Cap,,0,0,0,,{\fscx97\fscy97}STILL {\c&H00F5FF&}USE{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:43.10,0:00:43.44,Cap,,0,0,0,,{\fscx97\fscy97}STILL USE {\c&H00F5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.44,0:00:43.58,Cap,,0,0,0,,{\fscx79\fscy79\t(0,90,\fscx97\fscy97)}{\c&H00F5FF&}TRICK{\c&HFFFFFF&} TO BUILD
+Dialogue: 0,0:00:43.58,0:00:43.70,Cap,,0,0,0,,{\fscx97\fscy97}TRICK {\c&H00F5FF&}TO{\c&HFFFFFF&} BUILD
+Dialogue: 0,0:00:43.70,0:00:43.84,Cap,,0,0,0,,{\fscx97\fscy97}TRICK TO {\c&H00F5FF&}BUILD{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.84,0:00:44.20,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}UNDERGROUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.20,0:00:44.60,Cap,,0,0,0,,{\fscx82\fscy82\t(0,90,\fscx100\fscy100)}{\c&H00F5FF&}TUNNELS{\c&HFFFFFF&} TODAY
+Dialogue: 0,0:00:44.60,0:00:45.51,Cap,,0,0,0,,TUNNELS {\c&H00F5FF&}TODAY{\c&HFFFFFF&}

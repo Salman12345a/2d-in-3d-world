@@ -1,0 +1,21 @@
+# Dependencies & build caches
+node_modules/
+.remotion/
+dist/
+build/
+
+# Large rendered outputs (exceeds GitHub 100 MB file limit)
+out/
+
+# Python caches & temp files
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+
+# OS & environment secrets
+.DS_Store
+Thumbs.db
+.env
+.env.*
