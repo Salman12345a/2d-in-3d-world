@@ -1,0 +1,28 @@
+{
+  "project": "rich_vs_poor",
+  "baseWorld": "pbr_2d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "plannedWhips": [
+    [1186, 1192],
+    [3060, 3066],
+    [4857, 4863],
+    [11459, 11465],
+    [13342, 13348]
+  ],
+  "plannedCues": [
+    [7744, 7775],
+    [14145, 14175]
+  ],
+  "parts": {
+    "part_01": { "worldId": "w2_camp", "startWorldId": "w1_cemetery", "transitionIn": "continuous" },
+    "part_02": { "worldId": "w3_river", "startWorldId": "w2_camp", "transitionIn": "continuous" },
+    "part_03": { "worldId": "w4_farms", "startWorldId": "w3_river", "transitionIn": "continuous" },
+    "part_04": { "worldId": "w4_farms", "startWorldId": "w4_farms", "transitionIn": "continuous" },
+    "part_05": { "worldId": "w5_citadel", "startWorldId": "w4_farms", "transitionIn": "glide" },
+    "part_06": { "worldId": "w5_citadel", "startWorldId": "w5_citadel", "transitionIn": "continuous" },
+    "part_07": { "worldId": "w4_farms", "startWorldId": "w5_citadel", "transitionIn": "whip_pan" },
+    "part_08": { "worldId": "w6_modern", "startWorldId": "w4_farms", "transitionIn": "glide" }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "project": "sleep_tv",
+  "fps": 30.0,
+  "sampleRate": 48000,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationSec": 390.896,
+  "totalFrames": 11727,
+  "partCount": 6,
+  "parts": [
+    {
+      "part": 1,
+      "id": "part_01",
+      "startFrame": 0,
+      "endFrame": 1817,
+      "frames": 1817,
+      "startSec": 0.0,
+      "endSec": 60.567,
+      "durationSec": 60.567,
+      "chapterTimestamp": "00:00",
+      "wordCount": 153,
+      "previewText": "Every night, this man turns on his television, not because he wants to watch something. In fact, within minutes, his eyes are closed. But on..."
+    },
+    {
+      "part": 2,
+      "id": "part_02",
+      "startFrame": 1817,
+      "endFrame": 4130,
+      "frames": 2313,
+      "startSec": 60.567,
+      "endSec": 137.667,
+      "durationSec": 77.1,
+      "chapterTimestamp": "01:01",
+      "wordCount": 204,
+      "previewText": "the message nobody replied to, the mistake he made at work, even something uncomfortable that happened years ago. His body is exhausted, but..."
+    },
+    {
+      "part": 3,
+      "id": "part_03",
+      "startFrame": 4130,
+      "endFrame": 5828,
+      "frames": 1698,
+      "startSec": 137.667,
+      "endSec": 194.267,
+      "durationSec": 56.6,
+      "chapterTimestamp": "02:18",
+      "wordCount": 146,
+      "previewText": "Researchers Alison Harvey and Susanna Payne tested an interesting technique on people experiencing insomnia. They asked participants to occu..."
+    },
+    {
+      "part": 4,
+      "id": "part_04",
+      "startFrame": 5828,
+      "endFrame": 7988,
+      "frames": 2160,
+      "startSec": 194.267,
+      "endSec": 266.267,
+      "durationSec": 72.0,
+      "chapterTimestamp": "03:14",
+      "wordCount": 185,
+      "previewText": "Imagine returning to an apartment after a difficult breakup. You open the door. Nobody greets you. You prepare dinner for one person. Then y..."
+    },
+    {
+      "part": 5,
+      "id": "part_05",
+      "startFrame": 7988,
+      "endFrame": 9449,
+      "frames": 1461,
+      "startSec": 266.267,
+      "endSec": 314.967,
+      "durationSec": 48.7,
+      "chapterTimestamp": "04:26",
+      "wordCount": 133,
+      "previewText": "But not everyone who sleeps with the television on is lonely or anxious. Some people simply enjoy background noise. Others are following a r..."
+    },
+    {
+      "part": 6,
+      "id": "part_06",
+      "startFrame": 9449,
+      "endFrame": 11727,
+      "frames": 2278,
+      "startSec": 314.967,
+      "endSec": 390.9,
+      "durationSec": 75.933,
+      "chapterTimestamp": "05:15",
+      "wordCount": 212,
+      "previewText": "Falling asleep doesn't make your body completely insensitive to its surroundings. Unexpected changes in sound can also disturb sleep, someti..."
+    }
+  ]
+}

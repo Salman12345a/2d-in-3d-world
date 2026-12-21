@@ -26,18 +26,20 @@ Run `teamwork/scripts/learn_compare.py` + `scripts/short_qa.py` and verify EVERY
 3. **Materials, Architectural Relief & Prop Realism (`03_materials_set`):**
    - **No Flat Toy Boxes (`ref_compare_sbs` realism rule!):** Houses/shops MUST show 3D relief (`addWindow3D` frames/muntins/shutters/curtains, `addDoor3D`, overhanging rafters, corner trim); rooms MUST show wainscoting/baseboards/wall frames/clutter (`addRoomInteriorTrim`, `addBookProp`, `addDeskClutter`); hero/midground trees MUST use forked branches (`addForkedTree`), not smooth spheres-on-a-stick; hero crates MUST carry iron brackets/rivets/stencils (`addRivetedCrate`).
    - Explicit close-up story props visible where narration calls for them (coin chest, empty nest, bowl, ledger/sign, books), zero blurry textures (`M <= 6`), backward signs, or furniture clipping.
-4. **Characters & Acting (`04_characters_rig`):**
-   - Sunlit heads bright (`V >= 0.86`), zero `NOINK` double-outlines, zero `1-frame side<->front` snaps, zero un-cued off-camera outfit swaps, zero clipped blades/props at `600x1000` canvas border.
-5. **Post-VFX & Optics (`05_post_vfx`):**
-   - Ink fraction `~1.8–3.0%` cleanly outlining 3D props/buildings while foreground/background blur optically (`Ink -> LensBlur`). Zero NaN artifacts or mid-speech WhipBlur smears.
+4. **Characters & Acting (`04_characters_rig`, Benchmarked vs `Astronauts` & `Flying Thunder` PDFs):**
+   - **Zero Character Blur (`cInf = 0` on multi-depth cast)** & open scalp/beard rim strokes (zero flat horizontal forehead/cheek chord lines on Elders, Kids, Caveman).
+   - Inspect a **`2f`-stepped `12–18` frame sequential motion strip** during Gate #1: verify living `breathe`, staggered `blink`, live syllabic `talk` mouth cycles while standing, 3-beat `tilt`/`squash`/eye-roll reactions, forward-back walk strides, `>= 1.25 m` speaker separation, `V >= 0.86`, zero `NOINK` double-outlines, zero `1f` side<->front snaps, and unclipped `600x1000` prop margins.
+5. **Post-VFX & Optics (`05_post_vfx`) & Set Anti-Z-Fighting:**
+   - In `two_tone`: Ink fraction `~1.8–3.0%`; in `pbr_2d`: zero world `InkPass`, clean `PCFSoftShadowMap` shadows, subtle muted diamond-tufted velvet (no glowing bullseyes), pilasters *between* signs (`no Z-fighting`), `detail=0` faceted cliffs, enclosed portal foyers (`no blank sky behind doors`), and dark walnut/crimson plaque grounds so `Bloom` doesn't blow lettering white.
 6. **Audio & Captions (`06_audio_captions`):**
-   - Final `.mp4` `LUFS` in `[-15.0, -14.0]`, `TP <= -1.0 dBTP`, captions readable, `#FFF500` active highlight working, thumbnails clean, `post_text.txt` zero emojis, old cut preserved as `*_v1.mp4`.
+   - Final `.mp4` `LUFS` in `[-15.0, -14.0]`, `TP <= -1.0 dBTP` (`TP=-2.0` pre-AAC), `HF (> 2.5 kHz) <= -35 dBFS` (zero raw white-noise hiss!), captions readable (`#FFF500` active highlight), thumbnails clean, `post_text.txt` zero emojis, old cut preserved as `*_v1.mp4`.
 
-## Pre-Render Stills Gate Protocol (`greedy3d` Standard!)
-Never approve full render from beat frames alone — ALSO require **transition-midpoint & corner-crop check stills** covering:
-- Doorway entries/exits + whip transition midpoints (confirm no 15-frame wall smears!)
-- Every tight close-up (confirm hero head/hat inside `[22%, 78%]` width & blade/prop margins unclipped!)
-- Indoor room key light check (confirm warm honey luminance & sun shafts rather than dull mauve gloom!)
+## Pre-Render Stills & Motion Strip Gate Protocol (`greedy3d` + PDF Standard!)
+Never approve full render from beat stills alone — ALSO require **transition-midpoint, corner-crop, AND `2f`-stepped motion strips**:
+- Doorway entries/exits + Portal Glide midpoints (confirm warm lit foyers behind arches — zero empty sky voids!) + whip midpoints.
+- Every tight close-up (confirm hero head/hat inside `[22%, 78%]` width, `>= 1.25 m` spacing, open hairlines, & sharp focus `cInf = 0` on every character!).
+- Indoor room key light & signage alignment (confirm zero pilaster/sign Z-fighting, warm honey luminance, and crisp plaque readability!).
+- **Sequential `2f` Motion Strip (`12–18` frames):** Verify living talk/breath/gesture/walk continuity before starting full render!
 
 ---
 

@@ -17,7 +17,8 @@
 | Continuous Hero-Follow & Portals | **`minHeroDist >= 1.75 m`**, **`maxAngPx <= 85 px/f`** (no whip teleports!) | Hero walks physically through connected doorways (`Lead-Dolly` exit instead of 180° interior flips); execute 180° turnarounds via outer circular orbit (`dist >= 4.5 m`) so `pos` and `look` never cross paths |
 | Screen-Safe Width & Sightlines | Face/hat center in **`[22%, 78%]` width**, **`>= 90%` on-screen hero/prop presence** | Zero border-cropped heads (`greedy3d f=745`); verify `0` beam/wall/tree obstructions & keep `HERO_PATH` smooth (`8f` `"crouch"` ease into resting/despair poses) |
 | Caption Lower-Third Framing | Subject center **`30%–52%` from top** | Keep main faces/actions above `MarginV 430` caption band so yellow text never covers faces |
-| Focus Target (`dofAt`) | Locks cleanly onto active speaker or closeup prop | Smooth `lerp` focus distance (`80–120 ms` / `3–4f` rack focus) during handoffs |
+| Focus Target (`dofAt`) & Zero Char Blur | **`cInf = 0` when cast spans multiple depths** | Keep foreground/midground/background speakers tack-sharp (`no blurred actors!`); lock smooth `3–4f` rack focus only when background is purely architectural |
+| Portal Camera Glides (`WhipBlur = 0`) | **`<= 2` max per video** | Only for physically matched portal fly-throughs (e.g., doorway/arch with full foyer depth behind it, or portrait-frame portal match) — never into blank sky voids! |
 
 ---
 

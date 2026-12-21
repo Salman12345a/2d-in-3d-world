@@ -114,3 +114,14 @@
   - `learn_compare.py`: **`11/13 PASS`, `2 WARN`, `0 FAIL`** — `C*ab lit p50 = 33.242` (**`PASS` vs `33.800` ref**), `Radial Vignette = 0.858` (**`PASS` vs `0.856` ref**), `Y' p99 = 0.940` (`PASS`), `Hasler Colourfulness = 80.170` (`PASS`), `Shadow b* = -4.249` (`PASS`), `Dark Ink = 1.546%` (`PASS`), `Static Holds = 0.000` (`PASS`), `Abrupt Hard Cuts = 0.000` (`PASS`).
   - **Math Pre-Check Verified Across `1,428` Frames:** `maxAngPx = 84.7 px/f`, `minHeroDist = 1.78 m` (`f=904`), continuous physical `HERO_PATH` walk across Zone A -> Cottage East Archway -> Lead-Dolly exit -> Zone C Highway -> outer circular orbit (`>= 5 m`) onto Zone D Inn, with `WhipBlur` raised `52 -> 95 px/f` in `Clever.tsx`.
   - **2 Remaining `WARN` Deltas Queued for Video #5:** (1) `Y' p50 = 0.648` vs `0.571` (`-0.02` on `day` `ky[3]`), (2) `Subject Blur-Smear Samples = 2` (tighten Hero-lock framing during `f=936..952` pan-aways to construction crews so Hero doesn't step near left edge).
+
+---
+
+## Shared Cross-Pipeline Upgrades (From Long-Form `pbr_2d` + PDF 30fps Contact-Sheet Study — Active Across `teamwork/`!)
+1. **Soft-PBR 3D World + Curved-Normal 2D Cast (`--base pbr_2d` in `team_sandbox.py`):**
+   - Supported cleanly alongside `two_tone`: uses `src/longform/pbr_base/` (`pbr_kit.ts`, `pbr_lights.ts`, `pbr_actors.ts`, `toon.ts`) for smooth `MeshStandardMaterial` wet surfaces, chrome/brass trims, `PMREM RoomEnvironment`, glowing backlit storefronts/interiors, and `PlaneGeometry(w, h, 10, 1)` cylindrical normals on 2D shadow-receiving billboards (`zero world InkPass`, `zero .glb` dependencies).
+2. **PDF-Benchmarked Living Character Acting (`Astronauts_30fps_Contact_Sheets.pdf` + `Flying_Thunder_30fps_Contact_Sheets.pdf` -> `04_characters_rig.md`):**
+   - Eliminated frozen `"stand"` mouths/arms (`phase=0` bug) by passing `frame` into `PbrCastManager.sync(..., f)` (`breathe`, staggered `3f blink`, syllabic `talk`, conversational beat-palm `swing`), exposing 2-axis eye-rolls (`lookY`), reaction `tilt`/`squash`, shock crown ticks, `3/4` forward-back `strideOff` walks, `>= 1.25 m` speaker spacing, and open hairline/beard rim strokes (`no forehead/cheek chords`).
+3. **Zero Character Blur (`cInf = 0`), Enclosed Sets & Clean Audio (`RULES.md`, `01`–`07`):**
+   - Never blur speaking characters at different Z depths (`cInf = 0` on cast planes); keep portal foyers enclosed (never empty horizon sky), pilasters clear of signs (`no Z-fighting`), boulders faceted (`detail=0`), diamond-tufted velvet subtle (no bright bullseyes), and Foley filtered via `audio/dsp.py` (`HF > 2.5 kHz <= -35 dBFS`, `TP=-2.0` pre-AAC).
+   - Dual Pre-Render Gate now mandates inspecting a **`2f`-stepped sequential motion strip** alongside static stills before full 2K renders!

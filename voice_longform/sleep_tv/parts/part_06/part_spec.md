@@ -1,0 +1,8 @@
+# sleep_tv — part_06 (`05:15` .. `06:31`)
+
+- **Frames:** `2278` frames (`global f=9449..11726` @ 30fps)
+- **Duration:** `75.933 s` (`t0=314.967s` -> `t1=390.900s`)
+- **Handoff Rule:** Seed `startState` from `part_05.endState`
+- **Spoken Text (212 words):**
+
+> Falling asleep doesn't make your body completely insensitive to its surroundings. Unexpected changes in sound can also disturb sleep, sometimes without leaving a clear memory of waking up. So the very thing that makes falling asleep easier might make staying asleep peacefully more difficult. Does that mean our character should immediately abandon his nightly routine? Not necessarily. Perhaps he could begin by replacing the glowing screen with quiet, familiar audio and setting it to stop automatically. Over time, he could experiment with shorter listening periods and a more consistent bedtime routine. And if persistent worries or insomnia continue interfering with his life, professional support could help him address the underlying problem. Now imagine our character lying in bed again. The television is finally dark. A familiar voice plays softly for a little while before gradually fading away. For the first time in a long time, he's learning that comfort doesn't require keeping a screen illuminated until morning. Because perhaps he was never particularly interested in what was happening on television. Perhaps he simply needed somewhere for his attention to rest, or something that made the night feel a little less lonely. Sometimes, the most revealing thing about a person's habits isn't what they keep doing. It's what they feel when they stop.

@@ -1,0 +1,41 @@
+{
+  "project": "kingdom",
+  "baseWorld": "pbr_2d",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "plannedWhips": [
+    [2140, 2142],
+    [4623, 4629],
+    [7164, 7170],
+    [9201, 9207]
+  ],
+  "plannedCues": [],
+  "parts": {
+    "part_01": {
+      "worldId": "w1_bridge",
+      "startWorldId": "w1_bridge",
+      "transitionIn": "continuous"
+    },
+    "part_02": {
+      "worldId": "w2_workshop",
+      "startWorldId": "w2_workshop",
+      "transitionIn": "whip_pan"
+    },
+    "part_03": {
+      "worldId": "w3_treasury",
+      "startWorldId": "w2_workshop",
+      "transitionIn": "continuous"
+    },
+    "part_04": {
+      "worldId": "w4_square_farm",
+      "startWorldId": "w3_treasury",
+      "transitionIn": "continuous"
+    },
+    "part_05": {
+      "worldId": "w4_square_farm",
+      "startWorldId": "w4_square_farm",
+      "transitionIn": "continuous"
+    }
+  }
+}

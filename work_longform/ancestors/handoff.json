@@ -1,0 +1,50 @@
+{
+  "project": "ancestors",
+  "baseWorld": "clever",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "plannedWhips": [
+    [1564, 1572],
+    [3539, 3545],
+    [4559, 4565],
+    [5840, 5846],
+    [7239, 7245],
+    [8029, 8035]
+  ],
+  "parts": {
+    "part_01": {
+      "worldId": "w1_modern",
+      "transitionIn": "continuous",
+      "endState": { "camPos": [2.1, 2.1, -0.55], "camLook": [1.45, 1.68, -3.45] }
+    },
+    "part_02": {
+      "worldId": "w2_camp",
+      "transitionIn": "whip_pan",
+      "endState": { "camPos": [-2.35, 1.88, 4.95], "camLook": [-0.7, 1.32, 0.65] }
+    },
+    "part_03": {
+      "worldId": "w2_camp",
+      "transitionIn": "continuous",
+      "endState": { "camPos": [-2.3, 1.85, 3.8], "camLook": [-0.2, 1.28, 0.2] }
+    },
+    "part_04": {
+      "startWorldId": "w2_camp",
+      "worldId": "w4_study",
+      "transitionIn": "continuous",
+      "endState": { "camPos": [-1.65, 1.98, -5.2], "camLook": [-0.55, 1.32, -11.2] }
+    },
+    "part_05": {
+      "startWorldId": "w4_study",
+      "worldId": "w6_cave",
+      "transitionIn": "continuous",
+      "endState": { "camPos": [1.55, 1.42, 7.85], "camLook": [0.0, 0.58, 6.05] }
+    },
+    "part_06": {
+      "startWorldId": "w6_cave",
+      "worldId": "w6_cave",
+      "transitionIn": "continuous",
+      "endState": { "camPos": [0.85, 2.85, -2.8], "camLook": [0.0, 0.55, -18.0] }
+    }
+  }
+}

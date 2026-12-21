@@ -1,0 +1,8 @@
+# sleep_tv — part_02 (`01:01` .. `02:18`)
+
+- **Frames:** `2313` frames (`global f=1817..4129` @ 30fps)
+- **Duration:** `77.100 s` (`t0=60.567s` -> `t1=137.667s`)
+- **Handoff Rule:** Seed `startState` from `part_01.endState`
+- **Spoken Text (204 words):**
+
+> the message nobody replied to, the mistake he made at work, even something uncomfortable that happened years ago. His body is exhausted, but his mind behaves as though the day has just begun. Psychologists call this rumination. It's when the mind repeatedly returns to distressing experiences without necessarily finding a solution. Psychologist Peggy Zakola and her colleagues investigated how this affects sleep. After exposing volunteers to a stressful experience, they examined how long it took them to fall asleep. People who tended to dwell on negative experiences took longer to drift off, particularly when they continued thinking about the stressful event. Interestingly, the difficulty was mainly associated with getting to sleep, rather than how long they slept overall. For our character, the television offers a convenient escape. Instead of replaying his mistakes, his attention moves towards somebody else's conversation. His problems haven't disappeared. They've simply become less prominent. But here's where things become strange. He has hundreds of television shows available. Yet every night, he chooses the same comedy. He already knows the characters. He knows the jokes. He even knows what they're about to say. Why would someone deliberately choose something so predictable? Because sometimes, predictability is exactly what an exhausted mind wants.

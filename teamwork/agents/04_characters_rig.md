@@ -12,8 +12,11 @@
 | Render Layer | **`NOINK = 3`** on every Actor card | Prevents `InkPass` from double-outlining already plum-inked Canvas2D characters |
 | Ink Stroke Aesthetic | Dark plum `#2b1c26` / `#0b0a0c` crisp contour | Match `cartoon-3d-short` bold bean-head card silhouette + crisp white eye sclera |
 | Sunlit Head Brightness | **HSV `V >= 0.86`** | Keep faces/hats bright and expressive (`cardshade`, NEVER raw unlit washed-out `MeshBasicMaterial`!) |
-| Zero Dead `stand` Loops | **0% idle statue poses** | Every visible beat uses purposeful mode/props: `walk`, `carry`, `inspect`, `point`, `gasp`, `reach`, `chop`, `kneel`, `count` |
-| Blink & Head Micro-Motion | Organic blink every `2.5–4.0s` (`4f` closed) + idle sway/nod | Characters look alive even while listening or waiting for an event |
+| Zero Dead `stand` Loops (**Zero-Statue Rule**) | **0% frozen statue beats** | Never freeze standing speakers (`phase=0` bug!): pass `frame` into cast sync (`PbrCastManager.sync(..., f)`) so idle `breathe`, staggered `3f blink`, frame-driven syllabic `talk`, and beat-palm `swing` keep every character alive; cycle active `armMode` (`point`, `offer`, `refuse`, `smartGrin`, `count`, `cheer`, `shock`, `scowl`) every 1–2s! |
+| 3-Beat Physical Action Arcs (`PDF Motion Standard`) | **Anticipation -> Peak Tilt/Squash -> Hold** | Benchmarked against `Astronauts_30fps_Contact_Sheets.pdf` (`1,836f`) & `Flying_Thunder_30fps_Contact_Sheets.pdf` (`1,772f`): drive `tilt` (`-18..+18 deg`), `squash` (`-0.18..+0.18`), radial shock ticks, `sweat`, and 2-axis `look`/`lookY` (`eye-roll -0.7`) across `~1s` windows! |
+| 3/4 Walk Stride & Conversational Space | **Forward-back `strideOff` + `>= 1.25 m` gap** | Zero sideways leg-skating (`bodyFront` alternating stride + `1.35x` arm swing); stop conversational pairs `>= 1.25 m` apart before turning (`no overlapping ribs!`) |
+| Open Rim Hairlines & Jawlines | **No forehead/cheek chord lines** | Trace `bun`, `grandma_bun`, `pigtails`, `caveman` caps and beards with open strokes (`p.stroke`), keeping faces clean |
+| Zero Character Blur & Curved Normals (`pbr_2d`) | **`cInf = 0` + cylindrical normals** | Keep `dofAt` `cInf = 0` when cast spans multiple depths; bend card normals (`10x1` subdivisions) in `pbr_2d` so key & lantern light sculpt faces smoothly |
 | Color Pop vs Environment | Distinct high-chroma garment accents (`C*ab ~40–65`) | Never dress a farmer in the exact mud-brown of his own barn walls; pop with warm vest, scarf, hat ribbon, or contrasting shirt |
 
 ---
@@ -42,8 +45,9 @@
 ---
 
 ## Reference Training Material
-- Study: `references/reports/characters.md`, `references/reports/lighting.md` (Section: Card Shade).
-- Visual study sheets: `short01_sheet.jpg`, `short02_sheet.jpg`, `short04_sheet.jpg`, `short05_sheet.jpg`, `short12_sheet.jpg`, `short13_sheet.jpg` (study exaggeration of brows, sweat drops, outstretched pointing arms, and expressive chunky proportions).
+- Study: `references/reports/characters.md`, `references/reports/lighting.md` (Section: Card Shade), `references/sheets/Astronauts_30fps_Contact_Sheets.pdf`, `references/sheets/Flying_Thunder_30fps_Contact_Sheets.pdf` (benchmark `2f`-stepped 3-beat reactions, upward eye-rolls, spine tilt/recoil, and beat-palm pacing!).
+- Visual study sheets: `short01_sheet.jpg`, `short02_sheet.jpg`, `short04_sheet.jpg`, `short05_sheet.jpg`, `short12_sheet.jpg`, `short13_sheet.jpg`.
+- Also read **`longform/agents/02_character_acting.md`** for exact `ActorFrame` acting parameter ranges (`tilt`, `squash`, `lookY`, `sweat`, `swing`) already implemented in `src/longform/pbr_base/`.
 
 ---
 

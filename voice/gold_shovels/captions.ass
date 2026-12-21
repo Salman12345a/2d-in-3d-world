@@ -1,0 +1,150 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00180F14,&H96000000,-1,0,0,0,100,100,1.00,0,1,7.00,4.00,2,60,60,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EVERYONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.30,0:00:00.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}RUSHED{\c&HFFFFFF&} INTO
+Dialogue: 0,0:00:00.58,0:00:00.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}RUSHED {\c&H00F5FF&}INTO{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.84,0:00:00.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&} MOUNTAINS
+Dialogue: 0,0:00:00.96,0:00:01.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}THE {\c&H00F5FF&}MOUNTAINS{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.30,0:00:01.62,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SEARCHING{\c&HFFFFFF&} FOR
+Dialogue: 0,0:00:01.62,0:00:01.88,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SEARCHING {\c&H00F5FF&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.88,0:00:02.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.52,0:00:02.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} ONE MAN
+Dialogue: 0,0:00:02.66,0:00:02.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUT {\c&H00F5FF&}ONE{\c&HFFFFFF&} MAN
+Dialogue: 0,0:00:02.84,0:00:03.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUT ONE {\c&H00F5FF&}MAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.12,0:00:03.36,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SPENT{\c&HFFFFFF&} HIS
+Dialogue: 0,0:00:03.36,0:00:03.56,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SPENT {\c&H00F5FF&}HIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.56,0:00:03.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}ENTIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.76,0:00:04.42,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SAVINGS{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.42,0:00:04.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BUYING{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.78,0:00:05.64,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SHOVELS{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.64,0:00:05.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HIS{\c&HFFFFFF&} BROTHER
+Dialogue: 0,0:00:05.78,0:00:06.02,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HIS {\c&H00F5FF&}BROTHER{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.02,0:00:06.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}LAUGHED{\c&HFFFFFF&} AT
+Dialogue: 0,0:00:06.28,0:00:06.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}LAUGHED {\c&H00F5FF&}AT{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.58,0:00:07.15,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HIM{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.20,0:00:07.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}THERE'S{\c&HFFFFFF&} GOLD
+Dialogue: 0,0:00:07.68,0:00:07.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}THERE'S {\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.90,0:00:08.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}UNDER{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:08.12,0:00:08.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}UNDER {\c&H00F5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.28,0:00:08.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}GROUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.60,0:00:08.86,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}AND{\c&HFFFFFF&} YOU'RE
+Dialogue: 0,0:00:08.86,0:00:08.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}AND {\c&H00F5FF&}YOU'RE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.98,0:00:09.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BUYING{\c&HFFFFFF&} PIECES
+Dialogue: 0,0:00:09.22,0:00:09.48,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUYING {\c&H00F5FF&}PIECES{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.48,0:00:09.72,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}OF{\c&HFFFFFF&} IRON?
+Dialogue: 0,0:00:09.72,0:00:10.47,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}OF {\c&H00F5FF&}IRON?{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.50,0:00:10.72,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}AT{\c&HFFFFFF&} FIRST
+Dialogue: 0,0:00:10.72,0:00:11.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}AT {\c&H00F5FF&}FIRST{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.32,0:00:11.48,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}NOBODY{\c&HFFFFFF&} BOUGHT
+Dialogue: 0,0:00:11.48,0:00:11.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}NOBODY {\c&H00F5FF&}BOUGHT{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.78,0:00:11.94,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HIS{\c&HFFFFFF&} SHOVELS
+Dialogue: 0,0:00:11.94,0:00:12.64,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HIS {\c&H00F5FF&}SHOVELS{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.64,0:00:12.72,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} RAN OUT
+Dialogue: 0,0:00:12.72,0:00:12.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HE {\c&H00F5FF&}RAN{\c&HFFFFFF&} OUT
+Dialogue: 0,0:00:12.84,0:00:13.00,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HE RAN {\c&H00F5FF&}OUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.00,0:00:13.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}OF{\c&HFFFFFF&} MONEY AND
+Dialogue: 0,0:00:13.08,0:00:13.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}OF {\c&H00F5FF&}MONEY{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:13.30,0:00:13.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}OF MONEY {\c&H00F5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.52,0:00:13.62,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}WAS{\c&HFFFFFF&} FORCED TO
+Dialogue: 0,0:00:13.62,0:00:13.82,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}WAS {\c&H00F5FF&}FORCED{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:13.82,0:00:14.06,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}WAS FORCED {\c&H00F5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.06,0:00:14.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SLEEP{\c&HFFFFFF&} INSIDE
+Dialogue: 0,0:00:14.30,0:00:14.44,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SLEEP {\c&H00F5FF&}INSIDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.44,0:00:14.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HIS{\c&HFFFFFF&} LITTLE
+Dialogue: 0,0:00:14.78,0:00:14.92,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HIS {\c&H00F5FF&}LITTLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.92,0:00:15.63,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SHOP{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.78,0:00:16.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}THEN{\c&HFFFFFF&} RUMOURS
+Dialogue: 0,0:00:16.08,0:00:16.34,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}THEN {\c&H00F5FF&}RUMOURS{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.34,0:00:16.70,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SPREAD{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:16.70,0:00:16.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SPREAD {\c&H00F5FF&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.90,0:00:17.18,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SOMEONE{\c&HFFFFFF&} HAD
+Dialogue: 0,0:00:17.18,0:00:17.44,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SOMEONE {\c&H00F5FF&}HAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.44,0:00:17.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}DISCOVERED{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.74,0:00:18.51,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.56,0:00:18.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HUNDREDS{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:18.84,0:00:19.02,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HUNDREDS {\c&H00F5FF&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.02,0:00:19.24,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}PEOPLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.24,0:00:19.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}ARRIVED{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.52,0:00:20.35,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}OVERNIGHT!{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.50,0:00:20.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} THERE WAS
+Dialogue: 0,0:00:20.58,0:00:20.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUT {\c&H00F5FF&}THERE{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:20.66,0:00:20.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUT THERE {\c&H00F5FF&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.76,0:00:20.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}A{\c&HFFFFFF&} PROBLEM
+Dialogue: 0,0:00:20.84,0:00:21.56,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}A {\c&H00F5FF&}PROBLEM{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.56,0:00:21.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}THEY{\c&HFFFFFF&} HAD
+Dialogue: 0,0:00:21.66,0:00:21.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}THEY {\c&H00F5FF&}HAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:22.00,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}NOTHING{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:22.00,0:00:22.20,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}NOTHING {\c&H00F5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.20,0:00:22.38,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}DIG{\c&HFFFFFF&} WITH
+Dialogue: 0,0:00:22.38,0:00:22.98,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}DIG {\c&H00F5FF&}WITH{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.98,0:00:23.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}WITHIN{\c&HFFFFFF&} HOURS
+Dialogue: 0,0:00:23.28,0:00:23.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}WITHIN {\c&H00F5FF&}HOURS{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.58,0:00:24.02,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EVERY{\c&HFFFFFF&} SHOVEL
+Dialogue: 0,0:00:24.02,0:00:24.38,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}EVERY {\c&H00F5FF&}SHOVEL{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.38,0:00:24.60,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}WAS{\c&HFFFFFF&} SOLD
+Dialogue: 0,0:00:24.60,0:00:25.31,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}WAS {\c&H00F5FF&}SOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.34,0:00:25.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}AS{\c&HFFFFFF&} MORE
+Dialogue: 0,0:00:25.40,0:00:25.54,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}AS {\c&H00F5FF&}MORE{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.54,0:00:25.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}PEOPLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.74,0:00:26.36,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}ARRIVED{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.36,0:00:26.42,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} BEGAN
+Dialogue: 0,0:00:26.42,0:00:26.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HE {\c&H00F5FF&}BEGAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.58,0:00:26.88,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SELLING{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.88,0:00:27.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BOOTS{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.46,0:00:27.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}ROPES{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.90,0:00:27.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}AND{\c&HFFFFFF&} MINING
+Dialogue: 0,0:00:27.96,0:00:28.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}AND {\c&H00F5FF&}MINING{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.10,0:00:28.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EQUIPMENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.50,0:00:29.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}MONTHS{\c&HFFFFFF&} LATER
+Dialogue: 0,0:00:29.10,0:00:29.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}MONTHS {\c&H00F5FF&}LATER{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.76,0:00:30.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EXHAUSTED{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.12,0:00:30.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}MINERS{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.40,0:00:30.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}RETURNED{\c&HFFFFFF&} WITH
+Dialogue: 0,0:00:30.84,0:00:31.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}RETURNED {\c&H00F5FF&}WITH{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.10,0:00:31.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EMPTY{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.32,0:00:32.13,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}POCKETS{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.24,0:00:32.34,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EVEN{\c&HFFFFFF&} HIS
+Dialogue: 0,0:00:32.34,0:00:32.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}EVEN {\c&H00F5FF&}HIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.46,0:00:32.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BROTHER{\c&HFFFFFF&} HAD
+Dialogue: 0,0:00:32.76,0:00:32.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BROTHER {\c&H00F5FF&}HAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.90,0:00:33.08,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}FOUND{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.08,0:00:33.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}NOTHING{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.80,0:00:33.86,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BUT{\c&HFFFFFF&} THE MAN
+Dialogue: 0,0:00:33.86,0:00:33.94,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUT {\c&H00F5FF&}THE{\c&HFFFFFF&} MAN
+Dialogue: 0,0:00:33.94,0:00:34.14,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}BUT THE {\c&H00F5FF&}MAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.14,0:00:34.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}WHO{\c&HFFFFFF&} NEVER DUG
+Dialogue: 0,0:00:34.30,0:00:34.54,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}WHO {\c&H00F5FF&}NEVER{\c&HFFFFFF&} DUG
+Dialogue: 0,0:00:34.54,0:00:34.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}WHO NEVER {\c&H00F5FF&}DUG{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.74,0:00:34.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}A{\c&HFFFFFF&} SINGLE HOLE
+Dialogue: 0,0:00:34.90,0:00:35.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}A {\c&H00F5FF&}SINGLE{\c&HFFFFFF&} HOLE
+Dialogue: 0,0:00:35.10,0:00:35.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}A SINGLE {\c&H00F5FF&}HOLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.46,0:00:35.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HAD{\c&HFFFFFF&} BUILT A
+Dialogue: 0,0:00:35.76,0:00:35.94,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HAD {\c&H00F5FF&}BUILT{\c&HFFFFFF&} A
+Dialogue: 0,0:00:35.94,0:00:36.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HAD BUILT {\c&H00F5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.10,0:00:36.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SUCCESSFUL{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.28,0:00:37.35,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}BUSINESS{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.44,0:00:37.64,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}EVERYONE{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:37.64,0:00:37.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}EVERYONE {\c&H00F5FF&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.90,0:00:38.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SEARCHING{\c&HFFFFFF&} FOR
+Dialogue: 0,0:00:38.10,0:00:38.36,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SEARCHING {\c&H00F5FF&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.36,0:00:39.03,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}GOLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.12,0:00:39.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}HE{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:39.22,0:00:39.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}HE {\c&H00F5FF&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.46,0:00:39.70,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}SELLING{\c&HFFFFFF&} THEM
+Dialogue: 0,0:00:39.70,0:00:39.88,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}SELLING {\c&H00F5FF&}THEM{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.88,0:00:40.00,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.00,0:00:40.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}OPPORTUNITY{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.28,0:00:40.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}{\c&H00F5FF&}TO{\c&HFFFFFF&} FIND IT
+Dialogue: 0,0:00:40.66,0:00:40.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}TO {\c&H00F5FF&}FIND{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:40.90,0:00:41.48,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}TO FIND {\c&H00F5FF&}IT{\c&HFFFFFF&}

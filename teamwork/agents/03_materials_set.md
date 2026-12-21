@@ -30,9 +30,12 @@ Always import and use the upgraded modular realism kit via `../../../src/shared/
    - Model separate wall lintels + jambs leaving wide open doorways (`>= 2.8 m × 3.2 m`) AND open windows (`>= 1.6 m`) looking onto dressed orchard/street layers (`NEVER` empty flat green grass outside back windows!).
    - Stain indoor timber planks/walls warm sunlit honey-cedar (`#c98552..#df9f6b`) rather than muted plum/red-brown so indoor shadows stay luminous and readable under `golden` and `twilight` lighting!
    - Dress interiors with soft volumetric **golden sunbeam shafts (`NOINK` additive gradient planes)** pouring diagonally through doorways and skylights.
-2. **Hero Storytelling Close-Up Props (`short01`, `short02`, `short07`, `short12`):**
+2. **Zero Flat Grass Plains, Faceted Cliffs & Zero Sign Z-Fighting (`short01`/`short02`/`w1..w6` Lessons):**
+   - **Never leave bare empty horizons:** Enclose outdoors with terraced low-poly faceted rock/cliff clusters (`DodecahedronGeometry(r, 0)` with `flatShading: true` — NEVER smooth marshmallow sphere rocks!), orchard trees, boundary walls, and distant dusk buildings; enclose portal tunnels with warm lit foyer interiors (`never blank sky behind doorways!`).
+   - **Subtle Tufted Walls & Clean Signage Placement:** Keep diamond-tufted velvet dark and matte-pinned (never bright glowing bullseye polka-dots!), keep decorative brass pilasters strictly *between* marquee signs (`never sharing X/Z coordinates` causing Z-fighting), and fit stencil typography (`RICH GRAVE`, `CROWN TRIBUTE`, `CAFE`) cleanly inside frame borders!
+3. **Hero Storytelling Close-Up Props (`short01`, `short02`, `short07`, `short12`):**
    - Reference shorts cut/push in cleanly on expressive props (coin stacks pouring across counter, gleaming broth bowl, cracked/empty straw nest, bells, certificates). Craft multi-part hero props (`<= 20` clean primitives per hero prop) specifically angled for close-ups so every spoken plot point has a crisp visual centerpiece!
-3. **Foreground Framing & Zero Line-of-Sight Blockers:**
+4. **Foreground Framing & Zero Line-of-Sight Blockers:**
    - Place foreground bokeh framing silhouettes (`0.3–0.5x` focus dist: fence rails, archway beams, foliage) carefully beside spline edges — AND check all trees/wells/posts against `sightRays` so NO courtyard well or tree canopy blocks hero action during crane sweeps (`greedy3d f=536` lesson!).
    - Flip/check normal winding (`-Z` / camera-facing) on every painted signboard (`marketSign`, notices) so text faces the approaching lens cleanly.
 

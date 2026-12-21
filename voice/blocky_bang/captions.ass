@@ -1,0 +1,96 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial Rounded MT Bold,93,&H0000F5FF,&H0000F5FF,&H00161212,&H96000000,-1,0,0,0,100,100,0.5,0,1,8.67,4.67,2,85,85,453,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The last
+Dialogue: 0,0:00:00.32,0:00:00.70,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bus in
+Dialogue: 0,0:00:00.70,0:00:01.40,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Wrongside Town
+Dialogue: 0,0:00:01.40,0:00:01.96,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}only stops
+Dialogue: 0,0:00:01.96,0:00:02.44,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}when someone
+Dialogue: 0,0:00:02.44,0:00:02.86,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}tells a
+Dialogue: 0,0:00:02.86,0:00:03.35,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}lie
+Dialogue: 0,0:00:03.60,0:00:04.06,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Jo found
+Dialogue: 0,0:00:04.06,0:00:04.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}that out
+Dialogue: 0,0:00:04.32,0:00:04.56,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}when he
+Dialogue: 0,0:00:04.56,0:00:04.95,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}yelled
+Dialogue: 0,0:00:05.02,0:00:05.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}I did
+Dialogue: 0,0:00:05.22,0:00:05.77,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}my homework
+Dialogue: 0,0:00:06.04,0:00:06.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The doors
+Dialogue: 0,0:00:06.28,0:00:06.82,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}opened so
+Dialogue: 0,0:00:06.82,0:00:07.32,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}fast he
+Dialogue: 0,0:00:07.32,0:00:07.66,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}fell off
+Dialogue: 0,0:00:07.66,0:00:08.25,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the curb
+Dialogue: 0,0:00:08.54,0:00:09.41,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}I laughed
+Dialogue: 0,0:00:09.84,0:00:10.14,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Then I
+Dialogue: 0,0:00:10.14,0:00:10.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}saw Mia
+Dialogue: 0,0:00:10.50,0:00:10.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}through the
+Dialogue: 0,0:00:10.84,0:00:11.45,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}back window
+Dialogue: 0,0:00:11.62,0:00:11.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}She was
+Dialogue: 0,0:00:11.80,0:00:12.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}banging on
+Dialogue: 0,0:00:12.28,0:00:12.85,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the glass
+Dialogue: 0,0:00:13.18,0:00:13.42,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Inside
+Dialogue: 0,0:00:13.42,0:00:13.92,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}an old
+Dialogue: 0,0:00:13.92,0:00:14.34,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}woman was
+Dialogue: 0,0:00:14.34,0:00:14.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}pointing at
+Dialogue: 0,0:00:14.76,0:00:15.29,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}a sign
+Dialogue: 0,0:00:15.46,0:00:15.76,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Tell the
+Dialogue: 0,0:00:15.76,0:00:16.24,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}truth to
+Dialogue: 0,0:00:16.24,0:00:16.81,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}get off
+Dialogue: 0,0:00:17.18,0:00:17.67,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Mia shouted
+Dialogue: 0,0:00:17.80,0:00:18.10,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}my name
+Dialogue: 0,0:00:18.10,0:00:18.81,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}is Mia
+Dialogue: 0,0:00:19.00,0:00:19.36,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The bus
+Dialogue: 0,0:00:19.36,0:00:20.09,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}sped up
+Dialogue: 0,0:00:20.10,0:00:20.58,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}That sign
+Dialogue: 0,0:00:20.58,0:00:20.80,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}was a
+Dialogue: 0,0:00:20.80,0:00:21.33,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}trap
+Dialogue: 0,0:00:21.52,0:00:21.90,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Jo ran
+Dialogue: 0,0:00:21.90,0:00:22.20,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}ahead to
+Dialogue: 0,0:00:22.20,0:00:22.42,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the next
+Dialogue: 0,0:00:22.42,0:00:22.89,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}stop
+Dialogue: 0,0:00:22.92,0:00:23.22,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}I'm not
+Dialogue: 0,0:00:23.22,0:00:23.75,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}scared
+Dialogue: 0,0:00:23.88,0:00:24.35,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}He yelled
+Dialogue: 0,0:00:24.54,0:00:24.78,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The brakes
+Dialogue: 0,0:00:24.78,0:00:25.37,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}screamed
+Dialogue: 0,0:00:25.94,0:00:26.06,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Mia jumped
+Dialogue: 0,0:00:26.06,0:00:26.59,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}off
+Dialogue: 0,0:00:26.68,0:00:26.86,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The old
+Dialogue: 0,0:00:26.86,0:00:27.24,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}woman grabbed
+Dialogue: 0,0:00:27.24,0:00:27.70,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}my hand
+Dialogue: 0,0:00:27.70,0:00:28.04,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}and jumped
+Dialogue: 0,0:00:28.04,0:00:28.54,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}after her
+Dialogue: 0,0:00:28.54,0:00:29.16,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}Then the
+Dialogue: 0,0:00:29.16,0:00:29.54,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}bus pulled
+Dialogue: 0,0:00:29.54,0:00:30.01,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}away
+Dialogue: 0,0:00:30.36,0:00:30.46,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}There were
+Dialogue: 0,0:00:30.46,0:00:30.86,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}kids in
+Dialogue: 0,0:00:30.86,0:00:31.73,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}every window
+Dialogue: 0,0:00:31.80,0:00:32.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}None of
+Dialogue: 0,0:00:32.12,0:00:32.28,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}them were
+Dialogue: 0,0:00:32.28,0:00:32.52,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}banging
+Dialogue: 0,0:00:32.52,0:00:33.11,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}anymore
+Dialogue: 0,0:00:33.24,0:00:33.50,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}They were
+Dialogue: 0,0:00:33.50,0:00:34.01,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}listening
+Dialogue: 0,0:00:34.26,0:00:34.48,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}I ran
+Dialogue: 0,0:00:34.48,0:00:35.14,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}after it
+Dialogue: 0,0:00:35.14,0:00:35.36,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}I don't
+Dialogue: 0,0:00:35.36,0:00:35.74,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}care what
+Dialogue: 0,0:00:35.74,0:00:36.16,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}happens to
+Dialogue: 0,0:00:36.16,0:00:36.57,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}you
+Dialogue: 0,0:00:36.62,0:00:36.84,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}The brake
+Dialogue: 0,0:00:36.84,0:00:37.24,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}lights came
+Dialogue: 0,0:00:37.24,0:00:37.85,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}on again
+Dialogue: 0,0:00:38.04,0:00:38.30,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}This time
+Dialogue: 0,0:00:38.30,0:00:38.68,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}the doors
+Dialogue: 0,0:00:38.68,0:00:39.12,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}opened on
+Dialogue: 0,0:00:39.12,0:00:39.91,Cap,,0,0,0,,{\fscx108\fscy108\t(0,65,\fscx100\fscy100)}both sides

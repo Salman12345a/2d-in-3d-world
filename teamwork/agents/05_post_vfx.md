@@ -13,9 +13,9 @@
 | Pass Ordering | **`RenderPass -> Ink -> Whip -> LensBlur -> Bloom + Tone + Grade`** | `InkPass` MUST run before `LensBlur` so foreground/background outlines defocus optically! |
 | Ink Color & Width | `#0b0a0c`, **`widthNear 3.4 -> widthFar 2.2` px @ 1080** (`6–90 m`) | Scales smoothly with resolution (`2K 1440` scales stroke width proportionally so lines don't turn hair-thin!) |
 | Ink Crease & Fade | `creaseScale 0.68`, `concaveGain 0.7` (out) / `0.16–0.20` (in), fade `150–450 m` | Target **`~2.0–2.6%`** dark ink fraction (`pipeline` dipped slightly low at `1.484%`; nudge `widthNear 3.5–3.7` & `creaseScale` up gently) |
-| LensBlur (`cInf`) | **`12–14` CU/MS**, **`8` FS**, **`5` WS**, **`0` aerials** | Thin-lens gather saturating around **`~3x` focus distance**; zero blur haloing on in-focus subject! |
-| WhipBlur | **High threshold (`>= 95 px/f` @720p for continuous Hero-follow; `>= 56 px/f` only if intentional silent whip) & soft gain (`<= 0.30–0.45`)** | Keeps continuous orbital & portal tracking dollies (`<= 85 px/f`) razor-sharp (`clever` V2 verified `0` tracking smear!) |
-| BloomEffect | `levels: 6`, `radius: 0.6`, `luminanceThreshold: 0.98–1.0`, `intensity: 0.52–0.58` | Supports crisp **`Y' p99 ~ 0.94–0.96`** sunlit/gold specular sparkle headroom without washed haze |
+| LensBlur (`cInf`) & Zero Char Blur | **`0` across multi-depth cast** (`5–8` only when background is purely architectural!) | Thin-lens gather saturating around `~3x` focus dist; **NEVER blur foreground/midground dialogue cast (`cInf = 0` rule!)** |
+| WhipBlur | **`>= 95 px/f` in `pbr_2d`** (`>= 56 px/f` in `two_tone`; **`0` during Portal Glides**) | Keeps continuous orbital & portal tracking dollies (`<= 85 px/f`) razor-sharp (`clever` V2 verified `0` tracking smear!) |
+| BloomEffect | `levels: 6`, `radius: 0.6`, `luminanceThreshold: 0.84–1.0`, `intensity: 0.52–0.58` | Supports crisp **`Y' p99 ~ 0.94–0.96`** backlit/lamp glow without whiteout on wall plaques (avoid `#ffffff` emissive plaque grounds!) |
 | Tone Mapping | **`ToneMappingMode.NEUTRAL`** | Preserves reference hue linearity without ACES orange-crush distortion |
 
 ---

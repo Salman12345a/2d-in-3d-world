@@ -1,0 +1,33 @@
+{
+  "project": "sleep_tv",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "plannedWhips": [
+    [1210, 1216],
+    [2145, 2151],
+    [3117, 3123],
+    [4130, 4136],
+    [4913, 4919],
+    [5562, 5568],
+    [6886, 6892],
+    [7988, 7994],
+    [8674, 8680],
+    [9939, 9945]
+  ],
+  "plannedCues": [
+    346,
+    5122,
+    6548,
+    8803,
+    10749
+  ],
+  "parts": {
+    "part_01": { "startWorldId": "w1_bedroom", "worldId": "w2_daycity", "transitionIn": "initial" },
+    "part_02": { "startWorldId": "w2_daycity", "worldId": "w4_tvstage", "transitionIn": "continuous" },
+    "part_03": { "startWorldId": "w4_tvstage", "worldId": "w1_bedroom", "transitionIn": "whip_pan" },
+    "part_04": { "startWorldId": "w1_bedroom", "worldId": "w3_lab", "transitionIn": "continuous" },
+    "part_05": { "startWorldId": "w3_lab", "worldId": "w3_lab", "transitionIn": "whip_pan" },
+    "part_06": { "startWorldId": "w3_lab", "worldId": "w1_bedroom", "transitionIn": "continuous" }
+  }
+}

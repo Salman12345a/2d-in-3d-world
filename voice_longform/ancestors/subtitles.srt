@@ -1,0 +1,607 @@
+1
+00:00:00,000 --> 00:00:02,400
+Imagine waking up tomorrow in a world where
+
+2
+00:00:02,400 --> 00:00:03,700
+your job doesn't exist.
+
+3
+00:00:04,420 --> 00:00:07,060
+No alarm, no deadlines, no salary.
+
+4
+00:00:07,780 --> 00:00:08,680
+But there's a catch.
+
+5
+00:00:09,400 --> 00:00:12,000
+Your refrigerator is gone, your electricity is gone,
+
+6
+00:00:12,400 --> 00:00:14,040
+and if you want dinner tonight, you'll have
+
+7
+00:00:14,040 --> 00:00:14,700
+to find it yourself.
+
+8
+00:00:15,700 --> 00:00:17,160
+How many hours would you need to work
+
+9
+00:00:17,160 --> 00:00:18,300
+just to stay alive?
+
+10
+00:00:18,940 --> 00:00:19,290
+Eight?
+
+11
+00:00:19,660 --> 00:00:20,010
+Twelve?
+
+12
+00:00:20,500 --> 00:00:21,340
+Every waking hour?
+
+13
+00:00:21,920 --> 00:00:24,260
+For a long time, researchers assumed that our
+
+14
+00:00:24,260 --> 00:00:27,720
+ancestors lived exactly like that, until someone decided
+
+15
+00:00:27,720 --> 00:00:29,960
+to measure it, and what he discovered raised
+
+16
+00:00:29,960 --> 00:00:32,540
+an uncomfortable question about the world we've built.
+
+17
+00:00:33,040 --> 00:00:35,720
+Because somewhere between sharpening our first stone tools
+
+18
+00:00:35,720 --> 00:00:38,840
+and inventing machines that can think, humanity may
+
+19
+00:00:38,840 --> 00:00:40,440
+have made an extraordinary bargain.
+
+20
+00:00:41,120 --> 00:00:43,460
+We gained more control over the world, but
+
+21
+00:00:43,460 --> 00:00:45,600
+somehow, many of us feel like we've lost
+
+22
+00:00:45,600 --> 00:00:47,060
+control over our own time.
+
+23
+00:00:47,680 --> 00:00:50,340
+To understand why, imagine opening your eyes in
+
+24
+00:00:50,340 --> 00:00:51,940
+a world where money doesn't exist.
+
+25
+00:00:52,580 --> 00:00:53,720
+The morning air is cold.
+
+26
+00:00:53,720 --> 00:00:56,100
+You're lying beneath a shelter made of branches
+
+27
+00:00:56,100 --> 00:00:57,100
+and animal hides.
+
+28
+00:00:57,680 --> 00:00:59,660
+Someone nearby is adding wood to a fire
+
+29
+00:00:59,660 --> 00:01:01,900
+while children chase each other between the trees.
+
+30
+00:01:02,540 --> 00:01:03,600
+Nobody checks the time.
+
+31
+00:01:04,100 --> 00:01:05,240
+Nobody is running late.
+
+32
+00:01:05,780 --> 00:01:07,120
+But that doesn't mean nobody works.
+
+33
+00:01:07,960 --> 00:01:10,380
+Some people are repairing baskets, others are preparing
+
+34
+00:01:10,380 --> 00:01:10,730
+tools.
+
+35
+00:01:11,400 --> 00:01:13,260
+A small group discusses where they might find
+
+36
+00:01:13,260 --> 00:01:13,610
+food.
+
+37
+00:01:14,140 --> 00:01:15,060
+You decide to join them.
+
+38
+00:01:15,700 --> 00:01:17,320
+Over the next few hours, you search for
+
+39
+00:01:17,320 --> 00:01:20,480
+edible plants, examine animal tracks, and collect firewood.
+
+40
+00:01:20,860 --> 00:01:22,980
+And gradually, you discover something strange.
+
+41
+00:01:23,700 --> 00:01:25,960
+What looked like an empty wilderness is actually
+
+42
+00:01:25,960 --> 00:01:26,960
+filled with resources.
+
+43
+00:01:27,820 --> 00:01:29,700
+The people around you know which plants are
+
+44
+00:01:29,700 --> 00:01:32,520
+poisonous, where animals travel, and where water can
+
+45
+00:01:32,520 --> 00:01:34,340
+be found when the rivers begin to disappear.
+
+46
+00:01:34,940 --> 00:01:37,800
+Their greatest possession isn't something they carry, it's
+
+47
+00:01:37,800 --> 00:01:38,640
+something they know.
+
+48
+00:01:39,140 --> 00:01:41,140
+By early afternoon, you return to camp.
+
+49
+00:01:41,720 --> 00:01:43,740
+There's food to prepare, a damaged tool to
+
+50
+00:01:43,740 --> 00:01:45,120
+repair, and water to collect.
+
+51
+00:01:45,560 --> 00:01:47,360
+But on a good day, once those things
+
+52
+00:01:47,360 --> 00:01:49,800
+are finished, your remaining hours might be yours.
+
+53
+00:01:50,540 --> 00:01:52,100
+Sounds wonderful, doesn't it?
+
+54
+00:01:52,420 --> 00:01:54,240
+Until you wake up one morning and discover
+
+55
+00:01:54,240 --> 00:01:55,680
+that the food is running out.
+
+56
+00:01:56,140 --> 00:01:57,500
+You leave camp with several hunters.
+
+57
+00:01:58,280 --> 00:01:58,800
+One hour passes.
+
+58
+00:01:59,660 --> 00:02:00,010
+Then another.
+
+59
+00:02:00,660 --> 00:02:02,960
+The temperature rises and your stomach begins to
+
+60
+00:02:02,960 --> 00:02:03,360
+ache.
+
+61
+00:02:03,800 --> 00:02:05,840
+Eventually, you spot a group of animals in
+
+62
+00:02:05,840 --> 00:02:06,200
+the distance.
+
+63
+00:02:06,740 --> 00:02:09,060
+But just as you approach, something frightens them.
+
+64
+00:02:09,560 --> 00:02:09,910
+They disappear.
+
+65
+00:02:10,780 --> 00:02:12,640
+You try to follow them, slip on uneven
+
+66
+00:02:12,640 --> 00:02:14,120
+ground, and injure your ankle.
+
+67
+00:02:14,120 --> 00:02:16,820
+By sunset, you're limping back toward camp.
+
+68
+00:02:17,220 --> 00:02:20,280
+No food, no successful hunt, and an injury
+
+69
+00:02:20,280 --> 00:02:22,480
+that might prevent you from searching again tomorrow.
+
+70
+00:02:23,140 --> 00:02:26,180
+There are no hospitals, no insurance, no emergency
+
+71
+00:02:26,180 --> 00:02:26,700
+savings.
+
+72
+00:02:27,320 --> 00:02:29,400
+You have absolutely nothing to offer.
+
+73
+00:02:30,020 --> 00:02:31,680
+So, how are you supposed to survive?
+
+74
+00:02:32,520 --> 00:02:34,720
+As you enter the camp, someone walks toward
+
+75
+00:02:34,720 --> 00:02:35,720
+you carrying food.
+
+76
+00:02:36,340 --> 00:02:38,400
+Another person helps you sit beside the fire.
+
+77
+00:02:39,020 --> 00:02:40,120
+Nobody asks for payment.
+
+78
+00:02:40,780 --> 00:02:42,660
+Nobody demands that you repay them immediately.
+
+79
+00:02:43,180 --> 00:02:45,980
+Because tomorrow, the person feeding you might be
+
+80
+00:02:45,980 --> 00:02:47,380
+the one returning empty -handed.
+
+81
+00:02:48,000 --> 00:02:50,940
+In many hunter -gatherer societies, sharing food helped
+
+82
+00:02:50,940 --> 00:02:54,320
+protect individuals against the unpredictability of finding it.
+
+83
+00:02:54,700 --> 00:02:57,380
+Their survival depended not only on individual strength,
+
+84
+00:02:57,900 --> 00:02:59,840
+but also on the relationships they built.
+
+85
+00:03:00,380 --> 00:03:03,900
+And suddenly, those seemingly unproductive afternoons spent talking,
+
+86
+00:03:04,320 --> 00:03:06,820
+laughing, and sitting together begin to look very
+
+87
+00:03:06,820 --> 00:03:07,320
+different.
+
+88
+00:03:07,720 --> 00:03:10,160
+They were helping maintain the relationships that could
+
+89
+00:03:10,160 --> 00:03:10,940
+keep them alive.
+
+90
+00:03:11,500 --> 00:03:13,840
+But how much time did people actually have
+
+91
+00:03:13,840 --> 00:03:14,460
+for these things?
+
+92
+00:03:15,060 --> 00:03:17,540
+An anthropologist named Richard Lee wanted to find
+
+93
+00:03:17,540 --> 00:03:17,890
+out.
+
+94
+00:03:18,200 --> 00:03:20,380
+He studied a community of hunter -gatherers known
+
+95
+00:03:20,380 --> 00:03:21,480
+as the Ju'hoansi.
+
+96
+00:03:21,840 --> 00:03:24,840
+Rather than assuming that survival required constant labor,
+
+97
+00:03:25,260 --> 00:03:27,540
+he began measuring how much time people spent
+
+98
+00:03:27,540 --> 00:03:28,340
+obtaining food.
+
+99
+00:03:28,860 --> 00:03:30,200
+And the results were surprising.
+
+100
+00:03:30,920 --> 00:03:33,800
+In one influential study, adults spent roughly 12
+
+101
+00:03:33,800 --> 00:03:36,340
+to 19 hours a week acquiring food.
+
+102
+00:03:36,680 --> 00:03:38,540
+Not every day, every week.
+
+103
+00:03:38,900 --> 00:03:41,340
+But there's an important detail hidden inside those
+
+104
+00:03:41,340 --> 00:03:41,700
+numbers.
+
+105
+00:03:42,220 --> 00:03:44,480
+Finding food wasn't their only responsibility.
+
+106
+00:03:45,280 --> 00:03:47,740
+They still had to prepare meals, maintain shelters,
+
+107
+00:03:48,160 --> 00:03:50,800
+make tools, collect water, and care for children.
+
+108
+00:03:51,340 --> 00:03:52,680
+Their lives weren't effortless.
+
+109
+00:03:53,260 --> 00:03:55,700
+And these communities cannot tell us exactly how
+
+110
+00:03:55,700 --> 00:03:57,400
+every prehistoric human lived.
+
+111
+00:03:57,780 --> 00:03:59,860
+But the research challenged an assumption that had
+
+112
+00:03:59,860 --> 00:04:01,040
+existed for generations.
+
+113
+00:04:01,760 --> 00:04:05,580
+Survival without agriculture didn't necessarily mean spending every
+
+114
+00:04:05,580 --> 00:04:07,380
+waking hour searching for food.
+
+115
+00:04:07,380 --> 00:04:11,240
+Researchers later discovered something equally surprising among another
+
+116
+00:04:11,240 --> 00:04:13,640
+group of hunter -gatherers known as the Agta.
+
+117
+00:04:14,100 --> 00:04:16,520
+Those who spent more time participating in agriculture
+
+118
+00:04:16,520 --> 00:04:19,960
+tended to have less leisure time, especially women.
+
+119
+00:04:20,420 --> 00:04:22,300
+An activity that was supposed to make food
+
+120
+00:04:22,300 --> 00:04:25,700
+easier to obtain was, under certain conditions, leaving
+
+121
+00:04:25,700 --> 00:04:27,340
+people with less time for themselves.
+
+122
+00:04:28,120 --> 00:04:30,620
+But before we discover why, there's something else
+
+123
+00:04:30,620 --> 00:04:31,780
+buried beneath the ground.
+
+124
+00:04:32,180 --> 00:04:34,740
+Something that reveals what ancient humans were doing
+
+125
+00:04:34,740 --> 00:04:36,320
+when they weren't searching for dinner.
+
+126
+00:04:36,320 --> 00:04:39,960
+Imagine an archaeologist carefully brushing away layers of
+
+127
+00:04:39,960 --> 00:04:40,310
+dirt.
+
+128
+00:04:40,820 --> 00:04:41,880
+A tiny object appears.
+
+129
+00:04:42,560 --> 00:04:43,160
+It's a seashell.
+
+130
+00:04:43,480 --> 00:04:44,300
+Nothing extraordinary.
+
+131
+00:04:45,040 --> 00:04:46,820
+Except there's a hole in it.
+
+132
+00:04:47,300 --> 00:04:48,560
+Then another shell appears.
+
+133
+00:04:49,220 --> 00:04:49,660
+And another.
+
+134
+00:04:50,300 --> 00:04:53,680
+Some ancient humans had deliberately perforated shells and
+
+135
+00:04:53,680 --> 00:04:54,800
+turned them into ornaments.
+
+136
+00:04:55,240 --> 00:04:57,260
+These objects couldn't help them catch an animal.
+
+137
+00:04:57,680 --> 00:04:58,880
+They couldn't protect them from the cold.
+
+138
+00:04:59,440 --> 00:05:02,040
+Yet someone had invested time and skill into
+
+139
+00:05:02,040 --> 00:05:02,640
+making them.
+
+140
+00:05:03,040 --> 00:05:03,800
+And that wasn't all.
+
+141
+00:05:03,800 --> 00:05:07,560
+Inside ancient caves, researchers discovered musical instruments.
+
+142
+00:05:08,280 --> 00:05:10,440
+One was a flute made from carefully shaped
+
+143
+00:05:10,440 --> 00:05:11,200
+mammoth ivory.
+
+144
+00:05:11,900 --> 00:05:14,460
+Imagine the patience required to create something like
+
+145
+00:05:14,460 --> 00:05:15,760
+that using stone tools.
+
+146
+00:05:16,420 --> 00:05:18,600
+And then, imagine someone learning how to play
+
+147
+00:05:18,600 --> 00:05:18,950
+it.
+
+148
+00:05:19,280 --> 00:05:22,100
+These discoveries don't prove that prehistoric humans had
+
+149
+00:05:22,100 --> 00:05:24,860
+endless free time, but they reveal something remarkable.
+
+150
+00:05:25,680 --> 00:05:28,560
+Even in a dangerous and unpredictable world, humans
+
+151
+00:05:28,560 --> 00:05:31,080
+found reasons to create things beyond the necessities
+
+152
+00:05:31,080 --> 00:05:31,840
+of survival.

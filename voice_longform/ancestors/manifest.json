@@ -1,0 +1,90 @@
+{
+  "project": "ancestors",
+  "fps": 30.0,
+  "sampleRate": 48000,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationSec": 332.356,
+  "totalFrames": 9971,
+  "partCount": 6,
+  "parts": [
+    {
+      "part": 1,
+      "id": "part_01",
+      "startFrame": 0,
+      "endFrame": 1568,
+      "frames": 1568,
+      "startSec": 0.0,
+      "endSec": 52.267,
+      "durationSec": 52.267,
+      "chapterTimestamp": "00:00",
+      "wordCount": 147,
+      "previewText": "Imagine waking up tomorrow in a world where your job doesn't exist. No alarm, no deadlines, no salary. But there's a catch. Your refrigerato..."
+    },
+    {
+      "part": 2,
+      "id": "part_02",
+      "startFrame": 1568,
+      "endFrame": 3305,
+      "frames": 1737,
+      "startSec": 52.267,
+      "endSec": 110.167,
+      "durationSec": 57.9,
+      "chapterTimestamp": "00:52",
+      "wordCount": 173,
+      "previewText": "The morning air is cold. You're lying beneath a shelter made of branches and animal hides. Someone nearby is adding wood to a fire while chi..."
+    },
+    {
+      "part": 3,
+      "id": "part_03",
+      "startFrame": 3305,
+      "endFrame": 5031,
+      "frames": 1726,
+      "startSec": 110.167,
+      "endSec": 167.7,
+      "durationSec": 57.533,
+      "chapterTimestamp": "01:50",
+      "wordCount": 159,
+      "previewText": "Sounds wonderful, doesn't it? Until you wake up one morning and discover that the food is running out. You leave camp with several hunters. ..."
+    },
+    {
+      "part": 4,
+      "id": "part_04",
+      "startFrame": 5031,
+      "endFrame": 6746,
+      "frames": 1715,
+      "startSec": 167.7,
+      "endSec": 224.867,
+      "durationSec": 57.167,
+      "chapterTimestamp": "02:48",
+      "wordCount": 148,
+      "previewText": "In many hunter -gatherer societies, sharing food helped protect individuals against the unpredictability of finding it. Their survival depen..."
+    },
+    {
+      "part": 5,
+      "id": "part_05",
+      "startFrame": 6746,
+      "endFrame": 8415,
+      "frames": 1669,
+      "startSec": 224.867,
+      "endSec": 280.5,
+      "durationSec": 55.633,
+      "chapterTimestamp": "03:45",
+      "wordCount": 145,
+      "previewText": "They still had to prepare meals, maintain shelters, make tools, collect water, and care for children. Their lives weren't effortless. And th..."
+    },
+    {
+      "part": 6,
+      "id": "part_06",
+      "startFrame": 8415,
+      "endFrame": 9971,
+      "frames": 1556,
+      "startSec": 280.5,
+      "endSec": 332.367,
+      "durationSec": 51.867,
+      "chapterTimestamp": "04:40",
+      "wordCount": 134,
+      "previewText": "A tiny object appears. It's a seashell. Nothing extraordinary. Except there's a hole in it. Then another shell appears. And another. Some an..."
+    }
+  ]
+}

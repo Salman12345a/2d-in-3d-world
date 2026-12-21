@@ -15,16 +15,16 @@ Verify `out/<proj>/qa/report.md`, `out/<proj>/qa/ref_compare_sbs.jpg`, and `team
 
 ---
 
-## Step 2 — Visual Side-by-Side Inspection (`07_verifier_qa` + `00_coordinator`)
-Read `out/<proj>/qa/ref_compare_sbs.jpg` AND at least 2 `out/<proj>/qa/sheet_*.jpg` contact sheets via `read_file`:
-1. Visually compare our video tiles against the paired `references/frames/` stills on the right column AND against `references/sheets/` flow.
-2. Check subtle visual flaws numbers miss:
-   - Did a character look stiff/static across a 3s beat? -> Log for **`04_characters_rig`**.
-   - Did any indoor wall look boxy or low-prop? -> Log for **`03_materials_set`**.
+## Step 2 — Visual Side-by-Side & Sequential Motion Inspection (`07_verifier_qa` + `00_coordinator`)
+Read `out/<proj>/qa/ref_compare_sbs.jpg`, at least 2 `out/<proj>/qa/sheet_*.jpg` contact sheets, AND a `2f`-stepped `12–18` frame dialogue/action strip via `read_file`:
+1. Visually compare our video tiles against paired `references/frames/` stills AND compare character acting pacing, eye gaze/rolls (`lookY`), spine tilt/squash, and hand beats against `references/sheets/Astronauts_30fps_Contact_Sheets.pdf` & `Flying_Thunder_30fps_Contact_Sheets.pdf`.
+2. Check subtle visual & audio flaws numbers miss:
+   - Did a character freeze (`stand` statue arms, stuck `talk` mouth at `phase=0`, or sliding 3/4 walk)? -> Enforce `PbrCastManager.sync(..., f)` + `04_characters_rig.md` acting rules.
+   - Was any foreground or background speaking character blurred by DoF (`cInf > 0`) or marred by a forehead/cheek hairline chord? -> Enforce `cInf = 0` + open rim strokes (`toon.ts`).
+   - Did any indoor wall look like bright polka-dot tufting, clip a pilaster over signage (`Z-fighting`), expose empty sky behind a portal, or render marshmallow boulders instead of `detail=0` faceted cliffs? -> Log for **`03_materials_set`**.
    - Did a doorway glide clip or leave empty black corner space? -> Log for **`01_cam_director`** & **`03_materials_set`**.
    - Did golden sunset shadows turn dull brown instead of cool violet? -> Log for **`02_world_lighting`**.
-   - Did 2K outlines look thin or double-outlined? -> Log for **`05_post_vfx`** & **`04_characters_rig`**.
-   - Did any yellow caption touch an actor's chin or crop at the edges? -> Log for **`06_audio_captions`** & **`01_cam_director`**.
+   - Did any yellow caption touch an actor's chin or SFX leak `> 2.5 kHz` unfiltered white-noise hiss? -> Log for **`06_audio_captions`** & **`01_cam_director`**.
 
 ---
 

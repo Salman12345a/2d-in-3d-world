@@ -14,7 +14,8 @@
 | SFX Level Relative to Voice | **`-6` to `-11 dB` RMS** under active narration | Rich foley layers (footsteps on cobble/straw, door creak, rustle, shimmer, thud, crowd/wind ambience) that support rather than mask speech |
 | Music Rule (Strict!) | **Omit by default** (`Voice + SFX`) | Add soft relaxing bed ONLY if story explicitly calls for it (`-16` to `-20 LU` ducked with `1–4 kHz` vocal presence dip) |
 | Master Integrated Loudness | **`-14.5 LUFS`** (accepted window `-14.0` to `-15.0 LUFS`) | Verified via FFmpeg `ebur128` loudness measurement! |
-| True Peak Ceiling | **`<= -1.0 dBTP`** (aim **`-1.1` to `-1.3 dBTP`**) | Hard limit with lookahead limiter (`audio/dsp.py`); zero digital overs |
+| True Peak Ceiling | **`<= -1.0 dBTP`** (**encode at `TP = -2.0` pre-AAC**, aim `-1.1` to `-1.5 dBTP`) | AAC encoding adds `+0.4..+0.6 dB` overshoot; `TP=-2.0` pre-AAC prevents `-1.0` clipping! |
+| Spectral Hiss Guard (`audio/dsp.py`) | **`HF (> 2.5 kHz) <= -35 dBFS`**, warm beds `lp <= 450–1200 Hz` | Strictly **BAN** raw unfiltered white noise (`rng.standard_normal()`); use `colored()` + Butterworth `lp`/`bp`/`modal` so fire/wind beds stay silky warm! |
 | ASS Captions (9:16) | `Arial Black 96` (@1080; **`PlayResX: 1440` / `PlayResY: 2560`** -> `Fontsize: 128`, **`MarginV: 573`**, `MarginL/R: 80`, `Outline: 9.33`, `Shadow: 5.33`), `#FFF500` highlight (`{\c&H00F5FF&}`) | Uppercase chunks, crisp dark border/shadow, pop-in scale, clear of Shorts bottom UI |
 | Final Deliverables | `thumb_A.jpg`, `thumb_B.jpg`, `post_text.txt` | Follow reusable `teamwork/scripts/greedy3d_package.py` workflow (`fit_font()` zero clipping; **zero emojis** in `post_text.txt`; `short_qa.py <mp4> <qa_dir>` — no `--sheets` flag) |
 

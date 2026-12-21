@@ -22,10 +22,10 @@ WORK_ROOT = WORKSPACE_ROOT / "work"
 
 BASE_OWNERSHIP: dict[str, list[str]] = {
     "cam": ["story.ts"],
-    "world": ["world.ts", "lights.ts", "shade.ts", "grade.ts"],
-    "mat": ["paint.ts", "build.ts"],
-    "char": ["toon.ts", "cast.ts", "cardshade.ts"],
-    "post": ["ink.ts", "lensblur.ts", "whip.ts"],
+    "world": ["world.ts", "lights.ts", "pbr_lights.ts", "shade.ts", "grade.ts"],
+    "mat": ["paint.ts", "build.ts", "pbr_kit.ts"],
+    "char": ["toon.ts", "cast.ts", "pbr_actors.ts", "cardshade.ts"],
+    "post": ["ink.ts", "lensblur.ts", "whip.ts", "types.ts", "world_transition.ts"],
 }
 
 CONTRACT_TEMPLATE = """# Shared World & Beat Contract — {project}
@@ -84,13 +84,13 @@ def cmd_create(args: argparse.Namespace) -> int:
     if not proj_dir.exists():
         if not args.base:
             print(
-                f"ERROR: '{proj_dir}' does not exist. Pass --base <template_project> (e.g. fisher or tacoma) to initialize it.",
+                f"ERROR: '{proj_dir}' does not exist. Pass --base <template_project|pbr_2d> (e.g. pbr_2d or clever) to initialize it.",
                 file=sys.stderr,
             )
             return 1
-        base_dir = VIDEOS_DIR / args.base
+        base_dir = (WORKSPACE_ROOT / "src" / "longform" / "pbr_base") if args.base == "pbr_2d" else (VIDEOS_DIR / args.base)
         if not base_dir.exists():
-            print(f"ERROR: Base template '{base_dir}' does not exist.", file=sys.stderr)
+            print(f"ERROR: Base template '{base_dir}' not found.", file=sys.stderr)
             return 1
         proj_dir.mkdir(parents=True, exist_ok=True)
         for src in list_src_files(base_dir):

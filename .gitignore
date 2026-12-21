@@ -6,6 +6,8 @@ build/
 
 # Large rendered outputs (exceeds GitHub 100 MB file limit)
 out/
+out_longform/
+audio_longform/**/master_mix.wav
 
 # Python caches & temp files
 **/__pycache__/

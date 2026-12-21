@@ -6,7 +6,8 @@ Use this skill to train every agent against the reference corpus (`C:\Users\syed
 
 ## 1. What Lives in the Reference Corpus (Private Study Only)
 - **Full-Short Contact Sheets (`references/sheets/short01_sheet.jpg`..`short20_sheet.jpg`):** Show pacing, color coherence, shot scale variety, character acting, and 0–1 cut flow across entire shorts.
-- **High-Res Key Stills (`references/frames/shortNN_{0060,0180}.jpg`):** Show pixel-level ink thickness, bokeh separation, card shading brightness, surface grain, and sky gradients.
+- **Frame-by-Frame 30fps Action Contact PDFs (`references/sheets/Astronauts_30fps_Contact_Sheets.pdf` `1,836f` & `Flying_Thunder_30fps_Contact_Sheets.pdf` `1,772f`):** Benchmark exact 2-frame acting timing: 3-beat spine anticipation/recoil (`tilt`/`squash`), 2-axis eye-rolls (`lookY`), micro head/brow beats, crisp shock accent ticks, and continuous multi-character reactivity inside `~1.1s` windows.
+- **High-Res Key Stills (`references/frames/shortNN_{0060,0180}.jpg`):** Show pixel-level silhouette crispness (`zero character blur`), bokeh separation on peripheral corner props, card shading brightness, surface grain, enclosed interiors, and sky gradients.
 - **Measured Engineering Reports (`references/reports/*.md`):** Contain exact measured distributions across all 20 reference shorts for lighting, color grade, ink outlines, textures, depth/optics, motion, and characters.
 
 ---

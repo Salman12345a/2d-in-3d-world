@@ -40,7 +40,9 @@ When initializing Phase 1:
 
 ## Mandatory Reference Training Sheets to Study Before Directing
 - `STYLE_BIBLE.md` (6-part story structure, 0–1 cut rhythm, escalation timing)
-- `references/sheets/short01_sheet.jpg`, `short04_sheet.jpg`, `short09_sheet.jpg`, `short12_sheet.jpg`, `short19_sheet.jpg` (camera continuity + world cohesion across full shorts)
+- `references/sheets/short01_sheet.jpg`, `short04_sheet.jpg`, `short09_sheet.jpg`, `short12_sheet.jpg`, `short19_sheet.jpg` (camera continuity + world cohesion + enclosed rooms)
+- **`references/sheets/Astronauts_30fps_Contact_Sheets.pdf`** (`1,836f`) & **`Flying_Thunder_30fps_Contact_Sheets.pdf`** (`1,772f`) — mandatory reference studies for 3-beat physical anticipation/recoil, eye-rolls, conversational hand beats, and zero-statue 30fps character rhythm!
+- Require BOTH multi-angle **static stills** AND at least one **`2f`-stepped sequential motion strip** at the Pre-Render Gate before approving any full render!
 
 ---
 
