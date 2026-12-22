@@ -38,3 +38,5 @@ export {
 } from "../longform/pbr_base/toon";
 export * from "../shared/surfaces";
 export * from "./short_props";
+export * from "../longform/pbr_base/performance";
+export type { MouthK } from "../longform/pbr_base/toon";

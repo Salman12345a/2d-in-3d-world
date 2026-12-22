@@ -1,50 +1,29 @@
+# Review and improve every completed cartoon Short
 
-# Skill: Post-Video Self-Improvement Loop (`teamwork/skills/self-improvement-loop.md`)
+## Automatic review
 
-**Core Rule:** Every finished video MUST train every agent for the next video. Never jump straight to Video `N+1` without completing this 4-step retrospective loop.
+The six final mux paths run [Agent 08](../agents/08_learning.md) through `teamwork/scripts/short_learning.py` on the actual export. The review uses `short_qa.py`, the comparison functions in `learn_compare.py` and `short_action_qa.py`. It uses local Python, NumPy, OpenCV, Pillow, ffmpeg and ffprobe. No account access, service or timer is required. The renderer can stay offline.
 
----
+For a new project, put the same checked call immediately after the final audio and caption mux. Copy the invocation from `scripts/finish_popcorn.py`, replacing the slug, output, lighting profile and event frames. For custom final exports run the following from the root, substituting the actual project details. Run this step yourself during production.
 
-## Step 1 — Run Automated Extraction & Reference Diff
-After finalizing `out/<proj>/<final>.mp4`:
 ```powershell
-python scripts/short_qa.py out/<proj>/<final>.mp4 out/<proj>/qa
-python teamwork/scripts/learn_compare.py --video out/<proj>/<final>.mp4 --project <proj> --profile <day|golden|night> --qa-dir out/<proj>/qa
+npm run short:learn -- --video out/popcorn/popcorn_decoy_2k_v2.mp4 --project popcorn --profile day --at 450 647 1003 1146 1198
 ```
-Verify `out/<proj>/qa/report.md`, `out/<proj>/qa/ref_compare_sbs.jpg`, and `teamwork/memory/retro_<proj>.md` were created.
 
----
+Use the dominant lighting profile, `day`, `golden` or `night`. Include story frames for critical handoffs, interruptions and reveals. The program finds the opening, ending, busiest and quietest second even without a beat list. Ignore silent Remotion picture passes, rehearsals, thumbnail-only jobs, `--skip-mux`, captions-only runs, Blocky and long-form work. The diagnostic scripts remain available for isolated tests.
 
-## Step 2 — Visual Side-by-Side & Sequential Motion Inspection (`07_verifier_qa` + `00_coordinator`)
-Read `out/<proj>/qa/ref_compare_sbs.jpg`, at least 2 `out/<proj>/qa/sheet_*.jpg` contact sheets, AND a `2f`-stepped `12–18` frame dialogue/action strip via `read_file`:
-1. Visually compare our video tiles against paired `references/frames/` stills AND compare character acting pacing, eye gaze/rolls (`lookY`), spine tilt/squash, and hand beats against `references/sheets/Astronauts_30fps_Contact_Sheets.pdf` & `Flying_Thunder_30fps_Contact_Sheets.pdf`.
-2. Check subtle visual & audio flaws numbers miss:
-   - Did a character freeze (`stand` statue arms, stuck `talk` mouth at `phase=0`, or sliding 3/4 walk)? -> Enforce `PbrCastManager.sync(..., f)` + `04_characters_rig.md` acting rules.
-   - Was any foreground or background speaking character blurred by DoF (`cInf > 0`) or marred by a forehead/cheek hairline chord? -> Enforce `cInf = 0` + open rim strokes (`toon.ts`).
-   - Did any indoor wall look like bright polka-dot tufting, clip a pilaster over signage (`Z-fighting`), expose empty sky behind a portal, or render marshmallow boulders instead of `detail=0` faceted cliffs? -> Log for **`03_materials_set`**.
-   - Did a doorway glide clip or leave empty black corner space? -> Log for **`01_cam_director`** & **`03_materials_set`**.
-   - Did golden sunset shadows turn dull brown instead of cool violet? -> Log for **`02_world_lighting`**.
-   - Did any yellow caption touch an actor's chin or SFX leak `> 2.5 kHz` unfiltered white-noise hiss? -> Log for **`06_audio_captions`** & **`01_cam_director`**.
+- Each final gets private evidence in `out/<project>/learning/<first-16-hash-characters>/`. Open `report.md`, `comparison.md`, the reference pairs when available, at least two relevant numbered sheets and the 1f and 2f action strips. Keep all reference media private.
+- A compact record in `teamwork/memory/shorts/<project>/<sha256>.json` stores the measured values. Identical files under the same project reuse a record. Use `--refresh` to remeasure after tool or timing changes. Revisions remain separate. Only the latest analyzed cut per project counts toward recurrence across the five most recent projects.
+- [The current brief](learned-direction.md) is the shared, automatically updated part of all role instructions. Each new `team_sandbox.py create` contract includes a snapshot. For an existing contract, read the current brief directly. Keep handwritten production notes separate. If the check fails, rerun on the saved file. Do not rerender just to retry analysis.
 
----
+## Creative review and durable improvements
 
-## Step 3 — Update Per-Video Retrospective (`teamwork/memory/retro_<proj>.md`)
-Complete the scores (`0–10`) in `teamwork/memory/retro_<proj>.md` using `RETROSPECTIVE_TEMPLATE.md` format, confirming both the automated metric table AND human/agent visual notes match reality.
+The coordinator carries out the Agent 07 and 08 roles within the production session. Check the [performance rubric](performance-direction.md) on actual footage. Review the hook muted, follow the pressed, transferred or released object through contact, then listen to the mix, caption reading time and payoff. A motion statistic includes changing captions and camera movement. It cannot establish that an actor is alive. Inspect warm and cool lighting separately.
 
----
+Record the reviewed result in `teamwork/memory/retro_<project>.md` and the durable decisions in `LEARNING_LOG.md`. Preserve older signed reviews. Include exact frames, what worked, what failed, the change and its recheck. Record the six craft scores as editorial judgments only. Add confirmed improvements to the relevant manual, skill or tested helper as part of the same task. Avoid rewriting unrelated manuals, altering thresholds to improve a score, or converting an untested suggestion into a universal rule. For the next brief select up to three relevant tests. Start with [the Popcorn example](popcorn-production.md).
 
-## Step 4 — Commit Concrete Next-Video Parameter Deltas (`teamwork/memory/LEARNING_LOG.md`)
-Append a dated entry to `teamwork/memory/LEARNING_LOG.md` containing:
-- Scores per agent (`01`..`06` + Overall `/10`)
-- Top 3 wins to **LOCK IN**
-- Top 2–3 concrete **code-level parameter fixes** (exact file + constant/shader change) for the next project brief!
+## Audience feedback after publication
 
----
+When the user supplies screenshots or an export, identify the published cut. Copy the measured fields into a local JSON file under ignored `out/<project>/`. Include the full `sha256` from the record, `minutes` since publication and whichever numeric fields are visible. Optional fields are `views_approx`, `engaged`, `likes`, `shares`, `avg_seconds`, `stayed_pct`, `swiped_pct`, `feed_pct`, `search_pct`, `browse_pct` and `other_pct`. Supply percentages in percentage points. Omit unknowns. For a real time series add `retention` as ascending pairs of elapsed seconds and percentage watching. Replays can exceed 100%. Keep unrelated image text, channel identifiers and personal data out of the records.
 
-## Step 5 — Automatically Upgrade Agent Manuals, Rules & Scripts (`Mandatory!`)
-**NEVER finish a video with `LEARNING_LOG.md` alone.** Immediately translate every newly discovered bug, threshold adjustment, shader delta, or workflow trap directly into:
-1. The owning `teamwork/agents/0X_*.md` manual(s),
-2. `teamwork/RULES.md` / `teamwork/skills/*.md` (when a cross-cutting constraint changes), and
-3. `teamwork/scripts/learn_compare.py` or packager scripts (if a metric or false-positive check was exposed), then re-verify affected tools cleanly.
-
-When `00_coordinator` starts the next video, Step 1 of its checklist reads `LEARNING_LOG.md` AND every agent automatically executes with the upgraded manuals baked in!
+Repeat the same review with `--feedback out/<project>/snapshot.json`. It checks the hash and updates the brief without re-encoding. New windows preserve previous observations. The largest adjacent decline, when available, selects an interval for visual review. Examine sampling intervals and preceding beats. A decline alone does not identify the cause. A pending curve, total view count, average duration and feed discovery share cannot yield an exit timestamp. See [YouTube's performance definitions](https://support.google.com/youtube/answer/12220281?hl=en).

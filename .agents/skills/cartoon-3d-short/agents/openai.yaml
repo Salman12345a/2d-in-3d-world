@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cartoon 3D Shorts"
+  short_description: "Direct expressive 2D actors and 3D worlds in Remotion"
+  default_prompt: "Use $cartoon-3d-short to rehearse the hardest action in my narrated vertical Short and check it against our reference sheets."

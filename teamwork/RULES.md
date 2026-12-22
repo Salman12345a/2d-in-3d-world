@@ -7,7 +7,7 @@ Every agent in `teamwork/` MUST enforce these rules without exception. They unif
 ## 1. Input Fidelity & Zero Unprompted AI Media
 1. **User Inputs First:** Never auto-generate TTS voiceover or rewrite/invent story lines when user-provided audio or transcript exists. Align word timings (`words_clean.json`) strictly to user audio, correcting spelling only while keeping exact timestamps.
 2. **100% Hardcoded Procedural Pipeline (When Cut-Free 3D Requested):** Zero calls to image/video generation APIs. Every prop, building, water surface, sky gradient, character card, camera move, and SFX layer must be authored deterministically in TypeScript (`Three.js` + `Canvas2D`) and Python (`audio/`).
-3. **Reference Material Privacy:** `C:\Users\syeds\.gemini\config\plugins\claude-animated-shorts\skills\cartoon-3d-short\references\` (`sheets/`, `frames/`, `reports/`) is **strictly private study & QA material**. Never copy scripts, verbatim dialogues, or character likenesses, and never embed reference frames into shipped outputs or public posts.
+3. **Reference Material Privacy:** `references/` (`sheets/`, `frames/`, `reports/`) is **strictly private study & QA material**. Never copy scripts, verbatim dialogues, or character likenesses, and never embed reference frames into shipped outputs or public posts.
 
 ---
 
@@ -22,7 +22,7 @@ Every agent in `teamwork/` MUST enforce these rules without exception. They unif
 
 ## 3. Look-Match Rendering & Composer Laws (`two_tone` & `pbr_2d`)
 1. **Engine Option (`pbr_2d` Soft-PBR vs Legacy `two_tone`):**
-   - **`pbr_2d` Soft-PBR 3D World + Curved-Normal 2D Cast (Preferred for Stylized PBR Look):** Omit world `InkPass`; shade 3D sets with `MeshStandardMaterial` (`pbrWetGround`, `pbrChrome`, `pbrBrass`, `pbrEmissiveSign`, `PMREM RoomEnvironment`, `2048/4096 PCFSoftShadowMap`), and render all 2D `toon.ts` characters onto curved-normal (`PlaneGeometry(w, h, 10, 1)`) shadow-receiving billboards (`receiveShadow + castShadow + customDepthMaterial`).
+   - **`pbr_2d` Soft-PBR 3D World + Curved-Normal 2D Cast (Preferred for Stylized PBR Look):** Omit world `InkPass`; shade 3D sets with `MeshStandardMaterial` (`pbrWetGround`, `pbrChrome`, `pbrBrass`, `pbrEmissiveSign`, `PMREM RoomEnvironment`, `2048/4096 PCFSoftShadowMap`), and render all 2D `toon.ts` characters onto curved-normal (`PlaneGeometry(w, h, 10, 1)`) shadow-receiving billboards (`receiveShadow` on the card, capsule shadow caster and contact decal).
    - **Legacy `two_tone` Composer Order:** `RenderPass` -> `InkPass` (world only, `NOINK = 3` on sky/actors) -> `WhipBlur` -> `LensBlur` -> `EffectPass(Bloom, ToneMapping(NEUTRAL), GradeEffect)`.
 2. **Zero Character Blur (`cInf = 0` on Dialogue Planes) & Clean Hairlines:** Never let `LensBlur` blur foreground/midground speaking cast; draw cap/bun/pigtail/beard outlines as open rim strokes (`no forehead or cheek chord lines`).
 3. **Enclosed Tactile Sets, No Bullseye Walls & Zero Sign Z-Fighting:**
@@ -40,6 +40,7 @@ Every agent in `teamwork/` MUST enforce these rules without exception. They unif
    - Music ONLY when the story explicitly calls for it; if used, keep warm/calm, **`-16` to `-20 LU`** under voice, with a `1–4 kHz` vocal presence dip so narration stays effortlessly intelligible.
 3. **Burned-In Captions (9:16 Shorts):**
    - Style matching `doodle-verse-animation/tools/captions.py`: **`Arial Black`**, bold uppercase, size `~96` @ `1080x1920` (scaled proportionally for `1440x2560`), white base text, **bright yellow `#FFF500` (`&H00F5FF&` BGR) active spoken word highlight**, dark outline + soft shadow, pop-in scale, **`MarginV: 430`** (cleanly above Shorts/Reels bottom UI and below centerpiece characters when `y` framing reserves lower third).
+   - When a camera move carries a price, a sign or a hand through the caption area, check the first, middle and last frame of the phrase at phone size. Place the whole phrase clear of the action.
 4. **Deliverables & Backup Discipline:**
    - **Never overwrite prior final renders:** Always back up existing finals as `*_v1.mp4` (or `*_v2.mp4`) before exporting a new cut.
    - Deliver **2 curiosity thumbnail options (`thumb_A.jpg`, `thumb_B.jpg`)** with `fit_font()` non-clipping text + `out/<proj>/post_text.txt` (copy-ready title, description, tags — **zero emojis**).
@@ -47,11 +48,13 @@ Every agent in `teamwork/` MUST enforce these rules without exception. They unif
 ---
 
 ## 5. Pre-Render Gates & Windows Execution Hygiene
+
+Follow the active composition imports for ownership. Legacy per-video toon and ink examples in the role guides apply to the two-tone renderer. For story animation, apply the [performance review](skills/performance-direction.md) to a short rehearsal of the hardest action first. Preserve frame evidence for the muted read, grip continuity and visibility checks. Run the full finishing and retrospective steps for completed videos. A rehearsal is a work in progress.
 1. **Dual Pre-Render Gate (Stills + `2f`-Stepped Sequential Motion Strip):** Never approve full renders from isolated stills alone! Always inspect:
    - 6–10 multi-angle stills covering openings, portal interiors/backdrops, sign alignment, close-ups, and finale, **AND**
    - At least 1 **`2f`-stepped sequential contact strip (`12–18` frames)** across active dialogue/action (benchmarked against `references/sheets/Astronauts_30fps_Contact_Sheets.pdf` & `Flying_Thunder_30fps_Contact_Sheets.pdf`) confirming live mouth/eye/hand/stride movement, tack-sharp zero-blur characters (`cInf = 0`), and clean open hairlines!
 2. **Audio Spectral Hygiene & Master Headroom:** Never synthesize fire/wind/whooshes from unfiltered white noise (`rng.standard_normal()`): filter via `audio/dsp.py` (`HF > 2.5 kHz <= -35 dBFS`), and encode at `TP = -2.0` pre-AAC so AAC stays `<= -1.0 dBTP`.
-3. **Mandatory Post-Render Self-Improvement Pass:** Run `scripts/short_qa.py` + `teamwork/scripts/learn_compare.py` after every render, record scores in `teamwork/memory/LEARNING_LOG.md`, **AND automatically update every affected `teamwork/agents/*.md`, `RULES.md`, and `learn_compare.py`** before wrapping the project.
+3. **Automatic learning after each final.** Run [Agent 08](agents/08_learning.md) through the [review workflow](skills/self-improvement-loop.md) after the audio and caption mux. Verify the hash, inspect the footage and carry verified improvements into the owning skills. Use the [updated brief](skills/learned-direction.md) for every new production. Keep rehearsals and unfinished passes out of the ledger.
 4. **Windows PowerShell Rules:**
    - Set `$env:TEMP = "D:\remotion-tmp"; $env:TMP = "D:\remotion-tmp"` before Remotion renders so `C:` never fills.
    - Never chain PowerShell commands with `&&` (use `;` or check `$LASTEXITCODE`).

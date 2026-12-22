@@ -1,0 +1,23 @@
+# Milo and the forgotten card
+
+Delivered `out/milo/milo_vs_starbucks_v2.mp4` at 1080 × 1920, 30 fps, 1,890 frames. The final 62.990-second recording sets the duration. [Shot map and build](../../src/videos/milo/README.md). [Original timing](../../voice/milo/Transcript.txt). The fiscal 2025 source and the U.S. terms are linked in the [production notes](../../next_video_inputs/starbucks-card/Production.md) and posting copy.
+
+## Review of the cut
+
+- The wide opening wins the private comparison. The tighter framing loses some of the flying utensils. By f9 the drawer, effort and mess share a frame. Dad brings the unwanted alternative into view later, by f87. The subsequent card demand explains the opening. There is no measured audience response for this cut.
+- The star, green face and gold corner distinguish the same card through the gift, first checkout, toss, hidden gap and retrieval. The rail occludes the middle deliberately at f428. The close view shows movement behind the wood. At f1575 the hand covers part of the printed mark. The card stays identifiable.
+- First export `d90bee5d954ea24a` showed two foreground problems that isolated price stills missed. At f678–717 the counter hid the line from Milo's arm to his pointing hand. At f874–881 his hands were visible without enough arm showing over the top. The revised kitchen uses the rig wrist, a raised elbow and a short index silhouette in the foreground. At f694 he points down. At f877 both arms reach over the island. The edge still obscures the hand release briefly as the drawer falls. The f904 bounce and f914 floor view carry the consequence.
+- V1 captions crossed the moving headline at f613–650 and the rising bill at f788–790. Moved whole phrases into the clear window area from f594 and over the kitchen before the bet. Checked both the headline and the cash again in V2.
+- The busiest one-second interval in V1 includes the floor-to-reader cut around f1034. In rehearsal the reader covered the transfer. Lowering it on entry and moving the card in front of the glass keeps the handoff readable. The laser crosses the green card at f1079. The reader holds back the answer while the vault explains the estimate.
+- Reframed the guesses at f1212 and f1235. Sent coin arcs behind the number and ledger so the moving value never masks the label at f1280 or f1468. The fiscal year and rounded revenue share the board for just over two seconds. The chart is illustrative. The dark transition at f1332 is the vault between the board and chart.
+- The second scan result lands on the voice at f1682. The sister's open palm follows, then the $20 changes hands at f1818. Reducing the late travel of the bill keeps the reaction readable at f1875. The ending returns to a frantic kitchen on replay with a deliberate cut.
+
+## Evidence and limits
+
+Final hash `befd9818dcb7396aab76b6421b3786f5d137ba0c4effd1ba9856140d29a85a35`. [Agent 08](shorts/milo/befd9818dcb7396aab76b6421b3786f5d137ba0c4effd1ba9856140d29a85a35.json) generated a private report, comparison, numbered sheets and 19 action pairs. I inspected the opening, final frames, both sides of the revised kitchen, the fast dialogue near the drop and the quiet fork slide at f933–963. The reduced-size strips and eight comparison pairs were reviewed on screen. There was no physical phone playback or audience test.
+
+The scan decoded every frame with no black, white or frozen sections. All eleven motion spikes coincide with the planned changes at f240, 316, 365, 400, 450, 503, 660, 914, 1034, 1096 and 1551. Eight met the hard-cut definition. These scene changes are intentional. The day profile passed ten of thirteen checks. Both shadow-floor measures and the continuous-camera target missed. The darker boards and hair retain contrasting details but the tiny menu type behind the main action adds visual noise. For a future revision, move the card grip to the lower corner and simplify the café menu in close views.
+
+The final AAC is identical to the first cut. Measured −14.6 LUFS integrated, 3.1 LU range, −1.3 dBTP. The original MP3 decodes sample-for-sample to the aligned voice. Correlation against the actual export found a zero-sample lag in checks starting at 0, 15, 30, 45 and 58 seconds. Reviewed the bet, crash, fork, scanner, two major number reveals and replay transition by ear. The SRT contains the 219 words in 48 events, including valid timestamps through the final minute rollover.
+
+The automated review refreshed the shared role checks. No Milo audience data exists yet. Compare opening behavior at a similar elapsed time after release and inspect a real retention curve for the vault section before deciding to shorten it.

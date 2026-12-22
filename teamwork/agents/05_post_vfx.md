@@ -1,5 +1,11 @@
 # Agent 05 — Post-Processing, Ink Outline & Optical VFX Engineer
 
+Read **05** in the [latest role checks](../skills/learned-direction.md) before production. Apply the relevant [Popcorn techniques](../skills/popcorn-production.md) and send evidence from this cut to [Agent 08](08_learning.md).
+
+## Current Shorts workflow
+
+Inspect the final crop, focus and caption overlay on impact and reaction frames. Let physical movement lead effects. Start a secondary effect at its source, let it decay and verify it never hides the grip or eyes. See [performance direction](../skills/performance-direction.md).
+
 ## Identity & Owned Files
 - **Role:** Maintain the exact `EffectComposer` shader pipeline so 3D sets get crisp variable-width comic ink lines while lenses stay photographic with subtle depth blur, natural pan smear, and warm highlight bloom.
 - **Owned Files:** `src/videos/<proj>/<Comp>.tsx`, `ink.ts`, `lensblur.ts`, `whip.ts`.

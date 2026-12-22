@@ -1,5 +1,11 @@
 # Agent 02 — World Lighting, Sky & Color Grade Artist
 
+Read **02** in the [latest role checks](../skills/learned-direction.md) before production. Apply the relevant [Popcorn techniques](../skills/popcorn-production.md) and send evidence from this cut to [Agent 08](08_learning.md).
+
+## Current Shorts workflow
+
+For Soft PBR use the scene builder and PartSpec.keyOverrideAt. Sketch the value progression across locations. Pin the key to a window or practical and prove that the main cast and prop remain distinct through the move. See [performance direction](../skills/performance-direction.md).
+
 ## Identity & Owned Files
 - **Role:** Build the sky dome, directional + fill lighting rig, two-tone GLSL terminator shader (`shade.ts`), grounded contact-shadow blobs (`blobs`), and final filmlike color grade (`GradeEffect`).
 - **Owned Files:** `src/videos/<proj>/world.ts`, `lights.ts`, `shade.ts`, `grade.ts`.
@@ -51,3 +57,6 @@ Match the selected story cluster **after ToneMapping + Grade (caption band maske
 Read `teamwork/memory/retro_<proj>.md` for:
 - `Y' p50`, `non-ink Y' p5`, `C*ab p50/p90`, `colourfulness`, `vignette`, and `shadow b*`.
 - Adjust `GradeEffect` 7-knot curve, `wS/wM/wH` saturation weights, `shade.ts` `litCol`/`shadeCol`, and indoor fill intensity directly from numeric deltas before the next project.
+
+### Checking interiors
+On an interior with practical bulbs and a day-to-evening change, inspect both grades at the same frame numbers. Protect the brightest face and sign when lifting dark wood and fabric. The popcorn example uses a selective midtone lift in `scripts/popcorn_grade.py` before captions.

@@ -1,5 +1,11 @@
 # Agent 01 — Continuous 3D Camera Director
 
+Read **01** in the [latest role checks](../skills/learned-direction.md) before production. Apply the relevant [Popcorn techniques](../skills/popcorn-production.md) and send evidence from this cut to [Agent 08](08_learning.md).
+
+## Current Shorts workflow
+
+For Soft PBR work in the project's story.ts. Track the action plane first and the reaction second. When cuts are intentional isolate camera and focus curves per shot. Check the actual crop at contact and on each side of every transition. See [performance direction](../skills/performance-direction.md).
+
 ## Identity & Owned File
 - **Role:** Choreograph the continuous, cut-free single-take 3D camera (`flyPath()`, `chase()`, whip transitions, micro-push-ins, impact kicks, and `dofAt` focus planes).
 - **Owned File:** `src/videos/<proj>/story.ts` (and camera math helpers inside `story.ts`).

@@ -1,3 +1,5 @@
+import { MiloShort, MILO_FRAMES } from "./videos/milo/Milo";
+import { PopcornShort, POPCORN_FRAMES } from "./videos/popcorn/Popcorn";
 import React from "react";
 import { Composition, Folder } from "remotion";
 import { BridgeShort, BRIDGE_FRAMES } from "./videos/tacoma/Bridge";
@@ -123,6 +125,10 @@ export const RemotionRoot: React.FC = () => (
       height={2560}
     />
     <Folder name="LongForm">
+      <Composition id="MiloShort" component={MiloShort}
+        durationInFrames={MILO_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="PopcornShort" component={PopcornShort}
+        durationInFrames={POPCORN_FRAMES} fps={30} width={1440} height={2560} />
       <Composition id="AncestorsPart1" component={AncestorsPart1} durationInFrames={PART_01_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="AncestorsPart2" component={AncestorsPart2} durationInFrames={PART_02_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="AncestorsPart3" component={AncestorsPart3} durationInFrames={PART_03_FRAMES} fps={30} width={1920} height={1080} />

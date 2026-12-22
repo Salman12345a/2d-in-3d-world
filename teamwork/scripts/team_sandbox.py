@@ -52,10 +52,12 @@ Coordinator (`00_coordinator`) fills exact values BEFORE Phase 1 parallel agents
 |---|---|---|---|---|---|---|
 | B1 Hook | `0.0-4.0` | `0-120` | `TBD` | `TBD` | `TBD` | `TBD` |
 
-## 4. Top 3 Carryover Fixes from `teamwork/memory/LEARNING_LOG.md`
-1. `TBD`
-2. `TBD`
-3. `TBD`
+## 4. Carryover from the last reviewed Shorts
+
+Read the production guide in `teamwork/skills/popcorn-production.md` and the current role checks below.
+Select relevant checks for this story and record the decision, consequence and payoff frames in the beat table.
+
+{learning}
 """
 
 
@@ -76,6 +78,15 @@ def list_src_files(proj_dir: Path) -> list[Path]:
         return []
     return sorted(
         p for p in proj_dir.iterdir() if p.is_file() and p.suffix in {".ts", ".tsx"}
+    )
+
+
+def learning_brief() -> str:
+    path = WORKSPACE_ROOT / "teamwork" / "skills" / "learned-direction.md"
+    if not path.exists():
+        return "Use the latest reviewed decisions in teamwork/memory/LEARNING_LOG.md."
+    return path.read_text(encoding="utf-8").strip().replace(
+        "](popcorn-production.md)", "](../../teamwork/skills/popcorn-production.md)"
     )
 
 
@@ -127,6 +138,7 @@ def cmd_create(args: argparse.Namespace) -> int:
                 project=args.project,
                 timestamp=datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
                 comp_name=comp_guess,
+                learning=learning_brief(),
             ),
             encoding="utf-8",
         )

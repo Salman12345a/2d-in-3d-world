@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "project": "milo",
+  "sha256": "d90bee5d954ea24a10ce0fa393876697a35e47510104e66d988cd98928ae2bcd",
+  "profile": "day",
+  "frames": 1890,
+  "references": 8,
+  "audio": {
+    "lufs": -14.6,
+    "peak_dbtp": -1.3,
+    "lra": 3.1
+  },
+  "speech": {
+    "count": 219,
+    "first": 0,
+    "dense_start": 874,
+    "dense_count": 11
+  },
+  "motion": {
+    "quiet": 933,
+    "busy": 1033,
+    "first_motion": 20.3,
+    "last_motion": 7.82
+  },
+  "darkest": 1332,
+  "flags": {
+    "pops": [
+      240,
+      316,
+      365,
+      400,
+      450,
+      503,
+      660,
+      914,
+      1034,
+      1096,
+      1551
+    ],
+    "frozen": [],
+    "white": [],
+    "black": []
+  },
+  "metrics": {
+    "y_p50": [
+      0.537,
+      "PASS"
+    ],
+    "y_p99": [
+      0.971,
+      "PASS"
+    ],
+    "non_ink_y_p5": [
+      0.14,
+      "WARN"
+    ],
+    "cab_lit_p50": [
+      26.557,
+      "PASS"
+    ],
+    "cab_lit_p90": [
+      44.468,
+      "WARN"
+    ],
+    "colourfulness": [
+      92.192,
+      "PASS"
+    ],
+    "vignette_ratio": [
+      0.864,
+      "PASS"
+    ],
+    "shadow_b": [
+      1.823,
+      "PASS"
+    ],
+    "ink_pct": [
+      0.828,
+      "WARN"
+    ],
+    "lstar_floor_p1": [
+      12.157,
+      "FAIL"
+    ],
+    "held_runs_4f": [
+      0.0,
+      "PASS"
+    ],
+    "true_hard_cuts": [
+      8.0,
+      "FAIL"
+    ],
+    "blur_smear_count": [
+      0.0,
+      "PASS"
+    ]
+  },
+  "audience": [],
+  "actions": [
+    9,
+    15,
+    111,
+    280,
+    428,
+    849,
+    904,
+    948,
+    1007,
+    1048,
+    1079,
+    1251,
+    1683,
+    1818,
+    1874
+  ],
+  "created": "2026-12-22T06:16:58.656147+00:00"
+}

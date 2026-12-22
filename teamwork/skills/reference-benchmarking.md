@@ -1,44 +1,50 @@
-# Skill: Reference Sheet & Metric Benchmarking (`teamwork/skills/reference-benchmarking.md`)
+# Study references by the problem in the shot
 
-Use this skill to train every agent against the reference corpus (`C:\Users\syeds\.gemini\config\plugins\claude-animated-shorts\skills\cartoon-3d-short\references\`) and calibrate look-match quality objectively.
+Keep reference frames, contact sheets and comparisons private. Use the material in this checkout under `references/`. Study a principle, then apply it to an original action, design and composition. Read the whole matching sheet for context before judging an isolated pose.
 
----
+## Find the relevant action
 
-## 1. What Lives in the Reference Corpus (Private Study Only)
-- **Full-Short Contact Sheets (`references/sheets/short01_sheet.jpg`..`short20_sheet.jpg`):** Show pacing, color coherence, shot scale variety, character acting, and 0–1 cut flow across entire shorts.
-- **Frame-by-Frame 30fps Action Contact PDFs (`references/sheets/Astronauts_30fps_Contact_Sheets.pdf` `1,836f` & `Flying_Thunder_30fps_Contact_Sheets.pdf` `1,772f`):** Benchmark exact 2-frame acting timing: 3-beat spine anticipation/recoil (`tilt`/`squash`), 2-axis eye-rolls (`lookY`), micro head/brow beats, crisp shock accent ticks, and continuous multi-character reactivity inside `~1.1s` windows.
-- **High-Res Key Stills (`references/frames/shortNN_{0060,0180}.jpg`):** Show pixel-level silhouette crispness (`zero character blur`), bokeh separation on peripheral corner props, card shading brightness, surface grain, enclosed interiors, and sky gradients.
-- **Measured Engineering Reports (`references/reports/*.md`):** Contain exact measured distributions across all 20 reference shorts for lighting, color grade, ink outlines, textures, depth/optics, motion, and characters.
+Open `references/sheets/shortNN_sheet.jpg` for scale, geography and lighting. Each overview skips intermediate motion. Check the PDFs for timing and `references/frames/shortNN_0060.jpg` or `_0180.jpg` for edge and material detail where available.
 
----
+| Sheet | What to inspect | Question to ask of our shot |
+|---|---|---|
+| 01 · Storm at sea | Follow the liquid from pot to sea. The change from warm deck to deep blue storm gives the outcome scale. | Can the eye follow one material through a change of scale? |
+| 02 · Race and betting room | The view moves from the betting window across the street to the course and back to the money. | Can we locate both endpoints before the action? |
+| 03 · Town square | The overhead layout and close view of scratches on the button answer different questions. | Which one detail explains the layout? |
+| 04 · Western duel | A waist-level detail, a low view down the street and the fall in the dirt separate trigger, action and result. | Do we see the cause before the impact? |
+| 05 · Night counter and hospital | Pools of light pick out faces against cool streets. The bedside scene changes the emotional temperature. | Does local light direct attention through the doorway? |
+| 06 · Scratch cards | One ticket becomes a room full of tickets, then a marked grid. Repetition reveals scale and logic. | Does repetition make the quantity readable? |
+| 07 · Buried bell | A cutaway connects the bell to the person underground. Warm windows punctuate the blue night. | Would a cutaway make hidden cause and effect clear? |
+| 08 · Ticket at the counter | The ticket survives changes of viewpoint, including an angle from inside a bin. | Can we identify the object from its reverse side? |
+| 09 · Office | A clock, desk and corridor establish routine. Removing the work changes how the same room feels. | Does the set preserve evidence of the earlier routine? |
+| 10 · Moving furniture | Close floor details and a wide room view establish how far the furniture has moved. | Can we see a difference from the same angle? |
+| 11 · Bronze instrument | Detailed metal ornament catches the eye. An interior view connects the mechanism to a distant event. | Which mechanical connection needs actual geometry? |
+| 12 · Cannon and ship | An impact changes the deck, sends splinters across the image and makes the crew react. | Which part moves last after the collision? |
+| 13 · Pardon stall | The paper, seal and chest recur in different places. The audience can recognize the deal without a fresh explanation. | Does the same identifying mark survive the handoff? |
+| 14 · Two kingdoms | Color separates the two sides, then a high view and a blueprint explain their relationship. | Can viewers distinguish sides with sound off? |
+| 15 · Headache and pill | The same corridor changes meaning as alarm light spreads. Repetition becomes useful. | Does a change of light tell us what has changed? |
+| 16 · Prize hall | Long aisles establish scale. A bright counter, a dark alley and a small lit hatch make the exchange readable. | Can we read the transaction within a large space? |
+| 17 · Slot machine | A bill enters a slot. The view then moves inside the cabinet to explain what happens next. | Can the camera follow the consequence inside? |
+| 18 · Tower drop | The falling pose, moving background, wrist display and replay each explain a different part of the fall. | Does a moving viewpoint explain speed or distance? |
+| 19 · Elevator and audit | Small hand actions, a magnifier and repeated number patterns turn an abstract clue into visible evidence. | Can we recognize the clue on its second appearance? |
+| 20 · Sleep experiment | A single overhead light, the hand, a ball and a plate carry an entire demonstration. | Which distracting shapes can we remove around contact? |
 
-## 2. Visual Benchmarking Protocol (Before & After Render)
-1. **Pick 3 Reference Anchor Shorts Matching Story Tone:**
-   - **Bright Daylight Folk Story:** Study `short01_sheet.jpg`, `short02_sheet.jpg`, `short05_sheet.jpg`, `short12_sheet.jpg`.
-   - **Golden Sunset / Greedy Ambition / Magical Wonder:** Study `short07_sheet.jpg`, `short15_sheet.jpg`, `short17_sheet.jpg` (warm gold rim highlights vs cool violet shadow fill!).
-   - **Moody / Night / Lantern / Regret Climax:** Study `short11_sheet.jpg`, `short18_sheet.jpg`, `short20_sheet.jpg`.
-2. **Visual Benchmarking Protocol (Before & After Render):**
-   Pick 3 Reference Anchor Shorts matching story tone:
-   - **Bright Daylight Folk Story:** Study `short01_sheet.jpg`, `short02_sheet.jpg`, `short05_sheet.jpg`, `short12_sheet.jpg`.
-   - **Golden Sunset / Greedy Ambition / Magical Wonder:** Study `short07_sheet.jpg`, `short15_sheet.jpg`, `short17_sheet.jpg`, `short19_sheet.jpg` (warm golden honey interiors & amber rim highlights vs cool violet shadow fill!).
-   - **Moody / Night / Lantern / Regret Climax:** Study `short11_sheet.jpg`, `short18_sheet.jpg`, `short20_sheet.jpg`.
+## Read motion at 30 fps
 
----
+- `Flying_Thunder_30fps_Contact_Sheets.pdf` · inspect frames 301–330 for exchange and listener response, 811–840 for grip, lift and delayed inspection. Mark the first frame of each action. Look at the spacing between them.
+- `Astronauts_30fps_Contact_Sheets.pdf` · inspect frames 31–45 for travel through a boundary, 301–340 for successive reactions and 581–600 for a face change that motivates a wider view.
+- Compare the same *kind* of beat in the rehearsal using `scripts/short_action_qa.py`. Use the checks in `teamwork/skills/performance-direction.md`. Revisit before and after with identical frame labels. Avoid transplanting the timing of an unrelated action.
 
-## 2B. Visual DNA Distilled From `short01 / 02 / 05 / 07 / 12 / 19` vs `greedy3d`
-1. **Warm Interior Light vs Cool Outdoors (Never Dusty Purple Interiors):** `short01` galley & `short07` cabin flood wooden interiors with **warm honey-amber light & crisp doorway sun shafts** (`Y' p50 ~ 0.52`, `Colourfulness ~78–83`) rather than washing rooms in muted mauve-violet (`greedy3d` dipped to `0.400` / `49.16`).
-2. **Midpoint Saturation Lock (`sat` Mids `1.12–1.18`):** Fisher (`day`) oversaturated grass/water (`Colourfulness 112.8`) while `greedy3d` over-tamed indoors (`49.16`). Setting `GradeEffect` `sat` mids `1.12–1.18` with warm timber/foliage albedos hits reference storybook punch (`78–83`).
-3. **Hero Close-Up Storytelling Props:** References pair character reactions with tight **prop inserts** (`short01` glowing broth bowl, `short02` cash stack on counter, `short07` hanging bell & certificate, `short12` coin matrix). Never linger on empty trees or obstacles while narration describes a concrete plot beat!
-4. **Razor-Sharp Spoken Beats (`WhipBlur >= 56 px/f` Silent Only):** `short02` and `short05` whip strictly across brief `4–7f` gaps, keeping characters razor crisp during all narration lines.
+## Compare the look
 
----
+Choose the nearest lighting family for each setting. Look for changes across a sequence, since a whole-video average can hide uniformly flat lighting. Read `references/reports/` for the measurement context. Use these as diagnostics and respect the active renderer. Soft PBR uses modeled edges, contact shadows and material contrast. The legacy two-tone renderer also uses world ink.
 
-## 2C. Automated Side-by-Side Comparison (`learn_compare.py`)
+## Automated Side-by-Side Comparison (`learn_compare.py`)
 1. Run:
    ```powershell
    python teamwork/scripts/learn_compare.py --video out/<proj>/<video>.mp4 --project <proj> --profile golden --qa-dir out/<proj>/qa
    ```
-2. **Inspect `out/<proj>/qa/ref_compare_sbs.jpg` Directly with `read_file`:**
+2. **Inspect `out/<proj>/qa/ref_compare_sbs.jpg` Locally:**
    Look at OUR stills on the left directly beside REFERENCE stills on the right and check:
    - Do darks look muddy/black-crushed compared to the pastel-rich graphic darks on the right?
    - Are sunlit character faces bright (`V >= 0.86`) and inside `[22%, 78%]` width (no border-sliced hats!)?
@@ -47,7 +53,7 @@ Use this skill to train every agent against the reference corpus (`C:\Users\syed
 
 ---
 
-## 3. Target Numeric Bands (Caption Band Masked)
+## Target Numeric Bands (Caption Band Masked)
 | Dimension | Metric | Day | Golden | Night |
 |---|---|---|---|---|
 | Brightness | `Y' p50` | `0.571 ±0.06` | `0.516 ±0.06` | `0.243 ±0.05` |

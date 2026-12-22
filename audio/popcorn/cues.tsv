@@ -1,0 +1,234 @@
+frame	sound
+3.00	kernel
+3.44	kernel tail
+6.10	kernel
+6.54	kernel tail
+9.60	kernel
+10.04	kernel tail
+13.00	kernel
+13.44	kernel tail
+18.00	kernel
+18.44	kernel tail
+27.00	kernel
+27.44	kernel tail
+36.00	kernel
+36.44	kernel tail
+42.00	movement
+71.00	refusal
+78.00	refusal
+84.00	refusal
+101.00	movement
+112.00	counter knock
+112.00	counter knock
+112.00	counter knock
+112.00	wood transient
+151.00	coin
+151.19	coin rim
+151.57	brass bell
+156.00	coin
+156.19	coin rim
+156.57	brass bell
+160.00	coin
+160.19	coin rim
+160.57	brass bell
+172.00	coin
+172.19	coin rim
+172.57	brass bell
+179.00	coin
+179.19	coin rim
+179.57	brass bell
+186.00	coin
+186.19	coin rim
+186.57	brass bell
+191.00	coin
+191.19	coin rim
+191.57	brass bell
+198.00	movement
+203.00	counter knock
+203.00	counter knock
+203.00	counter knock
+203.00	wood transient
+294.00	movement
+311.00	counter knock
+311.00	counter knock
+311.00	counter knock
+311.00	wood transient
+318.00	coin
+318.19	coin rim
+318.57	brass bell
+346.00	movement
+352.00	counter knock
+352.00	counter knock
+352.00	counter knock
+352.00	wood transient
+366.00	coin
+366.19	coin rim
+366.57	brass bell
+393.00	movement
+411.00	paper rustle
+416.00	coin
+416.19	coin rim
+416.57	brass bell
+427.00	counter knock
+427.00	counter knock
+427.00	counter knock
+427.00	wood transient
+440.00	paper rustle
+448.00	coin
+448.19	coin rim
+448.57	brass bell
+465.00	counter knock
+465.00	counter knock
+465.00	counter knock
+465.00	wood transient
+475.00	paper rustle
+478.00	counter knock
+478.00	counter knock
+478.00	counter knock
+478.00	wood transient
+503.00	paper rustle
+509.00	coin
+509.19	coin rim
+509.57	brass bell
+515.00	coin
+515.19	coin rim
+515.57	brass bell
+517.00	paper rustle
+519.00	coin
+519.19	coin rim
+519.57	brass bell
+537.00	counter knock
+537.00	counter knock
+537.00	counter knock
+537.00	wood transient
+546.00	movement
+551.00	paper rustle
+555.00	coin
+555.19	coin rim
+555.57	brass bell
+586.00	movement
+601.00	paper rustle
+617.00	kernel
+617.44	kernel tail
+623.00	kernel
+623.44	kernel tail
+628.00	kernel
+628.44	kernel tail
+633.00	kernel
+633.44	kernel tail
+637.00	paper rustle
+647.00	counter knock
+647.00	counter knock
+647.00	counter knock
+647.00	wood transient
+659.00	coin
+659.19	coin rim
+659.57	brass bell
+661.00	counter knock
+661.00	counter knock
+661.00	counter knock
+661.00	wood transient
+704.00	movement
+743.00	laugh bob
+750.00	laugh bob
+756.00	laugh bob
+812.00	movement
+852.00	paper rustle
+862.00	clock tick
+872.00	paper rustle
+879.00	clock tick
+881.00	counter knock
+881.00	counter knock
+881.00	counter knock
+881.00	wood transient
+897.00	clock tick
+912.00	movement
+928.00	counter knock
+928.00	counter knock
+928.00	counter knock
+928.00	wood transient
+959.00	chalk brush
+972.00	chalk brush
+986.00	chalk brush
+991.00	movement
+1003.00	counter knock
+1003.00	counter knock
+1003.00	counter knock
+1003.00	wood transient
+1004.00	counter knock
+1004.00	counter knock
+1004.00	counter knock
+1004.00	wood transient
+1005.00	sudden stop
+1012.00	sleeve recoil
+1043.00	counter knock
+1043.00	counter knock
+1043.00	counter knock
+1043.00	wood transient
+1054.00	movement
+1081.00	coin
+1081.19	coin rim
+1081.57	brass bell
+1098.00	paper rustle
+1102.00	counter knock
+1102.00	counter knock
+1102.00	counter knock
+1102.00	wood transient
+1125.00	coin
+1125.19	coin rim
+1125.57	brass bell
+1143.00	paper rustle
+1144.00	coin
+1144.19	coin rim
+1144.57	brass bell
+1158.00	counter knock
+1158.00	counter knock
+1158.00	counter knock
+1158.00	wood transient
+1160.00	movement
+1188.00	coin
+1188.19	coin rim
+1188.57	brass bell
+1221.00	coin
+1221.19	coin rim
+1221.57	brass bell
+1250.00	coin
+1250.19	coin rim
+1250.57	brass bell
+1327.00	paper rustle
+1331.00	counter knock
+1331.00	counter knock
+1331.00	counter knock
+1331.00	wood transient
+1366.00	movement
+1395.00	kernel
+1395.44	kernel tail
+1396.00	coin
+1396.19	coin rim
+1396.57	brass bell
+1399.00	kernel
+1399.44	kernel tail
+1403.00	coin
+1403.19	coin rim
+1403.57	brass bell
+1407.00	kernel
+1407.44	kernel tail
+1410.00	coin
+1410.00	kernel
+1410.19	coin rim
+1410.44	kernel tail
+1410.57	brass bell
+1415.00	coin
+1415.19	coin rim
+1415.57	brass bell
+1420.00	movement
+1435.00	counter knock
+1435.00	counter knock
+1435.00	counter knock
+1435.00	wood transient
+1461.00	coin
+1461.19	coin rim
+1461.57	brass bell
+1476.00	coin
+1476.19	coin rim
+1476.57	brass bell

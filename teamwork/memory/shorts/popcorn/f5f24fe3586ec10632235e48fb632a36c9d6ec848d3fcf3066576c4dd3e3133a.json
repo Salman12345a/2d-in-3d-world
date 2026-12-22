@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "project": "popcorn",
+  "sha256": "f5f24fe3586ec10632235e48fb632a36c9d6ec848d3fcf3066576c4dd3e3133a",
+  "profile": "day",
+  "frames": 1494,
+  "references": 8,
+  "audio": {
+    "lufs": -14.6,
+    "peak_dbtp": -1.6,
+    "lra": 2.4
+  },
+  "speech": {
+    "count": 146,
+    "first": 0,
+    "dense_start": 926,
+    "dense_count": 11
+  },
+  "motion": {
+    "quiet": 1447,
+    "busy": 710,
+    "first_motion": 18.8,
+    "last_motion": 10.87
+  },
+  "darkest": 961,
+  "flags": {
+    "pops": [],
+    "frozen": [],
+    "white": [],
+    "black": []
+  },
+  "metrics": {
+    "y_p50": [
+      0.413,
+      "FAIL"
+    ],
+    "y_p99": [
+      0.957,
+      "PASS"
+    ],
+    "non_ink_y_p5": [
+      0.141,
+      "WARN"
+    ],
+    "cab_lit_p50": [
+      31.938,
+      "PASS"
+    ],
+    "cab_lit_p90": [
+      55.598,
+      "PASS"
+    ],
+    "colourfulness": [
+      82.789,
+      "PASS"
+    ],
+    "vignette_ratio": [
+      0.699,
+      "WARN"
+    ],
+    "shadow_b": [
+      -0.908,
+      "PASS"
+    ],
+    "ink_pct": [
+      3.418,
+      "PASS"
+    ],
+    "lstar_floor_p1": [
+      11.422,
+      "FAIL"
+    ],
+    "held_runs_4f": [
+      0.0,
+      "PASS"
+    ],
+    "true_hard_cuts": [
+      0.0,
+      "PASS"
+    ],
+    "blur_smear_count": [
+      0.0,
+      "PASS"
+    ]
+  },
+  "audience": [
+    {
+      "minutes": 301,
+      "stayed_pct": 58.9,
+      "swiped_pct": 41.1,
+      "feed_pct": 97.4,
+      "search_pct": 1.4,
+      "browse_pct": 0.2,
+      "other_pct": 1,
+      "views_approx": 1200,
+      "engaged": 590,
+      "avg_seconds": 39,
+      "likes": 37,
+      "shares": 0,
+      "avg_pct_estimate": 78.3
+    }
+  ],
+  "actions": [
+    15,
+    450,
+    647,
+    725,
+    1003,
+    1146,
+    1198,
+    1462,
+    1478
+  ],
+  "created": "2026-12-21T22:46:22.600805+00:00"
+}

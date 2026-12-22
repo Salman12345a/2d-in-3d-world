@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "project": "popcorn",
+  "sha256": "71e50e556fe4795fb51883e4d9432fcc782452084f668389b5145948f1e3078a",
+  "profile": "day",
+  "frames": 1494,
+  "references": 8,
+  "audio": {
+    "lufs": -14.6,
+    "peak_dbtp": -1.6,
+    "lra": 2.4
+  },
+  "speech": {
+    "count": 146,
+    "first": 0,
+    "dense_start": 926,
+    "dense_count": 11
+  },
+  "motion": {
+    "quiet": 1447,
+    "busy": 710,
+    "first_motion": 20.64,
+    "last_motion": 11.18
+  },
+  "darkest": 989,
+  "flags": {
+    "pops": [],
+    "frozen": [],
+    "white": [],
+    "black": []
+  },
+  "metrics": {
+    "y_p50": [
+      0.319,
+      "FAIL"
+    ],
+    "y_p99": [
+      0.957,
+      "PASS"
+    ],
+    "non_ink_y_p5": [
+      0.121,
+      "FAIL"
+    ],
+    "cab_lit_p50": [
+      36.672,
+      "PASS"
+    ],
+    "cab_lit_p90": [
+      59.652,
+      "PASS"
+    ],
+    "colourfulness": [
+      89.068,
+      "PASS"
+    ],
+    "vignette_ratio": [
+      0.652,
+      "FAIL"
+    ],
+    "shadow_b": [
+      4.172,
+      "WARN"
+    ],
+    "ink_pct": [
+      3.487,
+      "PASS"
+    ],
+    "lstar_floor_p1": [
+      11.422,
+      "FAIL"
+    ],
+    "held_runs_4f": [
+      0.0,
+      "PASS"
+    ],
+    "true_hard_cuts": [
+      0.0,
+      "PASS"
+    ],
+    "blur_smear_count": [
+      0.0,
+      "PASS"
+    ]
+  },
+  "audience": [],
+  "actions": [
+    15,
+    450,
+    647,
+    725,
+    1003,
+    1146,
+    1198,
+    1462,
+    1478
+  ],
+  "created": "2026-12-21T22:46:06.051428+00:00"
+}

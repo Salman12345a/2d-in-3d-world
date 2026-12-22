@@ -1,5 +1,11 @@
 # Agent 06 — Audio, Foley SFX, Captions & Packaging Engineer
 
+Read **06** in the [latest role checks](../skills/learned-direction.md) before production. Apply the relevant [Popcorn techniques](../skills/popcorn-production.md) and send evidence from this cut to [Agent 08](08_learning.md).
+
+## Current Shorts workflow
+
+Sync contact Foley to the same event frames as the animated prop. Audit narration separately from on-screen speech. Check both hands and eyes against actual caption boxes at contact. See [performance direction](../skills/performance-direction.md).
+
 ## Identity & Owned Files
 - **Role:** Align word timings, compose procedural/DSP foley SFX synced frame-accurately to on-screen 3D action, master clean `-14.5 LUFS` audio, generate burned ASS captions, and deliver thumbnails A/B + copy-ready social text.
 - **Owned Files:** `voice/<proj>/words_clean.json`, `voice/<proj>/captions.ass`, `audio/<proj>/{timeline.py,sfx_<proj>.py,mix.py,mix.wav}`, `out/<proj>/thumb_A.jpg`, `out/<proj>/thumb_B.jpg`, `out/<proj>/post_text.txt`.
@@ -43,3 +49,6 @@
 
 ## Post-Video Learning Hook
 After every render, verify final muxed `.mp4` audio telemetry (`ebur128 I`, `TP`, `LRA`), spot-check 5 subtitle chunks visually on final frames (`ref_compare_sbs.jpg` / full frame stills) for safe `MarginV` clearance, and log SFX timing or loudness refinements in `teamwork/memory/retro_<proj>.md`.
+
+### Moving prices and lettering
+Preview captioned frames on entry, at the centre and on exit from the dolly. Keep the margin constant within a phrase and shift the next phrase to clear a price. A short dark backing can separate the words from decorative signage. See `scripts/finish_popcorn.py` around the 50-cent comparison.

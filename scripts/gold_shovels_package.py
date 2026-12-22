@@ -310,6 +310,9 @@ def main() -> int:
     if not args.skip_mux:
         mux_and_burn(args.raw, args.audio, args.ass, args.out)
     verify_final_mp4(args.out)
+    if not args.skip_mux:
+        subprocess.run([sys.executable, ROOT / "teamwork/scripts/short_learning.py",
+                        "--video", args.out.resolve(), "--project", "gold_shovels", "--profile", "day"], check=True)
 
     thumb_src = args.raw if args.raw.exists() else args.out
     build_thumbnails(thumb_src, args.out.parent)

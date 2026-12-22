@@ -4,7 +4,7 @@
  * with zero `.glb` dependencies and zero world ink outlines.
  */
 import * as THREE from "three";
-import type { Outfit, BodyMode, Prop } from "./toon";
+import type { Outfit, BodyMode, Prop, MouthK } from "./toon";
 import type { SurfaceAnchor } from "../../shared/surfaces";
 import type { WorldWhip } from "./world_transition";
 
@@ -40,6 +40,12 @@ export type ActorFrame = {
   squash?: number;
   expr?: string;
   talk?: boolean;
+  /** Override articulation independently of expression, including on silent reactions. */
+  mouth?: MouthK;
+  /** Left and right in screen order. Two world targets replace the built-in hand prop. */
+  hands?: [V3, V3];
+  /** Explicit drawing for a staged turnaround, independent of preview order. */
+  view?: "front" | "side" | "back";
   blink?: boolean | number;
   facing?: -1 | 0 | 1;
   look?: number;
@@ -226,7 +232,7 @@ export const evalIntentPath = (
   keys: readonly (readonly [number, number, number, number?])[],
   f: number,
   defaultYaw = 0,
-): { x: number; z: number; yaw: number; walking: boolean; phase: number; speed: number; crouch01: number } => {
+): { x: number; z: number; yaw: number; walking: boolean; phase: number; distance: number; speed: number; crouch01: number } => {
   const sampleAt = (fr: number): { x: number; z: number; yaw: number; segMove: boolean; crouch01: number } => {
     if (fr <= keys[0][0]) {
       let yaw = defaultYaw;
@@ -280,6 +286,7 @@ export const evalIntentPath = (
     z: cur.z,
     yaw: cur.yaw,
     walking: cur.segMove && speed > 0.0045,
+    distance: cumDist,
     phase: cumDist * 0.72,
     speed,
     crouch01: cur.crouch01,

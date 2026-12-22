@@ -125,3 +125,32 @@
 3. **Zero Character Blur (`cInf = 0`), Enclosed Sets & Clean Audio (`RULES.md`, `01`–`07`):**
    - Never blur speaking characters at different Z depths (`cInf = 0` on cast planes); keep portal foyers enclosed (never empty horizon sky), pilasters clear of signs (`no Z-fighting`), boulders faceted (`detail=0`), diamond-tufted velvet subtle (no bright bullseyes), and Foley filtered via `audio/dsp.py` (`HF > 2.5 kHz <= -35 dBFS`, `TP=-2.0` pre-AAC).
    - Dual Pre-Render Gate now mandates inspecting a **`2f`-stepped sequential motion strip** alongside static stills before full 2K renders!
+
+## Popcorn and the decoy effect · 2026-12-21
+
+The delivered file is `out/popcorn/popcorn_decoy_2k_v2.mp4`. The set goes from daylight to evening around f818–880. The price cards and menu stay readable in the evening. Some of the wider views put the seller close to the edge during the moves to the assistant and the till.
+
+- All 1,494 frames decoded at 30 fps. No black, white, held, frozen or abrupt frames. The final AAC track measured −14.6 LUFS, LRA 2.4 LU and −1.6 dBTP. The standalone subtitles reproduce the 146 spoken words.
+- On the same day profile V1 had 8 passes, 1 warning and 4 misses. V2 had 9 passes, 2 warnings and 2 misses. The selective midtone lift moved Y' p50 from 0.319 to 0.413, held p99 at 0.957 and shifted shadow b* from 4.172 to −0.908. Deep materials and median luma remain below the daylight targets. Keep the contrast between the evening skyline and the lit stand.
+- Editorial scores out of 10 from the overview and action strips in `out/popcorn/qa_v2/` are camera 7.6, lighting 7.5, materials 8.2, acting 7.8, effects 8.1 and sound with captions 8.6. The eraser recoil at f1003 and 50-cent arc at f1198 carry the idea well. The most crowded view is the moving front sign behind the captions.
+
+### Three experiments for the next counter scene
+
+1. In `src/videos/popcorn/story.ts` test a 1.55 m framing width at f993 in place of 1.397 m to keep the assistant inside the edge as the camera pulls back. Inspect the wrist during the following 14 frames.
+2. In the same file, test evening hemisphere intensity 0.75 instead of 0.67 while holding the lit lettering at its current level. Compare f850 and f1011 against f430 with the same grade.
+3. In `src/videos/popcorn/worlds.ts` try a blank panel in place of the single decorative CINEMA plaque. Compare the price and caption hierarchy from f222 to f304 at phone size.
+
+## Popcorn audience follow-up and automatic review
+
+[Agent 08](../agents/08_learning.md) now publishes the [current role checks](../skills/learned-direction.md) after each finished mux. See the [production guide](../skills/popcorn-production.md) for the retained techniques and the cut-specific records in `shorts/popcorn/` for the measured comparison. The accepted cut starts with `f5f24fe3586ec106`.
+
+The two Studio screenshots cover approximately 301 minutes. Of Shorts feed decisions, 58.9% stayed and 41.1% swiped. Engaged views averaged 39 seconds against a runtime of 49.8 seconds. The retention curve was pending. The opening sheet shows the customer only entering at about f59. The next test is a decision visible immediately, with two private five-second rehearsals against identical audio. Check the chosen opening against similar uploads at the same age before treating this as a confirmed improvement. The planned gift card story uses a decision at the reader and a second option with the card already slipping.
+
+## Milo and the forgotten card · 2026-12-22
+
+[Final review](retro_milo.md) · `befd9818dcb7396a` · 63.00 seconds at 30 fps. The spoken opening changed from the earlier checkout draft. The two rehearsals compared framing of the same frantic kitchen search. The wider one retained the airborne props.
+
+- V1 showed a detached wrist at f694 and at the pull. V2 uses a foreground arc through the same wrist target, a pointing finger and visible grips. The pointing height changed from 1.005 to 1.058 scene units. The drawer grips moved from 0.091 units behind the front to 0.019 ahead. Checked f694 and f877 again. The counter briefly hides the exact release. The crash and spill remain visible.
+- Changed ASS margin from 573 to 2077 in 2560-unit script coordinates for the lowering newspaper and the rising wager. Rechecked the unobstructed words and bill at f632 and f789. The same AAC survived both cuts. The final 219-word subtitle file includes the closing sentence after 60 s.
+- Lighting review scored ten passes and three misses. Dark surface Y′ p5 0.138 and L* p1 12.108 are below the daylight profile. Eight hard cuts and three fast transitions correspond to the eleven planned location or time changes. Keep the f1332 vault dark enough to contrast with its illustration. Next tests are a lower-corner card grip, fewer menu words behind faces and one matched lighting test on the darkest materials.
+- Subjective craft scores out of ten are camera 8.0, lighting 8.0, materials 8.2, acting 8.0, effects 8.1 and sound with captions 8.6. These are observations about the work. No audience results are available for this release.

@@ -5,6 +5,7 @@
   "description": "55-70s 3D cartoon story short about the 1940 Tacoma Narrows Bridge collapse (Galloping Gertie), scaffolded from cartoon-3d-short.",
   "scripts": {
     "studio": "npx remotion studio src/index.ts",
+    "short:learn": "python teamwork/scripts/short_learning.py",
     "typecheck": "npx tsc --noEmit",
     "stills": "node scripts/bridge-stills.mjs out/tacoma/x_ 100,400 0.5",
     "render": "npx remotion render src/index.ts TacomaShort out/tacoma/video.mp4 --codec h264 --crf 16 --scale 1.3333"

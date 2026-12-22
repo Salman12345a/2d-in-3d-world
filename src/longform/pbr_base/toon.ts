@@ -3,6 +3,8 @@
 // bean torsos, single-stroke limbs with ink-dot hands, thick-thin plum outline weighted away from light,
 // active story props (yokeBuckets, wrench, blueprint, coinBag, blistered wraps, emptyPockets), and 2D FX.
 // Design space: 600 x 1000 (soles at y = 975).
+import { PROFILE_STEP } from "./performance";
+
 export const INK = "#3B1A24";
 export const SKIN = "#ffe2c2";
 const WHITE = "#ffffff";
@@ -455,7 +457,7 @@ export type Expr =
   | "strain" | "determined" | "smug" | "despair" | "sleep";
 
 type EyeK = "dot" | "small" | "lid" | "slit" | "happy" | "dash" | "squeeze" | "shock" | "shockHalf" | "spiral" | "sad" | "sleep";
-type MouthK = "dash" | "frown" | "smirk" | "smile" | "smileWide" | "grin" | "laugh" | "o" | "O" | "wave" | "teeth" | "lick";
+export type MouthK = "dash" | "frown" | "smirk" | "smile" | "smileWide" | "grin" | "laugh" | "o" | "O" | "wave" | "teeth" | "lick";
 
 const FACE: Record<Expr, { eye: [EyeK, EyeK]; brow: [number, number]; mouth: MouthK }> = {
   neutral: { eye: ["lid", "lid"], brow: [0, -1], mouth: "dash" },
@@ -580,7 +582,7 @@ const drawFaceSweat = (p: Pen, sx: number, sy: number, u: number) => {
 
 const faceFront = (
   p: Pen, cx: number, cy: number, W: number, expr: Expr, facing: number, look: number, lid: number,
-  brim: boolean, skin: string, moustache?: string, stout = false, sweat = 0, lookY = 0,
+  brim: boolean, skin: string, moustache?: string, stout = false, sweat = 0, lookY = 0, articulation?: MouthK,
 ) => {
   const u = W / 100, F = FACE[expr], fx = cx + 7 * u * facing;
   const ex = (F.eye[0] === "shock" ? 12 : 13) * u, ey = cy;
@@ -601,7 +603,7 @@ const faceFront = (
     }
   }
   const mx = cx + 8 * u * facing, my = cy + 20 * u;
-  mouth(p, F.mouth, mx, my, u);
+  mouth(p, articulation ?? F.mouth, mx, my, u);
   if (expr === "sleep") {
     p.ell(fx - 20 * u, cy + 12 * u, 6.5 * u, 3.8 * u, "#f6a29a", 0);
     p.ell(fx + 20 * u, cy + 12 * u, 6.5 * u, 3.8 * u, "#f6a29a", 0);
@@ -626,17 +628,17 @@ const drawGlassesSide = (p: Pen, hx: number, hy: number, W: number) => {
 
 const faceSide = (
   p: Pen, hx: number, hy: number, W: number, expr: Expr, lid: number, brim: boolean,
-  skin: string, moustache?: string, stout = false, sweat = 0, lookY = 0,
+  skin: string, moustache?: string, stout = false, sweat = 0, lookY = 0, articulation?: MouthK, look = 0.6,
 ) => {
   const u = W / 100, F = FACE[expr], ex = hx + 27 * u, ey = hy;
   const kind = eyeKind(F.eye[1], lid);
-  eye(p, kind, ex, ey, u, 1, 0.6, skin, lookY);
+  eye(p, kind, ex, ey, u, 1, look, skin, lookY);
   const by = ey - (brim ? 17 : 20) * u, [dI, dO] = F.brow;
   if (kind === "shock" || kind === "shockHalf") p.arc(ex, by - 6 * u, 9 * u, 3 * u, 200, 340, 4 * u);
   else if (kind === "sleep") p.arc(ex, by + 2 * u, 7.5 * u, 2.5 * u, 195, 345, 2.8 * u);
   else taper(p, [ex + 8 * u, by + dI * u], [ex - 7 * u, by - u + dO * u], 5 * u, 2.5 * u);
   p.stroke([[hx + 44 * u, hy + 4 * u], [hx + 47.5 * u, hy + 9 * u], [hx + 43 * u, hy + 10 * u]], 3 * u);
-  mouth(p, F.mouth, hx + 33 * u, hy + 21 * u, u, 0.62);
+  mouth(p, articulation ?? F.mouth, hx + 33 * u, hy + 21 * u, u, 0.62);
   if (expr === "sleep") p.ell(hx + 22 * u, hy + 12 * u, 6 * u, 3.5 * u, "#f6a29a", 0);
   if (moustache) taper(p, [hx + 41 * u, hy + 13.5 * u], [hx + 25 * u, hy + (stout ? 11.5 : 16) * u], stout ? 5.5 * u : 4.5 * u, 1.6 * u, moustache);
   if (expr === "nervous" || expr === "gasp" || expr === "strain" || sweat > 0.15) {
@@ -889,7 +891,21 @@ const BUILD: Record<Build, { a: number; torso: number; legs: number; tw: number 
   kid: { a: 112, torso: 0.85, legs: 1.0, tw: 0.72 },
 };
 
-export type FrontOpts = {
+type PerformanceOpts = { mouth?: MouthK; hands?: [P2, P2] };
+
+// Grip targets are already in card coordinates. Undo the spine rotation first
+// so leaning and breathing move the elbow while the wrist stays on the handle.
+const reachGrip = (shoulder: P2, target: P2, lean: number, hipY: number, length: number, side: number): [P2, P2, P2] => {
+  const hand = rotAbout(target, -rad(lean), [300, hipY]);
+  const dx = hand[0] - shoulder[0], dy = hand[1] - shoulder[1];
+  const d = Math.max(1, Math.hypot(dx, dy));
+  const bend = Math.min(length * 0.35, 0.5 * Math.sqrt(Math.max(0, length ** 2 - d ** 2)));
+  const mid = lerp2(shoulder, hand, 0.5);
+  const elbow: P2 = [mid[0] - side * dy / d * bend, mid[1] + side * dx / d * bend];
+  return [shoulder, elbow, hand];
+};
+
+export type FrontOpts = PerformanceOpts & {
   phase?: number; expr?: string; mode?: BodyMode; look?: number; lookY?: number; blink?: boolean | number; lift?: number;
   prop?: Prop; tilt?: number; headTilt?: number; squash?: number; wave?: number;
   light?: number; facing?: -1 | 0 | 1; seed?: number;
@@ -897,7 +913,8 @@ export type FrontOpts = {
   whiteBackHead?: boolean;
 };
 
-export type SideOpts = {
+export type SideOpts = PerformanceOpts & {
+  look?: number;
   phase?: number; expr?: string; mode?: BodyMode; blink?: boolean | number; stomp?: number; pose?: number;
   stride?: number; light?: number; seed?: number; prop?: Prop; tilt?: number; headTilt?: number; squash?: number;
   lookY?: number; blistered?: boolean; sweat?: number; swing?: number; breathe?: number;
@@ -1556,7 +1573,7 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
       const up = Math.max(0, sVal) * L;
       const strideOff = walking ? sVal * 15 * u * fDir : 0;
       const hx = 300 + side * 15 * u, fx = 300 + side * stanceW + strideOff, fy = sole - 4 * u - up;
-      const k: P2 = [(hx + fx) / 2 + side * (2 * u + up * 0.18), (hipY + fy) / 2 - up * 0.10];
+      const k: P2 = [(hx + fx) / 2 + side * (2 * u + up * 0.18 + Math.max(0, sq) * HH * 1.25), (hipY + fy) / 2 - up * 0.10];
       p.stroke(curve([hx, hipY], k, [fx, fy]), legW, legCol);
       footStroke(p, [fx - side * 3 * u, fy], [fx + side * 13 * u + strideOff * 0.15, fy + 0.5 * u], footW, footCol);
     }
@@ -1601,7 +1618,12 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   type Arm = { pts: [P2, P2, P2]; front: boolean; withProp?: Prop | boolean };
   const arms: Arm[] = [];
 
-  if (pk === "yokeBuckets") {
+  if (opts.hands) {
+    for (const side of [-1, 1]) {
+      const target = opts.hands[side < 0 ? 0 : 1];
+      arms.push({ pts: reachGrip(sh(side), target, A, hipY, HH * 0.98, side), front: true });
+    }
+  } else if (pk === "yokeBuckets") {
     // Both hands raised to grip the shoulder yoke beam symmetrically
     for (const side of [-1, 1]) {
       const S = sh(side);
@@ -1810,7 +1832,7 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   p.inkRing(hp, ow, thick);
   hatOn(p, o, hp, H, 300, hc, light, seed, facing, false);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bonnet" && o.hat !== "cap" && o.hat !== "straw_cap";
-  faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout", sweat, lookY);
+  faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout", sweat, lookY, opts.mouth);
   if (o.glasses) drawGlassesFront(p, 300, hc, W, facing);
   p.rot = null;
 };
@@ -1843,7 +1865,7 @@ export const bodySide = (p: Pen, o: Outfit, opts: SideOpts) => {
   let hipY = ankY - legLen * 0.995, lean = tilt, nearFwd = 0;
 
   if (mode === "walk" || mode === "carry") {
-    const S = 230 * stride, liftH = Math.max(18, 34 + 48 * (stomp - 1));
+    const S = PROFILE_STEP * stride, liftH = Math.max(18, 34 + 48 * (stomp - 1));
     const st = (ph: number) => {
       const c = (((phase + ph) % 1) + 1) % 1;
       if (c < 0.5) { const s = c / 0.5; return { x: S / 2 - S * s, h: 0, stance: true, s }; }
@@ -1884,6 +1906,8 @@ export const bodySide = (p: Pen, o: Outfit, opts: SideOpts) => {
     if (mode === "shock") lean -= 7;
   }
 
+  const sq = clamp(opts.squash ?? 0, -0.18, 0.18);
+  hipY += sq * 0.42 * HH;
   const torsoBot = hipY + 0.12 * HH, chin = torsoBot - Bd.torso * HH, hc = chin - H.b, hip: P2 = [300, hipY];
   p.rot = null;
   for (const L of legs) {
@@ -1896,7 +1920,7 @@ export const bodySide = (p: Pen, o: Outfit, opts: SideOpts) => {
   }
 
   p.rot = lean ? [rad(lean), 300, hipY] : null;
-  const breatheW = 1 + 0.018 * breathe;
+  const breatheW = 1 + 0.018 * breathe + sq * 0.34;
   const T: Blob = { a: (o.build === "stout" ? 0.36 : 0.31) * W * breatheW, b: 0.5 * (torsoBot - (chin - 0.25 * HH)), nTop: 2.2, nBot: 2.5, egg: 0.1, asym: 0.06, rot: 0, noise: 0.006, seed: seed + 7 };
   const tcx = 300 + 2 * u, tcy = torsoBot - T.b, tp = blobPts(tcx, tcy, T);
   const armCol = mix(o.sleeves ?? o.jacket, INK, o.sleeves ? 0.25 : 0.45);
@@ -1909,7 +1933,11 @@ export const bodySide = (p: Pen, o: Outfit, opts: SideOpts) => {
 
   let near: [P2, P2, P2], far: [P2, P2, P2] | null;
   let activeProp: Prop = prop;
-  if (pk === "yokeBuckets") {
+  if (opts.hands) {
+    activeProp = null;
+    near = reachGrip(S, opts.hands[0], lean, hipY, aLen, 1);
+    far = reachGrip(S, opts.hands[1], lean, hipY, aLen, 1);
+  } else if (pk === "yokeBuckets") {
     near = [S, [S[0] + 0.12 * HH, S[1] + 0.10 * HH], [S[0] + 0.26 * HH, S[1] - 0.04 * HH]];
     far = null;
   } else if (mode === "despair" || pk === "emptyPockets") {
@@ -1986,7 +2014,7 @@ export const bodySide = (p: Pen, o: Outfit, opts: SideOpts) => {
   p.inkRing(hp, ow, thick);
   hatOn(p, o, hp, H, hx, hc, light, seed, 1, true);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bonnet" && o.hat !== "cap" && o.hat !== "straw_cap";
-  faceSide(p, hx, hc, W, expr, lid, brim, skin, o.moustache, o.build === "stout", sweat, lookY);
+  faceSide(p, hx, hc, W, expr, lid, brim, skin, o.moustache, o.build === "stout", sweat, lookY, opts.mouth, opts.look);
   if (o.glasses) drawGlassesSide(p, hx, hc, W);
   p.rot = null;
 };
@@ -2046,7 +2074,9 @@ export const bodyBack = (p: Pen, o: Outfit, opts: FrontOpts) => {
     const armY = torsoBot - 0.06 * HH + side * sw * 24 * u;
     const elbowX = sx + side * (14 * u + Math.abs(sw) * 4 * u);
     const handX = sx + side * (9 * u - side * sw * 5 * u);
-    const pts: P2[] = [[sx, sy], [elbowX, (sy + armY) * 0.5], [handX, armY]];
+    const pts: P2[] = opts.hands
+      ? reachGrip([sx, sy], opts.hands[side < 0 ? 0 : 1], A, hipY, HH * 0.98, side)
+      : [[sx, sy], [elbowX, (sy + armY) * 0.5], [handX, armY]];
     p.stroke(curve(pts[0], pts[1], pts[2]), 5.2 * u, armCol);
     drawHandDot(p, pts[2][0], pts[2][1], u, false);
   }
@@ -2079,7 +2109,9 @@ export const bodyBack = (p: Pen, o: Outfit, opts: FrontOpts) => {
         : (o.hair ?? "#663d24");
   p.shadedFill(hp, hCol, mul(hCol, useWhiteBack ? SH_SKIN : SH_FELT), light, H.a, useWhiteBack ? 0.25 : 0.32);
   p.inkRing(hp, ow, thick);
-  if (o.hat === "crown" || useWhiteBack) hatOn(p, o, hp, H, 300, hc, light, seed, 0, false);
+  if (o.hat === "crown" || o.hat === "tophat" || o.hat === "fedora" || o.hat === "straw" || useWhiteBack) {
+    hatOn(p, { ...o, beard: undefined }, hp, H, 300, hc, light, seed, 0, false);
+  }
   p.rot = null;
 };
 

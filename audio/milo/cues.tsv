@@ -1,0 +1,378 @@
+frame	sound
+0.00	drawer rails
+1.00	counter knock
+1.00	counter knock
+1.00	counter knock
+1.00	wood transient
+5.00	cutlery
+5.00	cutlery
+5.00	cutlery
+7.00	counter knock
+7.00	counter knock
+7.00	counter knock
+7.00	wood transient
+9.00	cutlery
+9.00	cutlery
+9.00	cutlery
+15.00	counter knock
+15.00	counter knock
+15.00	counter knock
+15.00	wood transient
+16.00	cutlery
+16.00	cutlery
+16.00	cutlery
+19.80	cutlery
+19.80	cutlery
+19.80	cutlery
+26.00	counter knock
+26.00	counter knock
+26.00	counter knock
+26.00	wood transient
+31.00	cutlery
+31.00	cutlery
+31.00	cutlery
+33.30	cutlery
+33.30	cutlery
+33.30	cutlery
+38.00	counter knock
+38.00	counter knock
+38.00	counter knock
+38.00	wood transient
+40.00	cutlery
+40.00	cutlery
+40.00	cutlery
+52.00	counter knock
+52.00	counter knock
+52.00	counter knock
+52.00	wood transient
+73.00	counter knock
+73.00	counter knock
+73.00	counter knock
+73.00	wood transient
+91.00	card edge
+91.71	card flutter
+99.00	card edge
+99.71	card flutter
+108.00	card edge
+108.71	card flutter
+109.00	coin
+109.19	coin rim
+109.57	brass bell
+115.00	card edge
+115.71	card flutter
+155.00	card edge
+155.71	card flutter
+173.00	head turn
+181.00	head turn
+189.00	head turn
+210.00	counter knock
+210.00	counter knock
+210.00	counter knock
+210.00	wood transient
+236.00	flashback
+255.00	box lid
+255.00	counter knock
+255.00	counter knock
+255.00	counter knock
+255.00	wood transient
+262.00	coin
+262.19	coin rim
+262.57	brass bell
+267.00	coin
+267.19	coin rim
+267.57	brass bell
+272.00	coin
+272.19	coin rim
+272.57	brass bell
+283.00	coin
+283.19	coin rim
+283.57	brass bell
+294.00	coin
+294.19	coin rim
+294.57	brass bell
+321.00	card edge
+321.71	card flutter
+346.00	reader
+372.00	toss
+381.00	card edge
+381.71	card flutter
+396.00	counter knock
+396.00	counter knock
+396.00	counter knock
+396.00	wood transient
+407.00	card edge
+407.71	card flutter
+410.00	card against cabinet
+414.00	slip
+443.00	counter knock
+443.00	counter knock
+443.00	counter knock
+443.00	wood transient
+487.00	shrug
+503.00	paper
+507.00	paper
+512.00	paper
+518.00	paper
+525.00	paper
+537.00	paper
+567.00	news reaction
+593.00	paper
+611.00	paper
+682.00	counter knock
+682.00	counter knock
+682.00	counter knock
+682.00	wood transient
+774.00	card edge
+774.71	card flutter
+786.00	card edge
+786.71	card flutter
+794.00	card edge
+794.71	card flutter
+797.00	coin
+797.19	coin rim
+797.57	brass bell
+820.00	card edge
+820.71	card flutter
+847.00	hand slap
+848.00	counter knock
+848.00	counter knock
+848.00	counter knock
+848.00	wood transient
+856.00	drawer rails
+862.00	counter knock
+862.00	counter knock
+862.00	counter knock
+862.00	wood transient
+875.00	counter knock
+875.00	counter knock
+875.00	counter knock
+875.00	wood transient
+881.00	counter knock
+881.00	counter knock
+881.00	counter knock
+881.00	wood transient
+886.00	fall
+904.00	body of drawer
+904.00	counter knock
+904.00	counter knock
+904.00	counter knock
+904.00	wood transient
+905.00	cutlery
+905.00	cutlery
+905.00	cutlery
+907.00	cutlery
+907.00	cutlery
+907.00	cutlery
+908.00	counter knock
+908.00	counter knock
+908.00	counter knock
+908.00	wood transient
+911.00	cutlery
+911.00	cutlery
+911.00	cutlery
+937.00	cutlery
+937.00	cutlery
+937.00	cutlery
+940.00	cutlery
+940.00	cutlery
+940.00	cutlery
+943.00	cutlery
+943.00	cutlery
+943.00	cutlery
+946.00	cutlery
+946.00	cutlery
+946.00	cutlery
+959.00	battery
+959.00	counter knock
+959.00	counter knock
+959.00	counter knock
+959.00	wood transient
+961.00	cutlery
+961.00	cutlery
+961.00	cutlery
+966.00	battery
+966.00	counter knock
+966.00	counter knock
+966.00	counter knock
+966.00	wood transient
+968.00	cutlery
+968.00	cutlery
+968.00	cutlery
+975.00	battery
+975.00	counter knock
+975.00	counter knock
+975.00	counter knock
+975.00	wood transient
+977.00	cutlery
+977.00	cutlery
+977.00	cutlery
+988.00	card edge
+988.71	card flutter
+995.00	card edge
+995.71	card flutter
+1001.00	card edge
+1001.71	card flutter
+1008.00	coin
+1008.19	coin rim
+1008.57	brass bell
+1052.00	card edge
+1052.71	card flutter
+1079.00	reader
+1092.00	vault
+1106.00	card edge
+1106.00	dial
+1106.71	card flutter
+1116.00	card edge
+1116.00	dial
+1116.71	card flutter
+1127.00	card edge
+1127.00	dial
+1127.71	card flutter
+1138.00	card edge
+1138.00	dial
+1138.71	card flutter
+1149.00	card edge
+1149.00	dial
+1149.71	card flutter
+1160.00	card edge
+1160.00	dial
+1160.71	card flutter
+1171.00	card edge
+1171.00	dial
+1171.71	card flutter
+1206.00	coin
+1206.00	spring
+1206.19	coin rim
+1206.44	spring tail
+1206.57	brass bell
+1227.00	coin
+1227.00	spring
+1227.19	coin rim
+1227.44	spring tail
+1227.57	brass bell
+1242.00	reveal
+1251.00	counter knock
+1251.00	counter knock
+1251.00	counter knock
+1251.00	vault latch
+1251.00	wood transient
+1259.00	coin
+1259.19	coin rim
+1259.57	brass bell
+1263.00	coin
+1263.19	coin rim
+1263.57	brass bell
+1267.00	coin
+1267.19	coin rim
+1267.57	brass bell
+1271.00	coin
+1271.19	coin rim
+1271.57	brass bell
+1275.00	coin
+1275.19	coin rim
+1275.57	brass bell
+1279.00	coin
+1279.19	coin rim
+1279.57	brass bell
+1283.00	coin
+1283.19	coin rim
+1283.57	brass bell
+1287.00	coin
+1287.19	coin rim
+1287.57	brass bell
+1291.00	coin
+1291.19	coin rim
+1291.57	brass bell
+1295.00	coin
+1295.19	coin rim
+1295.57	brass bell
+1299.00	coin
+1299.19	coin rim
+1299.57	brass bell
+1303.00	coin
+1303.19	coin rim
+1303.57	brass bell
+1307.00	coin
+1307.19	coin rim
+1307.57	brass bell
+1311.00	coin
+1311.19	coin rim
+1311.57	brass bell
+1341.00	spring
+1341.44	spring tail
+1347.00	spring
+1347.44	spring tail
+1353.00	spring
+1353.44	spring tail
+1359.00	spring
+1359.44	spring tail
+1365.00	spring
+1365.44	spring tail
+1399.00	spring
+1399.44	spring tail
+1410.00	spring
+1410.44	spring tail
+1420.00	spring
+1420.44	spring tail
+1468.00	coin
+1468.00	counter knock
+1468.00	counter knock
+1468.00	counter knock
+1468.00	wood transient
+1468.19	coin rim
+1468.57	brass bell
+1479.00	coin
+1479.00	counter knock
+1479.00	counter knock
+1479.00	counter knock
+1479.00	wood transient
+1479.19	coin rim
+1479.57	brass bell
+1490.00	coin
+1490.00	counter knock
+1490.00	counter knock
+1490.00	counter knock
+1490.00	wood transient
+1490.19	coin rim
+1490.57	brass bell
+1502.00	coin
+1502.00	counter knock
+1502.00	counter knock
+1502.00	counter knock
+1502.00	wood transient
+1502.19	coin rim
+1502.57	brass bell
+1529.00	counter knock
+1529.00	counter knock
+1529.00	counter knock
+1529.00	wood transient
+1530.00	stamp
+1562.00	card edge
+1562.71	card flutter
+1591.00	coin
+1591.19	coin rim
+1591.57	brass bell
+1637.00	checking
+1654.00	checking
+1671.00	checking
+1682.00	reader
+1685.00	coin
+1685.19	coin rim
+1685.57	brass bell
+1752.00	open palm
+1787.00	card edge
+1787.71	card flutter
+1793.00	card edge
+1793.71	card flutter
+1803.00	card edge
+1803.71	card flutter
+1811.00	card edge
+1811.71	card flutter
+1819.00	counter knock
+1819.00	counter knock
+1819.00	counter knock
+1819.00	wood transient
+1820.00	lost bet
+1868.00	coin
+1868.19	coin rim
+1868.57	brass bell

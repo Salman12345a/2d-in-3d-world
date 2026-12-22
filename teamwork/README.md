@@ -11,7 +11,7 @@ Every video produced here is **100% procedural and hardcoded in Remotion + Three
 
 ## 1. Agent Roster & Parallel Ownership
 
-Eight specialists operate concurrently without file collisions via isolated per-agent sandboxes (`work/team_<proj>/<agent>/` managed by `teamwork/scripts/team_sandbox.py`):
+Nine roles work in production and review phases without file collisions via isolated per-agent sandboxes (`work/team_<proj>/<agent>/` managed by `teamwork/scripts/team_sandbox.py`):
 
 | ID | Agent Spec | Role | Owned Files (`src/videos/<proj>/` or `audio/<proj>/`) | Parallel Phase |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Eight specialists operate concurrently without file collisions via isolated per-
 | `05` | [05_post_vfx.md](agents/05_post_vfx.md) | Ink Outline Pass, Thin-Lens DOF, WhipBlur & Bloom | `<Comp>.tsx`, `ink.ts`, `lensblur.ts`, `whip.ts` | Phase 1 (parallel) |
 | `06` | [06_audio_captions.md](agents/06_audio_captions.md) | Voice Alignment, Procedural SFX & Burned Captions | `voice/<proj>/`, `audio/<proj>/`, thumbnails & `post_text.txt` | Phase 1 (parallel with 3D team!) |
 | `07` | [07_verifier_qa.md](agents/07_verifier_qa.md) | Reference Look-Match Auditor & Motion/Audio QA | Read-only audit + `out/<proj>/qa/` + `teamwork/memory/retro_<proj>.md` | Phase 2 (Pre-render stills) & Phase 3 (Post-render learning) |
+| `08` | [08_learning.md](agents/08_learning.md) | Post-render learning and viewer feedback | Per-cut evidence and [the next role checks](skills/learned-direction.md) | After each final and on new audience data |
 
 > **Zero Merge Conflicts:** Agents `01`–`05` work strictly inside their owned files in `work/team_<proj>/<agent>/` during Phase 1. Only `teamwork/scripts/team_sandbox.py merge <proj>` promotes each agent's owned files into `src/videos/<proj>/`, after backing up originals.
 
@@ -54,11 +55,11 @@ Eight specialists operate concurrently without file collisions via isolated per-
         |- Generate Thumbnail A & B + out/<proj>/post_text.txt
         |
         v
-[4. Reference Comparison & Self-Improvement Loop] (07_verifier_qa + ALL 8 agents)
-        |- Run scripts/short_qa.py + teamwork/scripts/learn_compare.py
-        |- Inspect out/<proj>/qa/ref_compare_sbs.jpg side-by-side with reference sheets
-        |- Write teamwork/memory/retro_<proj>.md + update teamwork/memory/LEARNING_LOG.md
-        `- Carry concrete numeric deltas into the next video brief
+[4. Review the final and improve the next Short]
+        |- Final mux runs teamwork/scripts/short_learning.py
+        |- Agent 07 inspects the private QA evidence
+        |- Agent 08 updates the shared training brief and preserves verified techniques
+        |- On real feedback, refresh the record for the published cut
 ```
 
 ---
@@ -77,6 +78,7 @@ teamwork/
 │   ├── 04_characters_rig.md           # Inked 2D bean-head actors, active prop poses, walk/stroll/blink rigs
 │   ├── 05_post_vfx.md                 # InkPass (before DOF), LensBlur thin-lens gather, WhipBlur, Bloom
 │   ├── 06_audio_captions.md           # Word timing, procedural SFX mix (-14.5 LUFS), ASS captions, thumbnails
+│   ├── 08_learning.md                 # Connect reviews to the next production
 │   └── 07_verifier_qa.md              # Metric & visual reference audit, continuous-motion & audio verifier
 ├── skills/
 │   ├── continuous-3d-filming.md       # Designing cut-free connected 3D worlds with open portals & flyPaths
@@ -84,6 +86,7 @@ teamwork/
 │   └── self-improvement-loop.md       # Post-render comparison -> retrospective -> LEARNING_LOG update
 ├── scripts/
 │   ├── team_sandbox.py                # Create/diff/backup/merge parallel agent workspaces safely
+│   ├── short_learning.py              # Final review and skill refresh
 │   └── learn_compare.py               # Automated video-vs-reference metric diff & side-by-side sheet generator
 └── memory/
     ├── LEARNING_LOG.md                # Persistent cross-video lessons (tacoma, fisher, greedy baselines)

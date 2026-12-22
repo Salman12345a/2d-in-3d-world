@@ -1,5 +1,7 @@
 # Skill: Continuous Cut-Free 3D Filmmaking (`teamwork/skills/continuous-3d-filming.md`)
 
+Follow [performance direction](performance-direction.md) for the rehearsal and frame-based review. Record the first broken cause and the result of checking the same frames after the fix.
+
 Use this skill whenever building a hardcoded Remotion + Three.js short that requires **zero hard cuts** (`100%` continuous single-take camera gliding through a living 3D world).
 
 ---

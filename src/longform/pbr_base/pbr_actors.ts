@@ -1,14 +1,15 @@
 /**
  * Soft-PBR Shadow-Receiving 2D Canvas Character Manager (`src/longform/pbr_base/pbr_actors.ts`).
  * Combines 3D-curved-normal `PlaneGeometry(w, h, 10, 1)` billboards (for sculpted face/cloth shading!),
- * 3-angle `toon.ts` turnarounds (`bodyFront`, `bodySide`, `bodyBack`), `receiveShadow = true` + `castShadow = true`
- * (`customDepthMaterial`), grounded under-boot shadows, and full MindDoodlers Cast Library presets.
+ * 3-angle `toon.ts` turnarounds (`bodyFront`, `bodySide`, `bodyBack`), shadow-receiving cards,
+ * volume shadow casters, grounded under-boot shadows, and outfit presets.
  */
 import * as THREE from "three";
 import { Pen, bodyFront, bodySide, bodyBack, fxSparkle, fxSweat, type Outfit } from "./toon";
 import { makeCanvasTex } from "./pbr_kit";
 import { SURFACES, hipHeightWorld, resolveAnchoredPosY } from "../../shared/surfaces";
 import type { ActorFrame, FxFrame, V3 } from "./types";
+import { CARD_UNIT, cardPoint } from "./performance";
 
 export const PBR_CHAR_AMBIENT = {
   value: new THREE.Vector3(0.22, 0.29, 0.48),
@@ -110,7 +111,7 @@ const makeEntry = (w: number, h: number): Entry => {
   return { cv, tex, w, h };
 };
 
-export const SU = 0.00216;
+export const SU = CARD_UNIT;
 const CARD_W = 600 * SU;
 const CARD_H = 1000 * SU;
 
@@ -323,7 +324,16 @@ export class PbrCastManager {
         const dist3 = Math.max(0.4, Math.hypot(distXZ, dy));
         autoLookY = Math.max(-0.85, Math.min(0.85, -dy / (dist3 * 0.75)));
       }
-      const { view, face } = pickView(`${a.world}|${a.id}`, effYaw, resolvedPos, camPos, a.facing);
+      const { view, face } = a.view
+        ? { view: a.view, face: a.facing ?? 0 }
+        : pickView(`${a.world}|${a.id}`, effYaw, resolvedPos, camPos, a.facing);
+      // An explicit profile faces screen right (+1) or left (-1).
+      // Automatic pickView returns the camera side, which has the opposite sign.
+      const flip = view === "side" && (a.view ? face < 0 : face > 0);
+      const hands = a.hands?.map(pt => cardPoint(pt, resolvedPos, camPos, sc, flip)) as
+        [[number, number], [number, number]] | undefined;
+      if (hands && flip) hands.reverse();
+      const prop = hands ? undefined : a.prop;
       const camYaw = Math.atan2(camPos[0] - resolvedPos[0], camPos[2] - resolvedPos[2]);
       const talking = !!a.talk;
       // Frame-driven syllabic speech alternation (works even when standing still!)
@@ -336,9 +346,8 @@ export class PbrCastManager {
       const tiltVal = a.tilt ?? 0;
       const lookVal = a.look ?? autoLook ?? 0;
       const lookYVal = a.lookY ?? autoLookY ?? 0;
-      const exprVal = talking && (!a.expr || a.expr === "smile" || a.expr === "curious")
-        ? (talkAmt ? "curious" : "smile")
-        : (a.expr ?? (talkAmt ? "curious" : "neutral"));
+      const exprVal = a.expr ?? "neutral";
+      const mouth = a.mouth ?? (talking ? (talkAmt ? "o" : "dash") : undefined);
 
       const dist = Math.max(1.6, Math.hypot(camPos[0] - resolvedPos[0], camPos[1] - resolvedPos[1], camPos[2] - resolvedPos[2]));
       const k = Math.max(0.45, Math.min(1.6, (2.4 * pxHeight) / (dist * 1080)));
@@ -356,14 +365,18 @@ export class PbrCastManager {
       const qLookY = Math.round(lookYVal * 6);
       const qWave = Math.round((a.wave ?? 0) * 6);
       const qSweat = Math.round((a.sweat ?? 0) * 4);
-      const qBlink = autoBlink ? 1 : 0;
+      const qBlink = Number(autoBlink);
       const propId = Array.isArray(a.prop) ? `${a.prop[0]}_${Math.round(a.prop[1] * 8)}` : (a.prop ?? "");
       const vTag = view === "back" ? "B" : view === "side" ? "S" : "F";
-      const key = `${a.id}|${vTag}|${face}|${a.mode}|${propId}|${exprVal}|${talkAmt}|${qBlink}|${qTilt}|${qBodyTilt}|${qBreathe}|${qSq}|${qLook}|${qLookY}|${qWave}|${qSweat}|${qSwing}|${qPhase}`;
+      // Retain subpixel targets through an impact. Reusing a quantized pose
+      // after a seek could otherwise put a gripping hand on a previous frame.
+      const detail = JSON.stringify([a.outfit, seed, mouth, hands, hands && a]);
+      const key = `${detail}|${a.id}|${vTag}|${face}|${a.mode}|${propId}|${exprVal}|${talkAmt}|${qBlink}|${qTilt}|${qBodyTilt}|${qBreathe}|${qSq}|${qLook}|${qLookY}|${qWave}|${qSweat}|${qSwing}|${qPhase}`;
 
       slot.r = this.pool.req(key, kw, kh, k, (p) => {
         if (view === "back") {
           bodyBack(p, a.outfit, {
+            hands,
             phase: a.phase ?? 0,
             mode: a.mode,
             tilt: tiltVal,
@@ -374,11 +387,14 @@ export class PbrCastManager {
           });
         } else if (view === "side") {
           bodySide(p, a.outfit, {
+            hands, mouth,
+            squash: a.squash,
+            look: a.look === undefined ? undefined : flip ? -a.look : a.look,
             phase: a.phase ?? 0,
             mode: a.mode,
             expr: exprVal,
             blink: autoBlink,
-            prop: a.prop,
+            prop,
             tilt: tiltVal,
             headTilt: headTiltVal,
             lookY: lookYVal,
@@ -389,11 +405,12 @@ export class PbrCastManager {
           });
         } else {
           bodyFront(p, a.outfit, {
+            hands, mouth,
             phase: a.phase ?? 0,
             mode: a.mode,
             expr: exprVal,
             blink: autoBlink,
-            prop: a.prop,
+            prop,
             facing: face,
             look: lookVal,
             lookY: lookYVal,
@@ -412,7 +429,7 @@ export class PbrCastManager {
       slot.mesh.visible = true;
       slot.mesh.position.set(resolvedPos[0], resolvedPos[1], resolvedPos[2]);
       slot.mesh.rotation.y = camYaw;
-      const sx = (view === "side" ? -face : 1) * sc;
+      const sx = (flip ? -1 : 1) * sc;
       slot.mesh.scale.set(sx, sc, sc);
 
       const isSeated = a.mode === "bedSit" || a.mode === "sofaSit" || a.mode === "rest" || a.mode === "sleep" || a.mode === "despair";

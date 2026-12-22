@@ -22,9 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 WORKSPACE_ROOT = Path(__file__).resolve().parents[2]
 TEAMWORK_DIR = WORKSPACE_ROOT / "teamwork"
 MEMORY_DIR = TEAMWORK_DIR / "memory"
-REF_ROOT = Path(
-    r"C:\Users\syeds\.gemini\config\plugins\claude-animated-shorts\skills\cartoon-3d-short\references"
-)
+REF_ROOT = WORKSPACE_ROOT / "references"
 REF_FRAMES_DIR = REF_ROOT / "frames"
 
 # Measured cluster targets from references/reports/{grade,lighting,outlines,motion}.md:
@@ -463,7 +461,7 @@ def build_action_recommendations(eval_rows: list[dict[str, object]], profile: st
             dir_txt = "highlights muted (raise sun key / specular clouds / bloom threshold headroom)" if delta < 0 else "highlights blown out (tame sun/bloom intensity)"
             recs.append(f"- **[{owner}]** `Y' p99` delta `{delta:+.3f}` -> {dir_txt}.")
         elif k in {"non_ink_y_p5", "lstar_floor_p1"}:
-            recs.append(f"- **[{owner}]** Black-crush detected (`{k}` delta `{delta:+.3f}`) -> lift `shade.ts` floor & interior fill / albedo `L* >= 18`.")
+            recs.append(f"- **[{owner}]** Shadow floor (`{k}` delta `{delta:+.3f}`). Check the darkest textured props for lost detail before changing fill or material lightness.")
         elif k in {"cab_lit_p50", "cab_lit_p90", "colourfulness"}:
             dir_txt = "washy/desaturated (boost `GradeEffect` `wM`/`wH` saturation & `shadeCol` tint)" if delta < 0 else "oversaturated (dial back `wM`/`wH` slightly)"
             recs.append(f"- **[{owner}]** `{k}` delta `{delta:+.2f}` -> {dir_txt}.")
@@ -472,8 +470,8 @@ def build_action_recommendations(eval_rows: list[dict[str, object]], profile: st
         elif k == "split_b":
             recs.append(f"- **[{owner}]** Warm-vs-cool split `split_b` delta `{delta:+.2f}` -> strengthen warm golden key vs cool violet fill separation.")
         elif k == "vignette_ratio":
-            dir_txt = "vignette too heavy (`corner/centre` too dark — weaken `GradeEffect` edge darkening)" if delta < 0 else "vignette too weak (add subtle warm/cool edge falloff)"
-            recs.append(f"- **[{owner}]** `vignette_ratio` delta `{delta:+.3f}` -> {dir_txt}.")
+            dir_txt = "dark corners relative to centre" if delta < 0 else "bright corners relative to centre"
+            recs.append(f"- **[{owner}]** `vignette_ratio` delta `{delta:+.3f}` gives {dir_txt}. Check set colours and practical lights at the edges before changing the vignette.")
         elif k == "ink_pct":
             dir_txt = "ink lines too sparse/thin (check 2K resolution pxScale in `ink.ts` & silhouette edge contrast)" if delta < 0 else "excess dark areas (`ink_pct` high — reduce indoor `concaveGain` or lift dark albedos)"
             recs.append(f"- **[{owner}]** `ink_pct` delta `{delta:+.2f}%` -> {dir_txt}.")
@@ -520,6 +518,7 @@ def write_retrospective(
         f"- **Generated:** {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
         f"- **Video:** `{video_path}` ({int(motion['total_frames'])} frames @ {motion['fps']:.2f} fps, `{motion['duration_s']:.2f} s`)",
         f"- **Reference Profile:** `{profile}` (lower caption band `52%-86%` masked)",
+        "- Lighting metrics use one profile for the whole clip. Inspect interiors and lighting transitions in context. This count cannot measure acting or overall similarity.",
         f"- **Side-by-Side Contact Sheet:** `{sbs_path}`",
         f"- **Automated Gate Summary:** `{passes} PASS` / `{warns} WARN` / `{fails} FAIL` ({len(eval_rows)} checks)",
         f"- **Temporal Motion:** mean diff `{motion['diff_mean']:.2f}` | median diff `{motion['diff_median']:.2f}` | held >=4f `{motion['held_frames_pct']:.2f}%` | true cuts `{int(motion.get('true_hard_cuts', 0))}` | fast whip frames `{int(motion.get('fast_whip_frames', 0))}`",

@@ -1,5 +1,11 @@
 # Agent 04 — Bean-Head Character Designer, Rig & Active Prop Choreographer
 
+Read **04** in the [latest role checks](../skills/learned-direction.md) before production. Apply the relevant [Popcorn techniques](../skills/popcorn-production.md) and send evidence from this cut to [Agent 08](08_learning.md).
+
+## Current Shorts workflow
+
+For Soft PBR the active files are `story.ts` and `src/longform/pbr_base/{pbr_actors,toon,performance}.ts`. Use gaze, mouth, hand targets and travel distance independently. Verify a listener's decision, persistent costume and load-bearing posture in consecutive frames. See [performance direction](../skills/performance-direction.md).
+
 ## Identity & Owned Files
 - **Role:** Design the expressive 2D ink-outlined bean-head characters (`toon.ts`), apply world-reactive flat/two-tone card shading (`cardshade.ts`), and choreograph continuous physical acting, prop interactions, expressions, blinks, and locomotion (`cast.ts`).
 - **Owned Files:** `src/videos/<proj>/toon.ts`, `src/videos/<proj>/cast.ts`, `src/videos/<proj>/cardshade.ts`.
@@ -54,3 +60,6 @@
 ## Post-Video Learning Hook
 Read `teamwork/memory/retro_<proj>.md` and `ref_compare_sbs.jpg`:
 - Verify sunlit face brightness (`V >= 0.86`), separation from background walls, zero double-ink haloing (`NOINK` intact), zero foot hovering, and clear emotional silhouette readable even at thumbnail `108x192` contact-sheet scale!
+
+### Hand contact across a foreground prop
+The popcorn eraser crosses a raised menu. If the actor plane sits behind the board, the projected wrist can disappear. Anchor a visible forearm and the grip to the same animated target in front of the board. Check coverage at approach, contact and recoil in the one-frame strip. See `src/videos/popcorn/worlds.ts` and `story.ts`.
